@@ -2,6 +2,8 @@
 #macro INPUT_DEFAULT  -1  //Special constant for use with input_bind_*()
                           //functions to set the default bindings
 
+#macro INPUT_MAX_PLAYERS  4
+
 #macro INPUT_MIN_THRESHOLD  0.3
 #macro INPUT_MAX_THRESHOLD  1.0
 
@@ -24,8 +26,6 @@
 - [`input_player_source_get(playerIndex)`](https://github.com/JujuAdams/input3/wiki/player_source_get)
 - [`input_player_gamepad_set(playerIndex, gamepad)`](https://github.com/JujuAdams/input3/wiki/player_gamepad_set)
 - [`input_player_gamepad_get(playerIndex)`](https://github.com/JujuAdams/input3/wiki/player_gamepad_get)
-- [`input_max_players_set(number)`](https://github.com/JujuAdams/input3/wiki/input_max_players_set)
-- [`input_max_players_get()`](https://github.com/JujuAdams/input3/wiki/input_max_players_get)
 
 *Getters*
 
@@ -69,6 +69,6 @@
 - [`input_consume(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_consume)
 - [`input_hotswap_start(playerIndex)`](https://github.com/JujuAdams/input3/wiki/input_hotswap_start)
 - [`input_hotswap_end()`](https://github.com/JujuAdams/input3/wiki/input_hotswap_end)
-- [`input_assignment_start(joinVerb, leaveVerb)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
+- [`input_assignment_start(maxPlayers, joinVerb, leaveVerb)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
 - [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
 - [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
