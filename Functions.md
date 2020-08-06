@@ -71,4 +71,4 @@
 - [`input_hotswap_end()`](https://github.com/JujuAdams/input3/wiki/input_hotswap_end)
 - [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
 - [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
-- [`input_assignment_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
+- [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
