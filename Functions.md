@@ -75,3 +75,5 @@
 - [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
 - [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
 - [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
+- [`input_key_to_name(key)`](https://github.com/JujuAdams/input3/wiki/input_key_to_name)
+- [`input_name_to_key(key)`](https://github.com/JujuAdams/input3/wiki/input_name_to_key)
