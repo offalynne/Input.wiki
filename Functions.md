@@ -36,7 +36,7 @@
 
 - [`input_bind_keyboard(key, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_keyboard)
 - [`input_bind_gp_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_button)
-- [`input_bind_gp_axis(axis, verb, min, max, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_axis)
+- [`input_bind_gp_axis(axis, minThreshold, maxThreshold, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_axis)
 - [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
 - [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
