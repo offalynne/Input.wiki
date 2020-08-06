@@ -40,6 +40,9 @@
 - [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
 - [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
+
+*Binding Management*
+
 - [`input_binding_get(source, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_get)
 - [`input_binding_reset(source, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_binding_clear)
 - [`input_bindings_write(pretty, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bindings_write)
@@ -49,13 +52,13 @@
 
 *Cursor*
 
-- [`input_bind_cursor(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bind_cursor)
-- [`cursor_set(x, y)`](https://github.com/JujuAdams/input3/wiki/cursor_set)
-- [`cursor_limit(left, top, right, bottom)`](https://github.com/JujuAdams/input3/wiki/cursor_limit)
-- [`cursor_x([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_x)
-- [`cursor_y([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_y)
+- [`input_cursor_emulation(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bind_cursor)
+- [`input_cursor_set(x, y)`](https://github.com/JujuAdams/input3/wiki/cursor_set)
+- [`input_cursor_limit(left, top, right, bottom)`](https://github.com/JujuAdams/input3/wiki/cursor_limit)
+- [`input_cursor_x([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_x)
+- [`input_cursor_y([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_y)
 
-*Advanced*
+*Other*
 
 - [`input_consume(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_consume)
 - [`input_hotswap_start(playerIndex)`](https://github.com/JujuAdams/input3/wiki/input_hotswap_start)
