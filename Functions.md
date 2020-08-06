@@ -60,7 +60,7 @@
 
 - [`input_cursor_boolean(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
 - [`input_cursor_axis(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_axis)
-- [`input_cursor_set(x, y, [strength])`](https://github.com/JujuAdams/input3/wiki/cursor_set)
+- [`input_cursor_set(x, y, [maxTravel])`](https://github.com/JujuAdams/input3/wiki/cursor_set)
 - [`input_cursor_limit(left, top, right, bottom)`](https://github.com/JujuAdams/input3/wiki/cursor_limit)
 - [`input_cursor_x([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_x)
 - [`input_cursor_y([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_y)
