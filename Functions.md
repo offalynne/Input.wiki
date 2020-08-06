@@ -37,8 +37,8 @@
 
 *Bindings*
 
-- [`input_bind_keyboard(key, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_keyboard)
-- [`input_bind_gp_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_button)
+- [`input_bind_key(key, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_key)
+- [`input_bind_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_button)
 - [`input_bind_axis(axis, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_axis)
 - [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
