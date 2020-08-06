@@ -1,3 +1,14 @@
+```GML
+#macro INPUT_DEFAULT  -1  //Special constant for use with input_bind_*() functions to set the default bindings
+
+//"Source" constants
+#macro INPUT_DISCONNECTED        0
+#macro INPUT_KEYBOARD            1
+#macro INPUT_MOUSE               2
+#macro INPUT_KEYBOARD_AND_MOUSE  3
+#macro INPUT_GAMEPAD             4
+```
+
 *System*
 
 - [`input_update()`](https://github.com/JujuAdams/input3/wiki/input_update)
@@ -5,7 +16,7 @@
 
 *Player Setup*
 
-- [`input_player_source_set(playerIndex, source)`](https://github.com/JujuAdams/input3/wiki/player_source_set)
+- [`input_player_source_set(source, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_source_set)
 - [`input_player_source_get(playerIndex)`](https://github.com/JujuAdams/input3/wiki/player_source_get)
 - [`input_player_gamepad_set(playerIndex, gamepad)`](https://github.com/JujuAdams/input3/wiki/player_gamepad_set)
 - [`input_player_gamepad_get(playerIndex)`](https://github.com/JujuAdams/input3/wiki/player_gamepad_get)
