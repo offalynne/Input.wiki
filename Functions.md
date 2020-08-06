@@ -1,1 +1,1 @@
-[`player_source_set(playerIndex, source)`]
+[`player_source_set(playerIndex, source)`](https://github.com/JujuAdams/input3/wiki/player_source_set)
