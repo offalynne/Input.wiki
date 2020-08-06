@@ -40,7 +40,7 @@
 - [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
 - [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
-- [`input_gp_axis_threshold(axis, min, max, [playerIndex]`)(https://github.com/JujuAdams/input3/wiki/input_gp_axis_threshold)
+- [`input_gp_axis_threshold(axis, min, max, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_gp_axis_threshold)
 
 *Binding Management*
 
