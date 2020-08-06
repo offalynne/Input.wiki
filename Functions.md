@@ -69,6 +69,6 @@
 - [`input_consume(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_consume)
 - [`input_hotswap_start(playerIndex)`](https://github.com/JujuAdams/input3/wiki/input_hotswap_start)
 - [`input_hotswap_end()`](https://github.com/JujuAdams/input3/wiki/input_hotswap_end)
-- [`input_assignment_start(maxPlayers, joinVerb, leaveVerb)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
+- [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
 - [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
 - [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
