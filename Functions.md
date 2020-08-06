@@ -40,7 +40,12 @@
 - [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
 - [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
+
+*Gamepad Axes*
+
 - [`input_axis_threshold(axis, min, max, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_threshold)
+- [`input_axis_direction(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_direction)
+- [`input_axis_distance(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_distance)
 
 *Binding Management*
 
