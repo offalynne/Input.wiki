@@ -36,10 +36,11 @@
 
 - [`input_bind_keyboard(key, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_keyboard)
 - [`input_bind_gp_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_button)
-- [`input_bind_gp_axis(axis, minThreshold, maxThreshold, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_axis)
+- [`input_bind_gp_axis(axis, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_gp_axis)
 - [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
 - [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
+- [`input_gp_axis_threshold(axis, min, max, [playerIndex]`)(https://github.com/JujuAdams/input3/wiki/input_gp_axis_threshold)
 
 *Binding Management*
 
@@ -52,7 +53,8 @@
 
 *Cursor*
 
-- [`input_cursor_emulation(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bind_cursor)
+- [`input_cursor_boolean(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
+- [`input_cursor_gp_axis(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_gp_axis)
 - [`input_cursor_set(x, y)`](https://github.com/JujuAdams/input3/wiki/cursor_set)
 - [`input_cursor_limit(left, top, right, bottom)`](https://github.com/JujuAdams/input3/wiki/cursor_limit)
 - [`input_cursor_x([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_x)
