@@ -26,9 +26,9 @@
 *Player Setup*
 
 - [`input_player_source_set(source, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_source_set)
-- [`input_player_source_get(playerIndex)`](https://github.com/JujuAdams/input3/wiki/player_source_get)
-- [`input_player_gamepad_set(playerIndex, gamepad)`](https://github.com/JujuAdams/input3/wiki/player_gamepad_set)
-- [`input_player_gamepad_get(playerIndex)`](https://github.com/JujuAdams/input3/wiki/player_gamepad_get)
+- [`input_player_source_get([playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_source_get)
+- [`input_player_gamepad_set(gamepad, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_gamepad_set)
+- [`input_player_gamepad_get([playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_gamepad_get)
 
 *Getters*
 
