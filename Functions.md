@@ -1,7 +1,8 @@
 ```GML
-#macro INPUT_DEFAULT  -1  //Special constant for use with input_bind_*() functions to set the default bindings
+#macro INPUT_DEFAULT  -1  //Special constant for use with input_bind_*() functions 
+                          //to set the default bindings
 
-//"Source" constants
+//Source constants
 #macro INPUT_DISCONNECTED        0
 #macro INPUT_KEYBOARD            1
 #macro INPUT_MOUSE               2
