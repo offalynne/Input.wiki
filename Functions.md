@@ -2,6 +2,9 @@
 #macro INPUT_DEFAULT  -1  //Special constant for use with input_bind_*()
                           //functions to set the default bindings
 
+#macro INPUT_MIN_THRESHOLD  0.3
+#macro INPUT_MAX_THRESHOLD  1.0
+
 //Source constants
 #macro INPUT_DISCONNECTED        0
 #macro INPUT_KEYBOARD            1
@@ -41,12 +44,6 @@
 - [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
 - [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
 
-*Gamepad Axes*
-
-- [`input_axis_threshold(axis, min, max, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_threshold)
-- [`input_axis_direction(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_direction)
-- [`input_axis_distance(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_distance)
-
 *Binding Management*
 
 - [`input_binding_get(source, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_get)
@@ -68,6 +65,7 @@
 
 *Other*
 
+- [`input_axis_threshold(axis, min, max, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_threshold)
 - [`input_consume(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_consume)
 - [`input_hotswap_start(playerIndex)`](https://github.com/JujuAdams/input3/wiki/input_hotswap_start)
 - [`input_hotswap_end()`](https://github.com/JujuAdams/input3/wiki/input_hotswap_end)
