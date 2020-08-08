@@ -1,7 +1,7 @@
 <details><summary>Functions</summary>
 
-### System
+<details><summary>Functions</summary>
 
 [`input_update()`](input_update)
 
-</details>
+</details></details>
