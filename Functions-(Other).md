@@ -39,18 +39,6 @@
 
 &nbsp;
 
-### `input_hotswap([playerIndex])`
-
-*Returns:* N/A (`undefined`)
-
-|Name           |Datatype      |Purpose                                             |
-|---------------|--------------|----------------------------------------------------|
-|`[playerIndex]`|integer       |Player to target. If not specified, player 0 is used|
-
-&nbsp;
-
-&nbsp;
-
 ### `input_key_to_name(key)`
 
 *Returns:* String, the human-readable name of the keyboard key
