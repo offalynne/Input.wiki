@@ -17,6 +17,16 @@
 #macro INPUT_GAMEPAD             4
 ```
 
+<details><summary>Classes</summary>
+
+[[`input_update()`]]
+
+Text
+
+Text
+
+</details>
+
 *System*
 
 - [`input_update()`](https://github.com/JujuAdams/input3/wiki/input_update)
