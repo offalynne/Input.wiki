@@ -55,4 +55,4 @@ Must be called once every frame in the [Begin Step](https://manual.yoyogames.com
 |--------|----|-------|
 |None    |    |       |
 
-Must be called once every frame in the [Begin Step](https://docs.yoyogames.com/source/dadiospice/001_advanced%20use/more%20about%20async%20events/system%20event.html) event.
+Must be called once every frame in the [Async System](https://docs.yoyogames.com/source/dadiospice/001_advanced%20use/more%20about%20async%20events/system%20event.html) event.
