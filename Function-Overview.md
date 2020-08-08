@@ -1,8 +1,8 @@
 ### [System](Functions-(System))
 
-- [`__input_config()`](__input_config)
-- [`input_update()`](input_update)
-- [`input_async_system_event()`](input_async_system_event)
+- [`__input_config()`](Functions-(System)#__input_config)
+- [`input_update()`](Functions-(System)#input_update)
+- [`input_async_system_event()`](Functions-(System)#input_async_system_event)
 
 *Player Setup*
 
