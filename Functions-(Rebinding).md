@@ -16,9 +16,9 @@
 
 *Returns:* New [binding struct](Binding-Struct), or `undefined` if the **Rebinding** feature is not active
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -28,6 +28,6 @@
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
