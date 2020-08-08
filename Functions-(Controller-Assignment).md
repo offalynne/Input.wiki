@@ -16,8 +16,20 @@ If `maxPlayers` is `1` then players cannot abort controller assignment.
 
 ### `input_assignment_result()`
 
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
 &nbsp;
 
 &nbsp;
 
 ### `input_assignment_end()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
