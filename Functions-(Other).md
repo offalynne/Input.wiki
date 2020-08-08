@@ -43,8 +43,8 @@
 *Returns:* N/A (`undefined`)
 
 |Name|Datatype|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
