@@ -2,10 +2,10 @@
 
 *Returns:* N/A (`undefined`)
 
-|Name           |Datatype                 |Purpose                                                               |
-|---------------|-------------------------|----------------------------------------------------------------------|
-|`source`       |[`INPUT_SOURCE`](Sources)|[Input source](Sources) to use from the [`INPUT_SOURCE`](Sources) enum|
-|`[playerIndex]`|integer                  |Player to target. If not specified, player 0 is used                  |
+|Name           |Datatype                 |Purpose                                             |
+|---------------|-------------------------|----------------------------------------------------|
+|`source`       |[`INPUT_SOURCE`](Sources)|[Input source](Sources) to use                      |
+|`[playerIndex]`|integer                  |Player to target. If not specified, player 0 is used|
 
 &nbsp;
 
