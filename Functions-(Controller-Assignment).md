@@ -1,4 +1,4 @@
-### `input_assignment_tick(leaveVerb, maxPlayers, callbackFunction)`
+### `input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`
 
 *Returns:* N/A (`undefined`)
 
