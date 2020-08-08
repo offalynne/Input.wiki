@@ -15,7 +15,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |`INPUT_MAX_PLAYERS`          |`4`          |Maximum number of players that the game supports|
 |`INPUT_DEFAULT_MIN_THRESHOLD`|`0.3`        |Default minimum threshold for gamepad axes      |
 |`INPUT_DEFAULT_MAX_THRESHOLD`|`1.0`        |Default maximum threshold for gamepad axes      |
-|`INPUT_BUFFERED_REALTIME`    |`false`      |Set to <`true` to use milliseconds instead of frames for [`input_check_*()`](Functions-(Getters)) functions|
+|`INPUT_BUFFERED_REALTIME`    |`false`      |Set to `true` to use milliseconds instead of frames for [`input_check_*()`](Functions-(Getters)) functions|
 
 &nbsp;
 
