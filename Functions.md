@@ -19,7 +19,7 @@
 
 <details><summary>Classes</summary>
 
-(text)[[input_update]]
+[[input_update]]
 
 Text
 
