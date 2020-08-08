@@ -11,7 +11,7 @@
 
 &nbsp;
 
-### `input_player_source_get([playerIndex])`
+## `input_player_source_get([playerIndex])`
 
 &nbsp;
 
