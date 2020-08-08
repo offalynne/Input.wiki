@@ -2,4 +2,4 @@
 
 [Function Overview](Function-Overview)
 
-[Configuration](__input_config)
+[Configuration](Functions-(System)#__input_config)
