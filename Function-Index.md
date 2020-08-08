@@ -33,7 +33,6 @@
 
 - [`input_rebind_tick(verb, [playerIndex], [variant])`](Functions-(Rebinding)#input_rebind_start)
 - [`input_binding_get(verb, [playerIndex], [variant], [source])`](Functions-(Binding-Management)#input_binding_get)
-- [`input_rebind_tick(verb, [playerIndex], [variant])`](Functions-(Rebinding)#input_rebind_start)
 - [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_reset)
 - [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_write)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_read)
