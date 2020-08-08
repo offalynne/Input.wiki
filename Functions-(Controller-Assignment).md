@@ -18,9 +18,9 @@ If `maxPlayers` is `1` then players cannot abort controller assignment.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -30,6 +30,6 @@ If `maxPlayers` is `1` then players cannot abort controller assignment.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
