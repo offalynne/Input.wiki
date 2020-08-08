@@ -1,7 +1,5 @@
 ### `input_binding_get(verb, [playerIndex], [variant], [source])`
 
-### `input_binding_reset(verb, [playerIndex], [variant], [source])`
-
 ### `input_bindings_write(pretty, [playerIndex])`
 
 ### `input_bindings_read(string, [playerIndex])`
