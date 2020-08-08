@@ -13,6 +13,12 @@
 
 ## `input_player_source_get([playerIndex])`
 
+*Returns:* [`INPUT_SOURCE`](Sources)
+
+|Name           |Datatype                 |Purpose                                             |
+|---------------|-------------------------|----------------------------------------------------|
+|`[playerIndex]`|integer                  |Player to target. If not specified, player 0 is used|
+
 &nbsp;
 
 &nbsp;
