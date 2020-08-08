@@ -59,14 +59,14 @@
 
 &nbsp;
 
-### `input_cursor_limit_circle(x, y, radius, [playerIndex])`
+### `input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
 |Name           |Datatype|Purpose                                                         |
 |---------------|--------|----------------------------------------------------------------|
-|`x`            |real    |x-position of the centre of the circular boundary for the cursor|
-|`y`            |real    |y-position of the centre of the circular boundary for the cursor|
+|`centreX`      |real    |x-position of the centre of the circular boundary for the cursor|
+|`centreY`      |real    |y-position of the centre of the circular boundary for the cursor|
 |`radius`       |real    |Radius of the cursor's circular boundary                        |
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
 
