@@ -1,10 +1,11 @@
-### `input_rebind_tick(verb, [playerIndex], [variant])`
+### `input_rebind_tick(verb, callbackFunction, [playerIndex], [variant])`
 
 *Returns:* N/A (`undefined`)
 
 |Name           |Datatype       |Purpose                                                         |
 |---------------|---------------|----------------------------------------------------------------|
 |`verb`         |string/numeric |Verb to target                                                  |
+`callbackFunction`|function/method|Function to call when the player provides a new binding|
 |`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
 |`[variant]`    |string/numeric |Variant to target. If not specified, variant `"default"` is used|
 
