@@ -10,6 +10,7 @@
 - [`input_player_source_get([playerIndex])`](Functions-(Players)#input_player_source_get)
 - [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(Players)#input_player_gamepad_set)
 - [`input_player_gamepad_get([playerIndex])`](Functions-(Players)#input_player_gamepad_get)
+- [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connected)
 
 ### [Getters](Functions-(Getters))
 
