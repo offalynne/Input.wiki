@@ -1,4 +1,4 @@
-### [Functions-(System)](Functions-(System))
+### [System](Functions-(System))
 
 - [`__input_config()`](__input_config)
 - [`input_update()`](input_update)
