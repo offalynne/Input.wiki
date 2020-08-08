@@ -30,6 +30,17 @@
 
 ### `input_bindings_read(string, [playerIndex])`
 
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype|Purpose                                                                                              |
+|---------------|--------|-----------------------------------------------------------------------------------------------------|
+|`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                                 |
+
+&nbsp;
+
+&nbsp;
+
 ### `input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`
 
 ### `input_bindings_reset([playerIndex], [source])`
