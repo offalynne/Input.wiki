@@ -39,6 +39,39 @@
 &nbsp;
 
 &nbsp;
+
 ### `input_default_mouse_button(button, verb, [variant])`
+
+*Returns:* N/A (`undefined`)
+
+|Name       |Datatype      |Purpose       |
+|-----------|--------------|--------------|
+|`button`   |integer       |[Mouse button](https://docs.yoyogames.com/source/dadiospice/002_reference/mouse,%20keyboard%20and%20other%20controls/mouse%20input/index.html) to bind|
+|`verb`     |string/numeric|Verb to target|
+|`[variant]`|string/numeric||
+
+&nbsp;
+
+&nbsp;
+
 ### `input_default_mouse_wheel_up(verb, [variant])`
+
+*Returns:* N/A (`undefined`)
+
+|Name       |Datatype      |Purpose       |
+|-----------|--------------|--------------|
+|`verb`     |string/numeric|Verb to target|
+|`[variant]`|string/numeric||
+
+&nbsp;
+
+&nbsp;
+
 ### `input_default_mouse_wheel_down(verb, [variant])`
+
+*Returns:* N/A (`undefined`)
+
+|Name       |Datatype      |Purpose       |
+|-----------|--------------|--------------|
+|`verb`     |string/numeric|Verb to target|
+|`[variant]`|string/numeric||
