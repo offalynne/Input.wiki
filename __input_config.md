@@ -10,6 +10,25 @@ This script holds a number of macros that customise the behaviour of Scribble. `
 
 **You should edit this script to customise Scribble for your own purposes.**
 
+```GML
+#macro INPUT_MAX_PLAYERS  4
+
+#macro INPUT_DEFAULT_MIN_THRESHOLD  0.3
+#macro INPUT_DEFAULT_MAX_THRESHOLD  1.0
+
+#macro INPUT_BINDINGS_PER_GAMEPAD_TYPE  false
+
+#macro INPUT_BUFFERED_REALTIME  false  //Set to <true> to use milliseconds instead
+                                       //of frames for input_check_*() functions
+
+//Source constants
+#macro INPUT_DISCONNECTED        0
+#macro INPUT_KEYBOARD            1
+#macro INPUT_MOUSE               2
+#macro INPUT_KEYBOARD_AND_MOUSE  3
+#macro INPUT_GAMEPAD             4
+```
+
 &nbsp;
 
 |Macro                                   |Typical value|Purpose                                                                                                                                                                                   |
