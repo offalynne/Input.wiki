@@ -10,7 +10,7 @@
 - [System](Functions-(System))
 - [Players](Functions-(Players))
 - [Getters](Functions-(Getters))
-- [Bindings](Functions-(Bindings))
+- [Default Bindings](Functions-(Default-Bindings))
 - [Binding Management](Functions-(Binding-Management))
 - [Rebinding](Functions-(Rebinding))
 - [Controller Assignment](Functions-(Controller-Assignment))
