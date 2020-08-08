@@ -4,7 +4,7 @@
 
 |Name       |Datatype      |Purpose       |
 |-----------|--------------|--------------|
-|`key`      |integer       |[Keycode](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to bind|
+|`key`      |integer       |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to bind|
 |`verb`     |string/numeric|Verb to target|
 |`[variant]`|string/numeric||
 
@@ -18,7 +18,7 @@
 
 |Name       |Datatype      |Purpose       |
 |-----------|--------------|--------------|
-|`button`   |integer       |[Button code](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
+|`button`   |integer       |[Gamepad button](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
 |`verb`     |string/numeric|Verb to target|
 |`[variant]`|string/numeric||
 
@@ -32,7 +32,7 @@
 
 |Name       |Datatype      |Purpose       |
 |-----------|--------------|--------------|
-|`axis`     |integer       |[Axis code](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
+|`axis`     |integer       |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
 |`verb`     |string/numeric|Verb to target|
 |`[variant]`|string/numeric||
 
