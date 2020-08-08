@@ -45,7 +45,7 @@
 
 ### [Controller Assignment](Functions-(Controller-Assignment))
 
-- [`input_assignment_tick(leaveVerb, maxPlayers)`](Functions-(Controller-Assignment)#input_assignment_tick)
+- [`input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`](Functions-(Controller-Assignment)#input_assignment_tick)
 
 ### [Cursor](Functions-(Cursor))
 
