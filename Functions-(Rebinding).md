@@ -1,6 +1,6 @@
 ### `input_rebind_start(verb, [playerIndex], [variant])`
 
-*Returns:* New [binding struct](Binding-Struct)
+*Returns:* N/A (`undefined`)
 
 |Name           |Datatype       |Purpose                                                         |
 |---------------|---------------|----------------------------------------------------------------|
