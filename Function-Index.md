@@ -49,7 +49,7 @@
 
 ### [Cursor](Functions-(Cursor))
 
-- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](Functions-(Cursor)#input_cursor_4dir)
+- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight)`](Functions-(Cursor)#input_cursor_4dir)
 - [`input_cursor_axis(axisX, axisY, [playerIndex])`](Functions-(Cursor)#input_cursor_axis)
 - [`input_cursor_move(x, y, [maxSpeed], [playerIndex])`](Functions-(Cursor)#input_cursor_move)
 - [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_box)
