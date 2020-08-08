@@ -1,6 +1,6 @@
 ### `__input_config()`
 
-*Returns:* N/A (`0`)
+*Returns:* N/A (`undefined`)
 
 |Argument|Name|Purpose|
 |--------|----|-------|
