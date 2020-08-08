@@ -1,5 +1,5 @@
 [Home](Home)
 
-[Functions](Functions)
+[Function Overview](Function Overview)
 
 [Configuration](__input_config)
