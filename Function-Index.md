@@ -21,8 +21,8 @@
 ### [Bindings](Functions-(Bindings))
 
 - [`input_default_key(key, verb, [variant])`](input_default_key)
-- [`input_default_button(button, verb, [variant])`](input_default_button)
-- [`input_default_axis(axis, verb, [variant])`](input_default_axis)
+- [`input_default_gp_button(button, verb, [variant])`](input_default_gp_button)
+- [`input_default_gp_axis(axis, verb, [variant])`](input_default_gp_axis)
 - [`input_default_mouse_button(button, verb, [variant])`](input_default_mouse_button)
 - [`input_default_mouse_wheel_up(verb, [variant])`](input_default_mouse_wheel_up)
 - [`input_default_mouse_wheel_down(verb, [variant])`](input_default_mouse_wheel_down)
