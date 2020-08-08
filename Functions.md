@@ -52,6 +52,12 @@
 - [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](https://github.com/JujuAdams/input3/wiki/input_bindings_copy)
 - [`input_bindings_reset([playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bindings_reset)
 
+*Rebinding*
+
+- [`input_rebind_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_rebind_start)
+- [`input_rebind_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
+- [`input_rebind_is_started()`](https://github.com/JujuAdams/input3/wiki/input_rebind_is_started)
+
 *Cursor*
 
 - [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
