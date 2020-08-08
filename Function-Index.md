@@ -64,4 +64,3 @@
 - [`input_hotswap_start(playerIndex)`](Functions-(Other)#input_hotswap_start)
 - [`input_hotswap_end()`](Functions-(Other)#input_hotswap_end)
 - [`input_key_to_name(key)`](Functions-(Other)#input_key_to_name)
-- [`input_name_to_key(key)`](Functions-(Other)#input_name_to_key)
