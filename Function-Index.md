@@ -18,14 +18,14 @@
 - [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_release)
 - [`input_value(verb, [playerIndex])`](Functions-(Getters)#input_value)
 
-### [Bindings](Functions-(Bindings))
+### [Default Bindings](Functions-(Default-Bindings))
 
-- [`input_default_key(key, verb, [variant])`](Functions-(Bindings)#input_default_key)
-- [`input_default_gp_button(button, verb, [variant])`](Functions-(Bindings)#input_default_gp_button)
-- [`input_default_gp_axis(axis, verb, [variant])`](Functions-(Bindings)#input_default_gp_axis)
-- [`input_default_mouse_button(button, verb, [variant])`](Functions-(Bindings)#input_default_mouse_button)
-- [`input_default_mouse_wheel_up(verb, [variant])`](Functions-(Bindings)#input_default_mouse_wheel_up)
-- [`input_default_mouse_wheel_down(verb, [variant])`](Functions-(Bindings)#input_default_mouse_wheel_down)
+- [`input_default_key(key, verb, [variant])`](Functions-(Default-Bindings)#input_default_key)
+- [`input_default_gp_button(button, verb, [variant])`](Functions-(Default-Bindings)#input_default_gp_button)
+- [`input_default_gp_axis(axis, verb, [variant])`](Functions-(Default-Bindings)#input_default_gp_axis)
+- [`input_default_mouse_button(button, verb, [variant])`](Functions-(Default-Bindings)#input_default_mouse_button)
+- [`input_default_mouse_wheel_up(verb, [variant])`](Functions-(Default-Bindings)#input_default_mouse_wheel_up)
+- [`input_default_mouse_wheel_down(verb, [variant])`](Functions-(Default-Bindings)#input_default_mouse_wheel_down)
 
 ### [Binding Management](Functions-(Binding-Management))
 
