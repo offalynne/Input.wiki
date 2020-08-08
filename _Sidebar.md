@@ -1,3 +1,5 @@
-[Home](https://github.com/JujuAdams/vinyl/wiki)
+[Home](Home)
 
-[Functions](https://github.com/JujuAdams/input3/wiki/Functions)
+[Functions](Functions)
+
+[Configuration](__input_config)
