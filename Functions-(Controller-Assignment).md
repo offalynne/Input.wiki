@@ -1,6 +1,6 @@
-### `input_assignment_start(leaveVerb, maxPlayers)`
+### `input_assignment_tick(leaveVerb, maxPlayers)`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Integer, a value from enum `INPUT_ASSIGNMENT_STATE` (see below)
 
 |Name        |Datatype                  |Purpose                                                                                    |
 |------------|--------------------------|-------------------------------------------------------------------------------------------|
@@ -8,27 +8,3 @@
 |`maxPlayers`|integer                   |Number of players that are allowed to join the game|
 
 If `maxPlayers` is `1` then players cannot abort controller assignment.
-
-&nbsp;
-
-&nbsp;
-
-### `input_assignment_result()`
-
-*Returns:* N/A (`undefined`)
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
-
-&nbsp;
-
-&nbsp;
-
-### `input_assignment_end()`
-
-*Returns:* N/A (`undefined`)
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
