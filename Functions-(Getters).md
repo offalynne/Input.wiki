@@ -2,11 +2,11 @@
 
 *Returns:*
 
-|Name              |Datatype                 |Purpose                                             |
-|------------------|-------------------------|----------------------------------------------------|
-|`verb`            |                         |[Input source](Sources) to set for this player      |
-|`[playerIndex]`   |integer                  |Player to target. If not specified, player 0 is used|
-|`[bufferDuration]`|frames/millisecond       |[Input source](Sources) to set for this player      |
+|Name              |Datatype|Purpose                                             |
+|------------------|--------|----------------------------------------------------|
+|`verb`            |        |[Input source](Sources) to set for this player      |
+|`[playerIndex]`   |integer |Player to target. If not specified, player 0 is used|
+|`[bufferDuration]`|[frames/millisecond](Functions-(System)#__input_config)|[Input source](Sources) to set for this player      |
 
 &nbsp;
 
