@@ -29,7 +29,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |--------|----|-------|
 |None    |    |       |
 
-Must be called once every frame in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event.
+Must be called **once** every frame in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event (typically in a persistent instance).
 
 &nbsp;
 
@@ -43,4 +43,4 @@ Must be called once every frame in the [Begin Step](https://manual.yoyogames.com
 |--------|----|-------|
 |None    |    |       |
 
-Must be called once every frame in the [Async System](https://docs.yoyogames.com/source/dadiospice/001_advanced%20use/more%20about%20async%20events/system%20event.html) event.
+Must be called every frame in the [Async System](https://docs.yoyogames.com/source/dadiospice/001_advanced%20use/more%20about%20async%20events/system%20event.html) event (typically in a persistent instance).
