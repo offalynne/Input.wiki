@@ -14,6 +14,18 @@
 &nbsp;
 
 ### `input_consume(verb, [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype      |Purpose                                             |
+|---------------|--------------|----------------------------------------------------|
+|`verb`         |string/numeric|Verb to consume                                     |
+|`[playerIndex]`|integer       |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
 ### `input_hotswap_start(playerIndex)`
 ### `input_hotswap_end()`
 ### `input_key_to_name(key)`
