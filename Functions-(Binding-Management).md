@@ -7,7 +7,7 @@
 |`verb`         |string/numeric |Verb to target                                                  |
 |`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
 |`[verb]`       |string/numeric |Variant to target. If not specified, variant `"default"` is used|
-|`[source]      |[`INPUT_SOURCE`](Sources)|[Input source](Sources) to target. If not specified, the player's current source will be used|
+|`[source]`     |[`INPUT_SOURCE`](Sources)|[Input source](Sources) to target. If not specified, the player's current source will be used|
 
 &nbsp;
 
@@ -34,13 +34,24 @@
 
 |Name           |Datatype|Purpose                                                                                              |
 |---------------|--------|-----------------------------------------------------------------------------------------------------|
-|`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)
+|`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                                 |
 
 &nbsp;
 
 &nbsp;
 
-### `input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`
+### `input_bindings_copy(source, destination)`
+
+*Returns:* N/A (`undefined`)
+
+|Name         |Datatype|Purpose                     |
+|-------------|--------|----------------------------|
+|`source`     |integer |Player to copy bindings from|
+|`destination`|integer |Player to copy bindings to  |
+
+&nbsp;
+
+&nbsp;
 
 ### `input_bindings_reset([playerIndex], [source])`
