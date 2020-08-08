@@ -26,7 +26,7 @@
 
 ### `input_rebind_result()`
 
-*Returns:* New [binding struct](Binding-Struct)
+*Returns:* New [binding struct](Binding-Struct), or `undefined` if the **Rebinding** feature is not active
 
 |Argument|Name|Purpose|
 |--------|----|-------|
