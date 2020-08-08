@@ -60,6 +60,12 @@
 - [`input_rebind_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
 - [`input_rebind_is_started()`](https://github.com/JujuAdams/input3/wiki/input_rebind_is_started)
 
+*Controller Assignment*
+
+- [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
+- [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
+- [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
+
 *Cursor*
 
 - [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
@@ -76,8 +82,5 @@
 - [`input_consume(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_consume)
 - [`input_hotswap_start(playerIndex)`](https://github.com/JujuAdams/input3/wiki/input_hotswap_start)
 - [`input_hotswap_end()`](https://github.com/JujuAdams/input3/wiki/input_hotswap_end)
-- [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
-- [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
-- [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
 - [`input_key_to_name(key)`](https://github.com/JujuAdams/input3/wiki/input_key_to_name)
 - [`input_name_to_key(key)`](https://github.com/JujuAdams/input3/wiki/input_name_to_key)
