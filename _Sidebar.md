@@ -4,7 +4,7 @@
 
 [Input Source](Sources)
 
-[Binding](Binding-Struct)
+[Binding Struct](Binding-Struct)
 
 [Verbs and Variants](Verbs-and-Variants)
 
