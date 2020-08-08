@@ -1,7 +1,4 @@
 ```GML
-#macro INPUT_DEFAULT  -1  //Special constant for use with input_bind_*()
-                          //functions to set the default bindings
-
 #macro INPUT_MAX_PLAYERS  4
 
 #macro INPUT_DEFAULT_MIN_THRESHOLD  0.3
@@ -36,16 +33,15 @@
 - [`input_check_press(verb, [playerIndex], [bufferDuration])`](https://github.com/JujuAdams/input3/wiki/input_check_press)
 - [`input_check_release(verb, [playerIndex], [bufferDuration])`](https://github.com/JujuAdams/input3/wiki/input_check_release)
 - [`input_value(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_value)
-- [`input_raw(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_raw)
 
 *Bindings*
 
-- [`input_bind_key(key, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_key)
-- [`input_bind_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_button)
-- [`input_bind_axis(axis, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_axis)
-- [`input_bind_mouse_button(button, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_button)
-- [`input_bind_mouse_wheel_up(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_up)
-- [`input_bind_mouse_wheel_down(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_mouse_wheel_down)
+- [`input_default_key(key, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_key)
+- [`input_default_button(button, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_button)
+- [`input_default_axis(axis, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_axis)
+- [`input_default_mouse_button(button, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_mouse_button)
+- [`input_default_mouse_wheel_up(verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_mouse_wheel_up)
+- [`input_default_mouse_wheel_down(verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_mouse_wheel_down)
 
 *Binding Management*
 
@@ -58,7 +54,7 @@
 
 *Cursor*
 
-- [`input_cursor_boolean(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
+- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
 - [`input_cursor_axis(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_axis)
 - [`input_cursor_set(x, y, [maxTravel], [playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_set)
 - [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_limit_box)
