@@ -55,3 +55,15 @@
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
+## `input_players_connected()`
+
+*Returns:* Integer, the number of players with connected devices
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
