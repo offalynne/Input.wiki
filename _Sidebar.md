@@ -1,6 +1,6 @@
 [Home](Home)
 
-[[Sources]]
+[Input Sources](Sources)
 
 [Configuration](Functions-(System)#__input_config)
 
