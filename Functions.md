@@ -4,6 +4,8 @@
 #macro INPUT_DEFAULT_MIN_THRESHOLD  0.3
 #macro INPUT_DEFAULT_MAX_THRESHOLD  1.0
 
+#macro INPUT_BINDINGS_PER_GAMEPAD_TYPE  false
+
 #macro INPUT_BUFFERED_REALTIME  false  //Set to <true> to use milliseconds instead
                                        //of frames for input_check_*() functions
 
