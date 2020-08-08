@@ -1,5 +1,7 @@
 [Home](Home)
 
+[[Sources]]
+
 [Configuration](Functions-(System)#__input_config)
 
 [Function Index](Function-Index)
@@ -16,5 +18,3 @@
 - [Other](Functions-(Other))
 
 </details>
-
-[[Sources]]
