@@ -16,6 +16,18 @@
 
 ### `input_bindings_write(pretty, [playerIndex])`
 
+*Returns:* JSON as a string
+
+|Name           |Datatype|Purpose                                                                                              |
+|---------------|--------|-----------------------------------------------------------------------------------------------------|
+|`pretty`       |boolean |Set to `true` to format the returned string for human readability. Set to `false` for faster encoding|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                                 |
+
+&nbsp;
+
+&nbsp;
+
+
 ### `input_bindings_read(string, [playerIndex])`
 
 ### `input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`
