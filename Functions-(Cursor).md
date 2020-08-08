@@ -29,6 +29,20 @@
 &nbsp;
 
 ### `input_cursor_move(x, y, [maxSpeed], [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`x`            |real    |Target x position for the cursor                    |
+|`y`            |real    |Target y position for the cursor                    |
+|`[maxDistance]`|real    |Maximum distance to move towards the given target   |
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
 ### `input_cursor_limit_box(left, top, right, bottom, [playerIndex])`
 ### `input_cursor_limit_circle(x, y, radius, [playerIndex])`
 ### `input_cursor_x([playerIndex])`
