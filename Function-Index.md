@@ -61,8 +61,8 @@
 
 ### [Other](Functions-(Other))
 
-- [`input_axis_threshold(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold)
+- [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_set)
+- [`input_axis_threshold_get(axis, [playerIndex])`](Functions-(Other)#input_axis_threshold_get)
 - [`input_consume(verb, [playerIndex])`](Functions-(Other)#input_consume)
-- [`input_hotswap_start(playerIndex)`](Functions-(Other)#input_hotswap_start)
-- [`input_hotswap_end()`](Functions-(Other)#input_hotswap_end)
+- [`input_hotswap(playerIndex)`](Functions-(Other)#input_hotswap)
 - [`input_key_to_name(key)`](Functions-(Other)#input_key_to_name)
