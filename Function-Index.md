@@ -11,6 +11,7 @@
 - [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(Players)#input_player_gamepad_set)
 - [`input_player_gamepad_get([playerIndex])`](Functions-(Players)#input_player_gamepad_get)
 - [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connected)
+- [`input_players_connected()`](Functions-(Controller-Assignment)#input_players_connected)
 
 ### [Getters](Functions-(Getters))
 
