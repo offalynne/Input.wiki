@@ -44,6 +44,21 @@
 &nbsp;
 
 ### `input_cursor_limit_box(left, top, right, bottom, [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`left`         |real    |Left-hand limit of the cursor                       |
+|`top`          |real    |Top limit of the cursor                             |
+|`right`        |real    |Right-hand limit of the cursor                      |
+|`bottom`       |real    |Bottom limit of the cursor                          |
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
 ### `input_cursor_limit_circle(x, y, radius, [playerIndex])`
 ### `input_cursor_x([playerIndex])`
 ### `input_cursor_y([playerIndex])`
