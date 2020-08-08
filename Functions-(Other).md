@@ -56,4 +56,4 @@
 
 |Name |Datatype|Purpose       |
 |-----|--------|--------------|
-|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to bind|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to target|
