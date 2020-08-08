@@ -6,63 +6,63 @@
 
 *Player Setup*
 
-- [`input_player_source_set(source, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_source_set)
-- [`input_player_source_get([playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_source_get)
-- [`input_player_gamepad_set(gamepad, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_gamepad_set)
-- [`input_player_gamepad_get([playerIndex])`](https://github.com/JujuAdams/input3/wiki/player_gamepad_get)
+- [`input_player_source_set(source, [playerIndex])`](input_player_source_set)
+- [`input_player_source_get([playerIndex])`](input_player_source_get)
+- [`input_player_gamepad_set(gamepad, [playerIndex])`](input_player_gamepad_set)
+- [`input_player_gamepad_get([playerIndex])`](input_player_gamepad_get)
 
 *Getters*
 
-- [`input_check(verb, [playerIndex], [bufferDuration])`](https://github.com/JujuAdams/input3/wiki/input_check)
-- [`input_check_press(verb, [playerIndex], [bufferDuration])`](https://github.com/JujuAdams/input3/wiki/input_check_press)
-- [`input_check_release(verb, [playerIndex], [bufferDuration])`](https://github.com/JujuAdams/input3/wiki/input_check_release)
-- [`input_value(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_value)
+- [`input_check(verb, [playerIndex], [bufferDuration])`](input_check)
+- [`input_check_press(verb, [playerIndex], [bufferDuration])`](input_check_press)
+- [`input_check_release(verb, [playerIndex], [bufferDuration])`](input_check_release)
+- [`input_value(verb, [playerIndex])`](input_value)
 
 *Bindings*
 
-- [`input_default_key(key, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_key)
-- [`input_default_button(button, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_button)
-- [`input_default_axis(axis, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_axis)
-- [`input_default_mouse_button(button, verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_mouse_button)
-- [`input_default_mouse_wheel_up(verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_mouse_wheel_up)
-- [`input_default_mouse_wheel_down(verb, [variant])`](https://github.com/JujuAdams/input3/wiki/input_default_mouse_wheel_down)
+- [`input_default_key(key, verb, [variant])`](input_default_key)
+- [`input_default_button(button, verb, [variant])`](input_default_button)
+- [`input_default_axis(axis, verb, [variant])`](input_default_axis)
+- [`input_default_mouse_button(button, verb, [variant])`](input_default_mouse_button)
+- [`input_default_mouse_wheel_up(verb, [variant])`](input_default_mouse_wheel_up)
+- [`input_default_mouse_wheel_down(verb, [variant])`](input_default_mouse_wheel_down)
 
 *Binding Management*
 
-- [`input_binding_get(source, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_bind_get)
-- [`input_binding_reset(source, verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_binding_clear)
-- [`input_bindings_write(pretty, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bindings_write)
-- [`input_bindings_read(string, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bindings_read)
-- [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](https://github.com/JujuAdams/input3/wiki/input_bindings_copy)
-- [`input_bindings_reset([playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_bindings_reset)
+- [`input_binding_get(source, verb, [playerIndex], [variant])`](input_binding_get)
+- [`input_binding_reset(source, verb, [playerIndex], [variant])`](input_binding_reset)
+- [`input_bindings_write(pretty, [playerIndex])`](input_bindings_write)
+- [`input_bindings_read(string, [playerIndex])`](input_bindings_read)
+- [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](input_bindings_copy)
+- [`input_bindings_reset([playerIndex])`](input_bindings_reset)
 
 *Rebinding*
 
-- [`input_rebind_start(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_rebind_start)
-- [`input_rebind_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
-- [`input_rebind_is_started()`](https://github.com/JujuAdams/input3/wiki/input_rebind_is_started)
+- [`input_rebind_start(verb, [playerIndex], [variant])`](input_rebind_start)
+- [`input_rebind_end()`](input_rebind_end)
+- [`input_rebind_is_started()`](input_rebind_is_started)
 
 *Controller Assignment*
 
-- [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_assignment_start)
-- [`input_assignment_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
-- [`input_assignment_is_aborted()`](https://github.com/JujuAdams/input3/wiki/input_assignment_is_aborted)
+- [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](input_assignment_start)
+- [`input_assignment_end()`](input_assignment_end)
+- [`input_assignment_is_aborted()`](input_assignment_is_aborted)
 
 *Cursor*
 
-- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_boolean)
-- [`input_cursor_axis(axisX, axisY, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_axis)
-- [`input_cursor_move(x, y, [maxSpeed], [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_move)
-- [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_limit_box)
-- [`input_cursor_limit_circle(x, y, radius, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_cursor_limit_circle)
-- [`input_cursor_x([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_x)
-- [`input_cursor_y([playerIndex])`](https://github.com/JujuAdams/input3/wiki/cursor_y)
+- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](input_cursor_4dir)
+- [`input_cursor_axis(axisX, axisY, [playerIndex])`](input_cursor_axis)
+- [`input_cursor_move(x, y, [maxSpeed], [playerIndex])`](input_cursor_move)
+- [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](input_cursor_limit_box)
+- [`input_cursor_limit_circle(x, y, radius, [playerIndex])`](input_cursor_limit_circle)
+- [`input_cursor_x([playerIndex])`](input_cursor_x)
+- [`input_cursor_y([playerIndex])`](input_cursor_y)
 
 *Other*
 
-- [`input_axis_threshold(axis, min, max, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_axis_threshold)
-- [`input_consume(verb, [playerIndex])`](https://github.com/JujuAdams/input3/wiki/input_consume)
-- [`input_hotswap_start(playerIndex)`](https://github.com/JujuAdams/input3/wiki/input_hotswap_start)
-- [`input_hotswap_end()`](https://github.com/JujuAdams/input3/wiki/input_hotswap_end)
-- [`input_key_to_name(key)`](https://github.com/JujuAdams/input3/wiki/input_key_to_name)
-- [`input_name_to_key(key)`](https://github.com/JujuAdams/input3/wiki/input_name_to_key)
+- [`input_axis_threshold(axis, min, max, [playerIndex])`](input_axis_threshold)
+- [`input_consume(verb, [playerIndex])`](input_consume)
+- [`input_hotswap_start(playerIndex)`](input_hotswap_start)
+- [`input_hotswap_end()`](input_hotswap_end)
+- [`input_key_to_name(key)`](input_key_to_name)
+- [`input_name_to_key(key)`](input_name_to_key)
