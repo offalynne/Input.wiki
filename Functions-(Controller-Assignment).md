@@ -4,7 +4,6 @@
 
 |Name        |Datatype                  |Purpose                                                                                    |
 |------------|--------------------------|-------------------------------------------------------------------------------------------|
-|`joinVerb`  |[Verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that lets a player join the game                                |
 |`leaveVerb` |[Verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that lets a player leave the game or abort controller assignment|
 |`maxPlayers`|integer                   |Number of players that are allowed to join the game|
 
