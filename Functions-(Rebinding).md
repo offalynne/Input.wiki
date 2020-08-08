@@ -12,9 +12,9 @@
 
 &nbsp;
 
-### `input_rebind_end()`
+### `input_rebind_result()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* New [binding struct](Binding-Struct), or `undefined` if the **Rebinding** feature is not active
 
 |Argument|Name|Purpose|
 |--------|----|-------|
@@ -24,9 +24,9 @@
 
 &nbsp;
 
-### `input_rebind_result()`
+### `input_rebind_end()`
 
-*Returns:* New [binding struct](Binding-Struct), or `undefined` if the **Rebinding** feature is not active
+*Returns:* N/A (`undefined`)
 
 |Argument|Name|Purpose|
 |--------|----|-------|
