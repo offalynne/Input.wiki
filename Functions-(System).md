@@ -10,8 +10,6 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 **You should edit this script to customise Input for your own purposes.**
 
-&nbsp;
-
 ```GML
 #macro INPUT_MAX_PLAYERS  4
 
