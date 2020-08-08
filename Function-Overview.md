@@ -6,17 +6,17 @@
 
 ### [Players](Functions-(Players))
 
-- [`input_player_source_set(source, [playerIndex])`](input_player_source_set)
-- [`input_player_source_get([playerIndex])`](input_player_source_get)
-- [`input_player_gamepad_set(gamepad, [playerIndex])`](input_player_gamepad_set)
-- [`input_player_gamepad_get([playerIndex])`](input_player_gamepad_get)
+- [`input_player_source_set(source, [playerIndex])`](Functions-(System)#input_player_source_set)
+- [`input_player_source_get([playerIndex])`](Functions-(System)#input_player_source_get)
+- [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(System)#input_player_gamepad_set)
+- [`input_player_gamepad_get([playerIndex])`](Functions-(System)#input_player_gamepad_get)
 
 ### [Getters](Functions-(Getters))
 
-- [`input_check(verb, [playerIndex], [bufferDuration])`](input_check)
-- [`input_check_press(verb, [playerIndex], [bufferDuration])`](input_check_press)
-- [`input_check_release(verb, [playerIndex], [bufferDuration])`](input_check_release)
-- [`input_value(verb, [playerIndex])`](input_value)
+- [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check)
+- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_press)
+- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_release)
+- [`input_value(verb, [playerIndex])`](Functions-(Getters)#input_value)
 
 ### [Bindings](Functions-(Bindings))
 
