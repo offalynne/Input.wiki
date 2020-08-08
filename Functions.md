@@ -54,7 +54,7 @@
 
 *Rebinding*
 
-- [`input_rebind_start(joinVerb, leaveVerb, maxPlayers)`](https://github.com/JujuAdams/input3/wiki/input_rebind_start)
+- [`input_rebind_start(verb, [playerIndex], [variant])`](https://github.com/JujuAdams/input3/wiki/input_rebind_start)
 - [`input_rebind_end()`](https://github.com/JujuAdams/input3/wiki/input_assignment_end)
 - [`input_rebind_is_started()`](https://github.com/JujuAdams/input3/wiki/input_rebind_is_started)
 
