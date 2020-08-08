@@ -1,6 +1,6 @@
-### `input_binding_get(source, verb, [playerIndex], [variant])`
+### `input_binding_get(verb, [playerIndex], [variant], [source])`
 
-### `input_binding_reset(source, verb, [playerIndex], [variant])`
+### `input_binding_reset(verb, [playerIndex], [variant], [source])`
 
 ### `input_bindings_write(pretty, [playerIndex])`
 
@@ -8,4 +8,4 @@
 
 ### `input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`
 
-### `input_bindings_reset([playerIndex])`
+### `input_bindings_reset([playerIndex], [source])`
