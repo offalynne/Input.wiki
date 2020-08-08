@@ -16,7 +16,7 @@
 
 ### `input_bindings_write(pretty, [playerIndex])`
 
-*Returns:* JSON as a string
+*Returns:* JSON encoded as a string
 
 |Name           |Datatype|Purpose                                                                                              |
 |---------------|--------|-----------------------------------------------------------------------------------------------------|
