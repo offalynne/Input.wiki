@@ -1,4 +1,4 @@
-### `input_assignment_start(joinVerb, leaveVerb, maxPlayers)`
+### `input_assignment_start(leaveVerb, maxPlayers)`
 
 *Returns:* N/A (`undefined`)
 
