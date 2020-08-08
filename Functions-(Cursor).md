@@ -4,10 +4,10 @@
 
 |Name       |Datatype                  |Purpose                                               |
 |-----------|--------------------------|------------------------------------------------------|
-|`verbUp`   |[Verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor up   |
-|`verbDown` |[Verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor down |
-|`verbLeft` |[Verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor left |
-|`verbRight`|[Verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor right|
+|`verbUp`   |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor up   |
+|`verbDown` |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor down |
+|`verbLeft` |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor left |
+|`verbRight`|[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that moves the cursor right|
 
 &nbsp;
 
@@ -60,5 +60,19 @@
 &nbsp;
 
 ### `input_cursor_limit_circle(x, y, radius, [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype|Purpose                                                         |
+|---------------|--------|----------------------------------------------------------------|
+|`x`            |real    |x-position of the centre of the circular boundary for the cursor|
+|`y`            |real    |y-position of the centre of the circular boundary for the cursor|
+|`radius`       |real    |Radius of the cursor's circular boundary                        |
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
+
+&nbsp;
+
+&nbsp;
+
 ### `input_cursor_x([playerIndex])`
 ### `input_cursor_y([playerIndex])`
