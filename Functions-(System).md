@@ -33,6 +33,8 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 &nbsp;
 
+&nbsp;
+
 ## `input_update()`
 
 *Returns:* N/A (`undefined`)
@@ -42,6 +44,8 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |None    |    |       |
 
 Must be called once every frame in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event.
+
+&nbsp;
 
 &nbsp;
 
