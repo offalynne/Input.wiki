@@ -1,1 +1,1 @@
- 
+[Functions](https://github.com/JujuAdams/input3/wiki/Functions)
