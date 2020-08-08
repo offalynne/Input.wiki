@@ -1,4 +1,4 @@
-### `input_rebind_start(verb, [playerIndex], [variant])`
+### `input_rebind_tick(verb, [playerIndex], [variant])`
 
 *Returns:* N/A (`undefined`)
 
