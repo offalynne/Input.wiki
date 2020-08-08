@@ -9,3 +9,15 @@
 |`abortFunction`|function/method|Callback function that is executed when a player tries to abort controller assignment (tries to leave with zero players connected)|
 
 If `maxPlayers` is `1` then players cannot abort controller assignment.
+
+&nbsp;
+
+&nbsp;
+
+### `input_hotswap([playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype      |Purpose                                             |
+|---------------|--------------|----------------------------------------------------|
+|`[playerIndex]`|integer       |Player to target. If not specified, player 0 is used|
