@@ -32,16 +32,11 @@
 ### [Binding Management](Functions-(Binding-Management))
 
 - [`input_binding_get(verb, [playerIndex], [variant], [source])`](Functions-(Binding-Management)#input_binding_get)
+- [`input_rebind_tick(verb, [playerIndex], [variant])`](Functions-(Rebinding)#input_rebind_start)
 - [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_reset)
 - [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_write)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_read)
 - [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](Functions-(Binding-Management)#input_bindings_copy)
-
-### [Rebinding](Functions-(Rebinding))
-
-- [`input_rebind_start(verb, [playerIndex], [variant])`](Functions-(Rebinding)#input_rebind_start)
-- [`input_rebind_result()`](Functions-(Rebinding)#input_rebind_result)
-- [`input_rebind_end()`](Functions-(Rebinding)#input_rebind_end)
 
 ### [Controller Assignment](Functions-(Controller-Assignment))
 
