@@ -1,7 +1,6 @@
 <details><summary>Functions</summary>
-**System**
+### System ###
     
 [[input_update]]
     
-</details>
 </details>
