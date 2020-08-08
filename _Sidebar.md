@@ -7,17 +7,11 @@
 
 - [System](Functions-(System))
 - [Players](Functions-(Players))
-
 - [System](Functions-(System))
-
 - [System](Functions-(System))
-
 - [System](Functions-(System))
-
 - [System](Functions-(System))
-
 - [System](Functions-(System))
-
 - [System](Functions-(System))
 
 </details>
