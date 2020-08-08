@@ -43,3 +43,15 @@
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
+## `input_player_connected([playerIndex])`
+
+*Returns:* Boolean, whether the player's device is connected
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
