@@ -38,8 +38,8 @@
 ### [Rebinding](Functions-(Rebinding))
 
 - [`input_rebind_start(verb, [playerIndex], [variant])`](Functions-(Rebinding)#input_rebind_start)
+- [`input_rebind_result()`](Functions-(Rebinding)#input_rebind_result)
 - [`input_rebind_end()`](Functions-(Rebinding)#input_rebind_end)
-- [`input_rebind_is_started()`](Functions-(Rebinding)#input_rebind_is_started)
 
 ### [Controller Assignment](Functions-(Controller-Assignment))
 
