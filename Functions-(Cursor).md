@@ -28,14 +28,14 @@
 
 &nbsp;
 
-### `input_cursor_move(x, y, [maxSpeed], [playerIndex])`
+### `input_cursor_move(targetX, targetY, [maxSpeed], [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
-|`x`            |real    |Target x position for the cursor                    |
-|`y`            |real    |Target y position for the cursor                    |
+|`targetX`      |real    |Target x position for the cursor                    |
+|`targetY`      |real    |Target y position for the cursor                    |
 |`[maxDistance]`|real    |Maximum distance to move towards the given target   |
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
