@@ -38,7 +38,7 @@
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_read)
 - [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](Functions-(Binding-Management)#input_bindings_copy)
 
-### [Controller Assignment](Functions-(Controller-Assignment))
+### [Device Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`](Functions-(Controller-Assignment)#input_assignment_tick)
 - [`input_hotswap([playerIndex])`](Functions-(Controller-Assignment)#input_hotswap)
