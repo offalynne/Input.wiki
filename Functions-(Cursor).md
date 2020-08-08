@@ -22,7 +22,7 @@
 |`axisX`        |integer                      |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) that controls x-axis movement of the cursor|
 |`axisY`        |integer                      |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) that controls y-axis movement of the cursor|
 |`[playerIndex]`|integer                      |Player to target. If not specified, player 0 is used                        |
-|`[variant]`    |[variant](Verbs-and-Variants)|[Variant](Verbs-and-Variants). If not specified, variant `"default"` is used|
+|`[variant]`    |[variant](Verbs-and-Variants)|[Variant](Verbs-and-Variants) to set. If not specified, variant `"default"` is used|
 
 &nbsp;
 
