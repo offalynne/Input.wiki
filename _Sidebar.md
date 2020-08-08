@@ -7,12 +7,13 @@
 
 - [System](Functions-(System))
 - [Players](Functions-(Players))
-- [System](Functions-(System))
-- [System](Functions-(System))
-- [System](Functions-(System))
-- [System](Functions-(System))
-- [System](Functions-(System))
-- [System](Functions-(System))
+- [Getters](Functions-(Getters))
+- [Bindings](Functions-(Bindings))
+- [Binding Management](Functions-(Binding-Management))
+- [Rebinding](Functions-(Rebinding))
+- [Controller Assignment](Functions-(Controller-Assignment))
+- [Cursor](Functions-(Cursor))
+- [Other](Functions-(Other))
 
 </details>
 
