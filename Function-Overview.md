@@ -4,21 +4,21 @@
 - [`input_update()`](Functions-(System)#input_update)
 - [`input_async_system_event()`](Functions-(System)#input_async_system_event)
 
-*Player Setup*
+### [Players](Functions-(Players))
 
 - [`input_player_source_set(source, [playerIndex])`](input_player_source_set)
 - [`input_player_source_get([playerIndex])`](input_player_source_get)
 - [`input_player_gamepad_set(gamepad, [playerIndex])`](input_player_gamepad_set)
 - [`input_player_gamepad_get([playerIndex])`](input_player_gamepad_get)
 
-*Getters*
+### [Getters](Functions-(Getters))
 
 - [`input_check(verb, [playerIndex], [bufferDuration])`](input_check)
 - [`input_check_press(verb, [playerIndex], [bufferDuration])`](input_check_press)
 - [`input_check_release(verb, [playerIndex], [bufferDuration])`](input_check_release)
 - [`input_value(verb, [playerIndex])`](input_value)
 
-*Bindings*
+### [Bindings](Functions-(Bindings))
 
 - [`input_default_key(key, verb, [variant])`](input_default_key)
 - [`input_default_button(button, verb, [variant])`](input_default_button)
@@ -27,7 +27,7 @@
 - [`input_default_mouse_wheel_up(verb, [variant])`](input_default_mouse_wheel_up)
 - [`input_default_mouse_wheel_down(verb, [variant])`](input_default_mouse_wheel_down)
 
-*Binding Management*
+### [Binding Management](Functions-(Binding-Management))
 
 - [`input_binding_get(source, verb, [playerIndex], [variant])`](input_binding_get)
 - [`input_binding_reset(source, verb, [playerIndex], [variant])`](input_binding_reset)
@@ -36,19 +36,19 @@
 - [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](input_bindings_copy)
 - [`input_bindings_reset([playerIndex])`](input_bindings_reset)
 
-*Rebinding*
+### [Rebinding](Functions-(Rebinding))
 
 - [`input_rebind_start(verb, [playerIndex], [variant])`](input_rebind_start)
 - [`input_rebind_end()`](input_rebind_end)
 - [`input_rebind_is_started()`](input_rebind_is_started)
 
-*Controller Assignment*
+### [Controller Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_start(joinVerb, leaveVerb, maxPlayers)`](input_assignment_start)
 - [`input_assignment_end()`](input_assignment_end)
 - [`input_assignment_is_aborted()`](input_assignment_is_aborted)
 
-*Cursor*
+### [Cursor](Functions-(Cursor))
 
 - [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight, [playerIndex])`](input_cursor_4dir)
 - [`input_cursor_axis(axisX, axisY, [playerIndex])`](input_cursor_axis)
@@ -58,7 +58,7 @@
 - [`input_cursor_x([playerIndex])`](input_cursor_x)
 - [`input_cursor_y([playerIndex])`](input_cursor_y)
 
-*Other*
+### [Other](Functions-(Other))
 
 - [`input_axis_threshold(axis, min, max, [playerIndex])`](input_axis_threshold)
 - [`input_consume(verb, [playerIndex])`](input_consume)
