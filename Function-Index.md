@@ -46,6 +46,7 @@
 ### [Controller Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`](Functions-(Controller-Assignment)#input_assignment_tick)
+- [`input_hotswap(playerIndex)`](Functions-(Other)#input_hotswap)
 
 ### [Cursor](Functions-(Cursor))
 
@@ -62,5 +63,4 @@
 - [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_set)
 - [`input_axis_threshold_get(axis, [playerIndex])`](Functions-(Other)#input_axis_threshold_get)
 - [`input_consume(verb, [playerIndex])`](Functions-(Other)#input_consume)
-- [`input_hotswap(playerIndex)`](Functions-(Other)#input_hotswap)
 - [`input_key_to_name(key)`](Functions-(Other)#input_key_to_name)
