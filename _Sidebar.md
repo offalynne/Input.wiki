@@ -1,5 +1,5 @@
 <details><summary>Functions</summary>
-<details><summary>System</summary>
+**System**
     
 [[input_update]]
     
