@@ -53,7 +53,7 @@
 - [`input_cursor_axis(axisX, axisY, [playerIndex], [variant])`](Functions-(Cursor)#input_cursor_axis)
 - [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_move)
 - [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_box)
-- [`input_cursor_limit_circle(x, y, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circle)
+- [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circle)
 - [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_x)
 - [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_y)
 
