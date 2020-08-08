@@ -55,3 +55,10 @@
 &nbsp;
 
 ### `input_bindings_reset([playerIndex], [source])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype       |Purpose                                                         |
+|---------------|---------------|----------------------------------------------------------------|
+|`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
+|`[source]`     |[`INPUT_SOURCE`](Sources)|[Input source](Sources) to target. If not specified, the player's current source will be used|
