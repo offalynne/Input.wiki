@@ -75,4 +75,21 @@
 &nbsp;
 
 ### `input_cursor_x([playerIndex])`
+
+*Returns:* Real, the x-position of the cursor for the given player
+
+|Name           |Datatype|Purpose                                                         |
+|---------------|--------|----------------------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
+
+&nbsp;
+
+&nbsp;
+
 ### `input_cursor_y([playerIndex])`
+
+*Returns:* Real, the y-position of the cursor for the given player
+
+|Name           |Datatype|Purpose                                                         |
+|---------------|--------|----------------------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
