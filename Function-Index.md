@@ -46,7 +46,7 @@
 ### [Controller Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`](Functions-(Controller-Assignment)#input_assignment_tick)
-- [`input_hotswap(playerIndex)`](Functions-(Controller-Assignment)#input_hotswap)
+- [`input_hotswap([playerIndex])`](Functions-(Controller-Assignment)#input_hotswap)
 
 ### [Cursor](Functions-(Cursor))
 
