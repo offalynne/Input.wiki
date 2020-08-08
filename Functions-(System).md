@@ -48,3 +48,11 @@ Must be called once every frame in the [Begin Step](https://manual.yoyogames.com
 &nbsp;
 
 ## `input_async_system_event()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+Must be called once every frame in the [Begin Step](https://docs.yoyogames.com/source/dadiospice/001_advanced%20use/more%20about%20async%20events/system%20event.html) event.
