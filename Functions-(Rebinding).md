@@ -14,12 +14,20 @@
 
 ### `input_rebind_end()`
 
-&nbsp;
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
 
 &nbsp;
 
-### `input_rebind_is_started()`
-
 &nbsp;
 
-&nbsp;
+### `input_rebind_result()`
+
+*Returns:* New [binding struct](Binding-Struct)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
