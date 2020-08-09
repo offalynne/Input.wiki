@@ -4,7 +4,7 @@
 
 *Concepts*
 
-[Input Source](Input-Source)
+[Input Source](Input-Sources)
 
 [Verbs and Alternate Bindings](Verbs-and-Alternate-Bindings)
 
