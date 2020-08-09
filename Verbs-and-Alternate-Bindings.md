@@ -4,7 +4,7 @@ Verbs are the basic input actions you want to expose to a player; this includes 
 
 When using Input, you'll need to define your own verb names. A verb name can be either a **string** or a **number**. It is recommend that you use an enum or some macros to store your verb names, but you're welcome to use whatever verb names suit you. See below for an example.
 
-Several functions also include an `[alternate]` argument. You can think of alternate bindings as input "slots" for each verb. This argument allows you to bind multiple similar inputs to the same verb for the same type of [input source](Input-Sources). This is used, for example, to allow WASD and arrow keys to simultaneously control player movement. `[alternate]` defaults to `0`, but increasing this integer will allow you to read and write alternate bindings. See below for an example.
+Several functions also include an `[alternate]` argument. You can think of alternate bindings as binding "slots" for each verb. This argument allows you to bind multiple similar inputs to the same verb for the same type of [input source](Input-Sources). This is used, for example, to allow WASD and arrow keys to simultaneously control player movement. `[alternate]` defaults to `0`, but increasing this integer will allow you to read and write alternate bindings. See below for an example.
 
 -----
 
