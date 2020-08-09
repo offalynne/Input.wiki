@@ -14,7 +14,7 @@
 
 ### `input_hotswap_tick([playerIndex])`
 
-*Returns:* Boolean, indicating whether the player's [input source](Input-Sources) was changed this frame
+*Returns:* Boolean, indicating whether the player's [input source](Input-Sources) and/or [gamepad](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) was changed this frame
 
 |Name           |Datatype      |Purpose                                             |
 |---------------|--------------|----------------------------------------------------|
