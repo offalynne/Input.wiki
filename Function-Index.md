@@ -41,7 +41,7 @@
 ### [Device Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Controller-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
-- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Controller-Assignment)#input_hotswapplayerindex)
+- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Controller-Assignment)#input_hotswap_tickplayerindex)
 
 ### [Cursor](Functions-(Cursor))
 
