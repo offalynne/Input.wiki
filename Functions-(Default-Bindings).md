@@ -26,7 +26,7 @@
 
 &nbsp;
 
-### `input_default_gp_axis(axis, invert, verb, [alternate])`
+### `input_default_gp_axis(axis, negative, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
