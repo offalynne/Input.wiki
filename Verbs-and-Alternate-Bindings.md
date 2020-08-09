@@ -74,3 +74,46 @@ if (input_check_press(eVerb.Shoot)) shoot_bullet(x, y);
 ```
 
 Did you notice how the Step event code didn't change at all? Because we're using a **verb interface**, all of our binding commands exist separately to our check functions. We can bind multiple kinds of input to the same verb and the relevant binding is used depending on what [input source](Input-Sources) the player is using.
+
+Let's add some alternate bindings:
+
+```GML
+//// Game Start event ////
+
+//Declare an enum that stores verb names
+enum eVerb
+{
+    Left,
+    Right,
+    Shoot,
+}
+
+//Bind keyboard controls to verbs
+input_default_key(vk_left, eVerb.Left);
+input_default_key(vk_right, eVerb.Right);
+input_default_key(vk_space, eVerb.Shoot);
+
+//Alternate keyboard bindings
+input_default_key(ord("A"), eVerb.Left, 1);
+input_default_key(ord("S"), eVerb.Right, 1);
+input_default_key(vk_enter, eVerb.Shoot, 1);
+
+//Bind gamepad controls to verbs
+input_default_gp_button(gp_dpadl, eVerb.Left);
+input_default_gp_button(gp_dpadr, eVerb.Right);
+input_default_gp_button(gp_face1, eVerb.Shoot);
+
+//Alternate gamepad bindings
+input_default_gp_axis(gp_axislh, true, eVerb.Left);
+input_default_gp_axis(gp_axislh, false, eVerb.Right);
+
+
+//// Step event ////
+
+//Move the player if the Leftor Down verb is activated
+if (input_check(eVerb.Left)) x -= 4;
+if (input_check(eVerb.Right)) x += 4;
+
+//If the player pressed the "Shoot" button, shoot a bullet
+if (input_check_press(eVerb.Shoot)) shoot_bullet(x, y);
+```
