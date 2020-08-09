@@ -36,7 +36,7 @@
 |---------------|--------|----------------------------------------------------|
 |`targetX`      |real    |Target x position for the cursor                    |
 |`targetY`      |real    |Target y position for the cursor                    |
-|`[maxDistance]`|real    |Maximum distance to move towards the given target   |
+|`[maxDistance]`|real    |Maximum distance to move towards the given target. If not specified, the cursor will jump to the target position instantly|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
 &nbsp;
