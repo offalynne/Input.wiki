@@ -8,7 +8,7 @@
 |`maxPlayers`|integer                   |Maximum number of players that are allowed to play the current game mode                   |
 |`leaveVerb` |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that lets a player leave the game or abort controller assignment|
 
-This function handles [input source](Input-Sources) assignment for you by using an internal system. Call this function every frame when you want to allow players to swap controllers for a multiplayer mode. You can also call this function when a player's gamepad loses connection and you want to allow them to reconnect it.
+This function handles [input source](Input-Sources) assignment for you by using an internal system. Call this function **every frame** when you want to allow players to swap controllers for a multiplayer mode. You can also call this function when a player's gamepad loses connection and you want to allow them to reconnect it.
 
 Players can join the game by pressing any button on their controller. Players can leave the game by activating the specified `leaveVerb` ([defined elsewhere by another function](Functions-(Default-Bindings))). If a player has not joined the game and activates `leaveVerb` then `input_assignment_tick()` will return `true` and you should return to the previous screen in your game. If no players had joined the game then the player that aborted source assignment will be set as player 0.
 
@@ -26,6 +26,6 @@ Players can join the game by pressing any button on their controller. Players ca
 |---------------|--------------|----------------------------------------------------|
 |`[playerIndex]`|integer       |Player to target. If not specified, player 0 is used|
 
-This function handles [input source](Input-Sources) and [gamepad](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) hotswapping for you by using an internal system. Call this function every frame when you want to allow a player to move between [input sources](Input-Sources) or [gamepads](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) without having to go through manual reassignment.
+This function handles [input source](Input-Sources) and [gamepad](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) hotswapping for you by using an internal system. Call this function **every frame** when you want to allow a player to move between [input sources](Input-Sources) or [gamepads](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) without having to go through manual reassignment.
 
 *N.B. Turn off hotswapping when in a multiplayer mode!*
