@@ -46,8 +46,7 @@
 
 ### [Cursor](Functions-(Cursor))
 
-- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight)`](Functions-(Cursor)#input_cursor_4dirverbup-verbdown-verbleft-verbright)
-- [`input_cursor_axis(axisX, axisY, [playerIndex], [alternate])`](Functions-(Cursor)#input_cursor_axisaxisx-axisy-playerindex-alternate)
+- [`input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight)`](Functions-(Cursor)#input_cursor_verbsverbup-verbdown-verbleft-verbright)
 - [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)
 - [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_boxleft-top-right-bottom-playerindex)
 - [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circlecentrex-centrey-radius-playerindex)
