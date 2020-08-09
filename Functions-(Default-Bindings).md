@@ -1,4 +1,4 @@
-### `input_default_key(key, verb, [variant])`
+### `input_default_key(key, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
@@ -12,7 +12,7 @@
 
 &nbsp;
 
-### `input_default_gp_button(button, verb, [variant])`
+### `input_default_gp_button(button, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
@@ -26,7 +26,7 @@
 
 &nbsp;
 
-### `input_default_gp_axis(axis, verb, [variant])`
+### `input_default_gp_axis(axis, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
@@ -40,7 +40,7 @@
 
 &nbsp;
 
-### `input_default_mouse_button(button, verb, [variant])`
+### `input_default_mouse_button(button, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
@@ -54,7 +54,7 @@
 
 &nbsp;
 
-### `input_default_mouse_wheel_up(verb, [variant])`
+### `input_default_mouse_wheel_up(verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
@@ -67,7 +67,7 @@
 
 &nbsp;
 
-### `input_default_mouse_wheel_down(verb, [variant])`
+### `input_default_mouse_wheel_down(verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
