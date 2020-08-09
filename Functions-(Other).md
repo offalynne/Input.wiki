@@ -35,7 +35,7 @@
 |`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to consume                                     |
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
-When a verb has been consumed, [check functions](Functions-(Getters)) that target the verb will return `false` for the remainder of the frame.
+When a verb has been consumed, [check functions](Functions-(Checkers)) that target the verb will return `false` for the remainder of the frame.
 
 &nbsp;
 
