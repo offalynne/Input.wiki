@@ -26,13 +26,14 @@
 
 &nbsp;
 
-### `input_default_gp_axis(axis, verb, [alternate])`
+### `input_default_gp_axis(axis, invert, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
 |Name       |Datatype      |Purpose       |
 |-----------|--------------|--------------|
 |`axis`     |integer       |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
+|`negative` |boolean       |Whether the axis expects negative values|
 |`verb`     |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
 |`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
 
