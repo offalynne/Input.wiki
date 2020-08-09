@@ -12,7 +12,7 @@
 
 &nbsp;
 
-### `input_binding_get(verb, [playerIndex], [variant], [source])`
+### `input_binding_get(verb, [playerIndex], [alternate], [source])`
 
 *Returns:* [Binding struct](Binding-Structs)
 
