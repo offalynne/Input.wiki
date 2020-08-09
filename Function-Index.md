@@ -41,7 +41,7 @@
 ### [Device Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_tick(minPlayers maxPlayers, leaveVerb, successFunction, abortFunction)`](Functions-(Controller-Assignment)#input_assignment_tick)
-- [`input_hotswap_tick([callbackFunction], [playerIndex])`](Functions-(Controller-Assignment)#input_hotswap_tick)
+- [`input_hotswap_tick([playerIndex])`](Functions-(Controller-Assignment)#input_hotswap_tick)
 
 ### [Cursor](Functions-(Cursor))
 
