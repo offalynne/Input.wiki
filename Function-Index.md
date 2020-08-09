@@ -22,17 +22,17 @@
 
 ### [Default Bindings](Functions-(Default-Bindings))
 
-- [`input_default_key(key, verb, [variant])`](Functions-(Default-Bindings)#input_default_key)
-- [`input_default_gp_button(button, verb, [variant])`](Functions-(Default-Bindings)#input_default_gp_button)
-- [`input_default_gp_axis(axis, verb, [variant])`](Functions-(Default-Bindings)#input_default_gp_axis)
-- [`input_default_mouse_button(button, verb, [variant])`](Functions-(Default-Bindings)#input_default_mouse_button)
-- [`input_default_mouse_wheel_up(verb, [variant])`](Functions-(Default-Bindings)#input_default_mouse_wheel_up)
-- [`input_default_mouse_wheel_down(verb, [variant])`](Functions-(Default-Bindings)#input_default_mouse_wheel_down)
+- [`input_default_key(key, verb, [alternate])`](Functions-(Default-Bindings)#input_default_key)
+- [`input_default_gp_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_button)
+- [`input_default_gp_axis(axis, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_axis)
+- [`input_default_mouse_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_button)
+- [`input_default_mouse_wheel_up(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_up)
+- [`input_default_mouse_wheel_down(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_down)
 
 ### [Binding Management](Functions-(Binding-Management))
 
-- [`input_rebind_tick(verb, [playerIndex], [variant])`](Functions-(Rebinding)#input_rebind_start)
-- [`input_binding_get(verb, [playerIndex], [variant], [source])`](Functions-(Binding-Management)#input_binding_get)
+- [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Rebinding)#input_rebind_start)
+- [`input_binding_get(verb, [playerIndex], [alternate], [source])`](Functions-(Binding-Management)#input_binding_get)
 - [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_reset)
 - [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_write)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_read)
@@ -46,7 +46,7 @@
 ### [Cursor](Functions-(Cursor))
 
 - [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight)`](Functions-(Cursor)#input_cursor_4dir)
-- [`input_cursor_axis(axisX, axisY, [playerIndex], [variant])`](Functions-(Cursor)#input_cursor_axis)
+- [`input_cursor_axis(axisX, axisY, [playerIndex], [alternate])`](Functions-(Cursor)#input_cursor_axis)
 - [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_move)
 - [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_box)
 - [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circle)
