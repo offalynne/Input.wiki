@@ -31,3 +31,38 @@ if (input_check(eVerb.Right)) x += 4;
 //If the player pressed the "Shoot" button, shoot a bullet
 if (input_check_press(eVerb.Shoot)) shoot_bullet(x, y);
 ```
+
+Now let's add some more bindings so that the player can play with a gamepad:
+
+```GML
+//// Game Start event ////
+
+//Declare an enum that stores verb names
+enum eVerb
+{
+    Left,
+    Right,
+    Shoot,
+}
+
+//Bind keyboard controls to verbs
+input_default_key(vk_left, eVerb.Left);
+input_default_key(vk_right, eVerb.Right);
+input_default_key(vk_space, eVerb.Shoot);
+
+//Bind gamepad controls to verbs
+input_default_gp_button(gp_dpadl, eVerb.Left);
+input_default_gp_button(gp_dpadr, eVerb.Right);
+input_default_gp_button(gp_face1, eVerb.Shoot);
+
+
+
+//// Step event ////
+
+//Move the player if the Leftor Down verb is activated
+if (input_check(eVerb.Left)) x -= 4;
+if (input_check(eVerb.Right)) x += 4;
+
+//If the player pressed the "Shoot" button, shoot a bullet
+if (input_check_press(eVerb.Shoot)) shoot_bullet(x, y);
+```
