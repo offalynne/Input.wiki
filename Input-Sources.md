@@ -6,6 +6,7 @@ Use of the keyboard and/or mouse is exclusive - only one player may use the keyb
 
 |Name                             |
 |---------------------------------|
+|`INPUT_SOURCE.NONE`              |
 |`INPUT_SOURCE.KEYBOARD`          |
 |`INPUT_SOURCE.MOUSE`             |
 |`INPUT_SOURCE.KEYBOARD_AND_MOUSE`|
