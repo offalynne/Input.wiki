@@ -55,7 +55,7 @@
 
 ### [Other](Functions-(Other))
 
-- [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_set)
-- [`input_axis_threshold_get(axis, [playerIndex])`](Functions-(Other)#input_axis_threshold_get)
-- [`input_consume(verb, [playerIndex])`](Functions-(Other)#input_consume)
-- [`input_key_to_name(key)`](Functions-(Other)#input_key_to_name)
+- [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)
+- [`input_axis_threshold_get(axis, [playerIndex])`](Functions-(Other)#input_axis_threshold_getaxis-playerindex)
+- [`input_consume(verb, [playerIndex])`](Functions-(Other)#input_consumeverb-playerindex)
+- [`input_key_to_name(key)`](Functions-(Other)#input_key_to_namekey)
