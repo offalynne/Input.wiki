@@ -34,7 +34,7 @@ Only bindings for the player's current [input source](Input-Sources) can be rebo
 
 Undoes the previous rebinding operation performed by [`input_rebind_tick()`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate). This is useful if you want to prevent players from rebinding certain keys.
 
-To work properly, this function must be called in the same frame as [`input_rebind_tick()`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate) and before the execution of the next [`input_rebind_tick()`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate).
+To work properly, this function must be called in the same frame as [`input_rebind_tick()`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate) and before the execution of any subsequent [`input_rebind_tick()`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate).
 
 &nbsp;
 
