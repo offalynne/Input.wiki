@@ -4,7 +4,7 @@
 
 |Name           |Datatype                 |Purpose                                             |
 |---------------|-------------------------|----------------------------------------------------|
-|`source`       |[`INPUT_SOURCE`](Sources)|[Input source](Sources) to set for this player      |
+|`source`       |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to set for this player      |
 |`[playerIndex]`|integer                  |Player to target. If not specified, player 0 is used|
 
 &nbsp;
@@ -13,7 +13,7 @@
 
 ## `input_player_source_get([playerIndex])`
 
-*Returns:* [`INPUT_SOURCE`](Sources)
+*Returns:* [`INPUT_SOURCE`](Input-Sources)
 
 |Name           |Datatype                 |Purpose                                             |
 |---------------|-------------------------|----------------------------------------------------|
