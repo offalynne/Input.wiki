@@ -104,8 +104,8 @@ input_default_gp_button(gp_dpadr, eVerb.Right);
 input_default_gp_button(gp_face1, eVerb.Shoot);
 
 //Alternate gamepad bindings
-input_default_gp_axis(gp_axislh, true, eVerb.Left);
-input_default_gp_axis(gp_axislh, false, eVerb.Right);
+input_default_gp_axis(gp_axislh, true, eVerb.Left, 1);
+input_default_gp_axis(gp_axislh, false, eVerb.Right, 1);
 
 
 //// Step event ////
