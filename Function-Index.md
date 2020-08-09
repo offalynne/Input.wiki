@@ -36,7 +36,7 @@
 - [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_reset)
 - [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_write)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_read)
-- [`input_bindings_copy(sourcePlayerIndex, destinationPlayerIndex)`](Functions-(Binding-Management)#input_bindings_copy)
+- [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copy)
 
 ### [Device Assignment](Functions-(Controller-Assignment))
 
