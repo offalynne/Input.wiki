@@ -71,4 +71,4 @@ if (input_check(eVerb.Right)) x += 4;
 if (input_check_press(eVerb.Shoot)) shoot_bullet(x, y);
 ```
 
-Did you notice how the Step event code didn't change at all? Because we're using a **verb interface**, all of our binding commands exist separately to our check functions.
+Did you notice how the Step event code didn't change at all? Because we're using a **verb interface**, all of our binding commands exist separately to our check functions. We can bind multiple kinds of input to the same verb and the relevant binding is used depending on what [input source](Input-Sources) the player is using.
