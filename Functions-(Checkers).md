@@ -55,7 +55,7 @@ For on/off inputs, this function will return `0.0` or `1.0`.
 
 &nbsp;
 
-### `input_check(verb, [playerIndex])`
+### `input_is_analogue(verb, [playerIndex])`
 
 *Returns:* Boolean, if the verb was last triggered by an analogue input (a gamepad axis)
 
