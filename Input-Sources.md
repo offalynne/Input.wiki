@@ -1,8 +1,10 @@
+GameMaker has numerous potential input sources - keyboard, mouse, gamepads - and Input provides a single interface to manage input from all of them.
+
+Each player can use one **input source** at a time. These are listed below. Use of the keyboard and/or mouse is exclusive - only one player may use the keyboard and/or mouse at a time. When a player has their input source set to `INPUT_SOURCE.GAMEPAD`, [`input_player_gamepad_set()`](https://github.com/JujuAdams/input3/wiki/Functions-(Players)#input_player_gamepad_setgamepad-playerindex) will need to be called as well to set that player's gamepad.
+
 |Name                             |
 |---------------------------------|
 |`INPUT_SOURCE.KEYBOARD`          |
 |`INPUT_SOURCE.MOUSE`             |
 |`INPUT_SOURCE.KEYBOARD_AND_MOUSE`|
 |`INPUT_SOURCE.GAMEPAD`           |
-
-When using `INPUT_SOURCE.GAMEPAD`, [`input_player_gamepad_set()`](https://github.com/JujuAdams/input3/wiki/Functions-(Players)#input_player_gamepad_setgamepad-playerindex) will need to be called as well to set the player's gamepad.
