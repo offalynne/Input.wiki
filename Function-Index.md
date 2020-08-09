@@ -6,12 +6,12 @@
 
 ### [Players](Functions-(Players))
 
-- [`input_player_source_set(source, [playerIndex])`](Functions-(Players)#input_player_source_set)
-- [`input_player_source_get([playerIndex])`](Functions-(Players)#input_player_source_get)
-- [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(Players)#input_player_gamepad_set)
-- [`input_player_gamepad_get([playerIndex])`](Functions-(Players)#input_player_gamepad_get)
-- [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connected)
-- [`input_players_connected()`](Functions-(Controller-Assignment)#input_players_connected)
+- [`input_player_source_set(source, [playerIndex])`](Functions-(Players)#input_player_source_setsource-playerindex)
+- [`input_player_source_get([playerIndex])`](Functions-(Players)#input_player_source_getplayerindex)
+- [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(Players)#input_player_gamepad_setgamepad-playerindex)
+- [`input_player_gamepad_get([playerIndex])`](Functions-(Players)#input_player_gamepad_getplayerindex)
+- [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connectedplayerindex)
+- [`input_players_connected()`](Functions-(Players)#input_players_connected)
 
 ### [Getters](Functions-(Getters))
 
