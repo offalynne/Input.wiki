@@ -32,7 +32,7 @@ Only bindings for the player's current [input source](Input-Sources) can be rebo
 |----|--------|-------|
 |None|        |       |
 
-Undoes the previous rebinding operation performed by `input_rebind_tick()`. This is useful if you want to prevent players from rebinding certain keys.
+Undoes the previous rebinding operation performed by [`input_rebind_tick()`](https://github.com/JujuAdams/input3/wiki/Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate). This is useful if you want to prevent players from rebinding certain keys.
 
 &nbsp;
 
