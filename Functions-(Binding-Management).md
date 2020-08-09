@@ -2,12 +2,12 @@
 
 *Returns:* N/A (`undefined`)
 
-|Name           |Datatype       |Purpose                                                         |
-|---------------|---------------|----------------------------------------------------------------|
-|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to rebind|
-`callbackFunction`|function/method|Function to call when the player provides a new binding|
-|`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
-|`[variant]`    |string/numeric |Variant to target. If not specified, variant `"default"` is used|
+|Name              |Datatype       |Purpose                                                                                   |
+|------------------|---------------|------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to rebind                       |
+|`callbackFunction`|function/method|Function to call when the player provides a new binding                                   |
+|`[playerIndex]`   |integer        |Player to target. If not specified, player 0 is used                                      |
+|`[alternate]`     |integer        |[Alternate binding](Verbs-and-Alternate-Bindings) to rebind. If not specified, `0` is used|
 
 &nbsp;
 
@@ -17,11 +17,11 @@
 
 *Returns:* [Binding struct](Binding-Struct)
 
-|Name           |Datatype       |Purpose                                                         |
-|---------------|---------------|----------------------------------------------------------------|
-|`verb`         |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) to target                                                  |
-|`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
-|`[variant]`    |[variant](Verbs-and-Variants)|[Variant](Verbs-and-Variants) to target. If not specified, variant `"default"` is used|
+|Name           |Datatype       |Purpose                                                                                                            |
+|---------------|---------------|-------------------------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) to target                                                                    |
+|`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used                                                               |
+|`[variant]`    |[variant](Verbs-and-Variants)|[Variant](Verbs-and-Variants) to target. If not specified, variant `"default"` is used               |
 |`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
 
 &nbsp;
