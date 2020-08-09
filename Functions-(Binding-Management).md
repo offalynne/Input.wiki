@@ -24,6 +24,20 @@ Only bindings for the player's current [input source](Input-Sources) can be rebo
 
 &nbsp;
 
+### `input_rebind_undo()`
+
+*Returns:* N/A (`undefined`)
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
+
+Undoes the previous rebinding operation performed by `input_rebind_tick()`. This is useful if you want to prevent players from rebinding certain keys.
+
+&nbsp;
+
+&nbsp;
+
 ### `input_binding_get(verb, [source], [playerIndex], [alternate])`
 
 *Returns:* Struct. See below.
