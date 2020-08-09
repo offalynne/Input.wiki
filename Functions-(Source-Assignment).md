@@ -10,7 +10,7 @@
 
 This function handles [input source](Input-Sources) assignment for you by using an internal system. Call this function every frame when you want to allow players to swap controllers for a multiplayer mode. You can also call this function when a player's gamepad loses connection and you want to allow them to reconnect it.
 
-Players can join the game by pressing any button on their controller. Players can leave the game by activating the specified `leaveVerb` ([defined elsewhere by another function](Functions-(Default-Bindings))). If a player is disconnected from the game and activates `leaveVerb` then Input deems this as a player wanting to abort source assignment. `input_assignment_tick()` will return `true` and you should return to the previous screen in your game.
+Players can join the game by pressing any button on their controller. Players can leave the game by activating the specified `leaveVerb` ([defined elsewhere by another function](Functions-(Default-Bindings))). If a player has not joined the game and activates `leaveVerb` then Input deems this as a player wanting to abort source assignment. `input_assignment_tick()` will return `true` and you should return to the previous screen in your game. If no players had joined the game then the player that aborted source assignment will be set as player 0.
 
 *N.B. If `maxPlayers` is set to `1` it will not be possible to abort source assignment.*
 
