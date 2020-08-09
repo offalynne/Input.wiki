@@ -1,12 +1,24 @@
 ### `input_rebind_tick(verb, [playerIndex], [alternate])`
 
-*Returns:* Boolean, indicating whether the player has newly rebound the given verb this frame
+*Returns:* Integer, indicating state. See below.
 
 |Name              |Datatype       |Purpose                                                                                   |
 |------------------|---------------|------------------------------------------------------------------------------------------|
 |`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to rebind                       |
 |`[playerIndex]`   |integer        |Player to target. If not specified, player 0 is used                                      |
 |`[alternate]`     |integer        |[Alternate binding](Verbs-and-Alternate-Bindings) to rebind. If not specified, `0` is used|
+
+This function handles verb rebinding for you by using an internal system. Call this function every frame when you want to allow a verb to be rebound. You can call this function simultaneously for more than one player, but don't call this function for multiple verbs for the same player.
+
+Only bindings for the player's current [input source](Input-Sources) can be rebound and if the player's [input source](Input-Sources) changes then this function will return `INPUT_REBIND_EVENT.ERROR`.
+
+`input_rebind_tick()` will return the follow values:
+
+|Value                       |Event
+|----------------------------|------------------------------------------------------------------------------|
+|`INPUT_REBIND_EVENT.ERROR`  |An error has occurred                                                         |
+|`INPUT_REBIND_EVENT.WAITING`|Waiting for player input                                                      |
+|`INPUT_REBIND_EVENT.SUCCESS`|The player has newly rebound the given verb this frame                        |
 
 &nbsp;
 
