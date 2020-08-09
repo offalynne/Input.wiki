@@ -22,7 +22,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 &nbsp;
 
-## `input_update()`
+## `input_tick()`
 
 *Returns:* N/A (`undefined`)
 
