@@ -4,6 +4,8 @@ Verbs are the basic input actions you want to expose to a player; this includes 
 
 When using Input, you'll need to define your own verb names. A verb name can be either a **string** or a **number**. It is recommend that you use an enum or some macros to store your verb names, but you're welcome to use whatever verb names suit you.
 
+Several functions also include an `[alternate]` argument. This argument allows you to bind multiple similar inputs to the same verb, for example allowing WASD and arrow keys to control player movement.
+
 -----
 
 Here is a simple example for a Space Invaders sort of game:
