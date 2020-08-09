@@ -1,6 +1,6 @@
 ### `input_check(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* Boolean, if the verb is currently being activated
+*Returns:* Boolean, if the verb is currently activate
 
 |Name              |Datatype           |Purpose                                             |
 |------------------|-------------------|----------------------------------------------------|
