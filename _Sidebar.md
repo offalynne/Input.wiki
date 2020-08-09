@@ -2,6 +2,8 @@
 
 [About & Support](About-&-Support)
 
+[Features](Features)
+
 -----
 
 *Concepts*
