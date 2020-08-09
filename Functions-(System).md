@@ -1,4 +1,4 @@
-## `__input_config()`
+### `__input_config()`
 
 *Returns:* N/A (`undefined`)
 
@@ -22,7 +22,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 &nbsp;
 
-## `input_tick()`
+### `input_tick()`
 
 *Returns:* N/A (`undefined`)
 
@@ -36,7 +36,7 @@ Must be called **once** every frame in the [Begin Step](https://manual.yoyogames
 
 &nbsp;
 
-## `input_async_system_event()`
+### `input_async_system_event()`
 
 *Returns:* N/A (`undefined`)
 
