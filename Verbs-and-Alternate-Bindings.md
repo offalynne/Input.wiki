@@ -121,3 +121,5 @@ if (input_check(eVerb.Right)) x += 4;
 //If the player pressed the "Shoot" button, shoot a bullet
 if (input_check_press(eVerb.Shoot)) shoot_bullet(x, y);
 ```
+
+Once again, our Step event didn't change. However, we've now added lots more controls that the player can use to control their character.
