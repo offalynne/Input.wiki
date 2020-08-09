@@ -2,6 +2,8 @@ Input uses a "verb interface" to coalesce input into easily managed instructions
 
 When using Input, you'll need to define your own verb names. A verb name can be either a **string** or a **number**. It is recommend that you use an enum or some macros to store your verb names, but you're welcome to use whatever verb names that suit you.
 
+-----
+
 Here is a simple example for a Space Invaders sort of game:
 
 ```GML
