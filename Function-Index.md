@@ -32,6 +32,7 @@
 ### [Binding Management](Functions-(Binding-Management))
 
 - [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate)
+- [`input_rebind_undo()`](Functions-(Binding-Management)#input_rebind_undo)
 - [`input_binding_get(verb, [source], [playerIndex], [alternate])`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)
 - [`input_bindings_reset([source], [playerIndex])`](Functions-(Binding-Management)#input_bindings_resetsource-playerindex)
 - [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)
