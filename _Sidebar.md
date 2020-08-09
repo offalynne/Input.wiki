@@ -8,8 +8,6 @@
 
 [Verbs and Alternate Bindings](Verbs-and-Alternate-Bindings)
 
-[Binding Structs](Binding-Structs)
-
 -----
 
 *API*
