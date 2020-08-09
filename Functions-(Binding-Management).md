@@ -8,7 +8,7 @@
 |`[playerIndex]`   |integer        |Player to target. If not specified, player 0 is used                                      |
 |`[alternate]`     |integer        |[Alternate binding](Verbs-and-Alternate-Bindings) to rebind. If not specified, `0` is used|
 
-This function handles verb rebinding for you by using an internal system. Call this function every frame when you want to allow a verb to be rebound. You can call this function simultaneously for more than one player, but don't call this function for multiple verbs for the same player.
+This function handles verb rebinding for you by using an internal system. Call this function **every frame** when you want to allow a verb to be rebound. You can call this function simultaneously for more than one player, but don't call this function for multiple verbs for the same player.
 
 Only bindings for the player's current [input source](Input-Sources) can be rebound and if the player's [input source](Input-Sources) changes whilst waiting for input this function will return `INPUT_REBIND_EVENT.ERROR`. If a player chooses a key that's already bound to another verb (or an [alternate binding](Verbs-and-Alternate-Bindings) for a verb) then the old binding and the new binding will be swapped over.
 
