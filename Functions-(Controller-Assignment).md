@@ -1,14 +1,12 @@
-### `input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`
+### `input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, indicating whether a player attempted to abort controller assignment
 
 |Name        |Datatype                  |Purpose                                                                                    |
 |------------|--------------------------|-------------------------------------------------------------------------------------------|
+|`minPlayers`|integer                   |Minimum number of players that are required to play the current game mode                  |
+|`maxPlayers`|integer                   |Maximum number of players that are allowed to play the current game mode                   |
 |`leaveVerb` |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that lets a player leave the game or abort controller assignment|
-|`maxPlayers`|integer                   |Number of players that are allowed to join the game|
-|`abortFunction`|function/method|Callback function that is executed when a player tries to abort controller assignment (tries to leave with zero players connected)|
-
-If `maxPlayers` is `1` then players cannot abort controller assignment.
 
 &nbsp;
 
