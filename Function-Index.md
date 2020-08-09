@@ -1,7 +1,7 @@
 ### [System](Functions-(System))
 
 - [`__input_config()`](Functions-(System)#__input_config)
-- [`input_update()`](Functions-(System)#input_update)
+- [`input_tick()`](Functions-(System)#input_tick)
 - [`input_async_system_event()`](Functions-(System)#input_async_system_event)
 
 ### [Players](Functions-(Players))
@@ -31,7 +31,7 @@
 
 ### [Binding Management](Functions-(Binding-Management))
 
-- [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_rebind_start)
+- [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_rebind_tick)
 - [`input_binding_get(verb, [playerIndex], [alternate], [source])`](Functions-(Binding-Management)#input_binding_get)
 - [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_reset)
 - [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_write)
@@ -41,7 +41,7 @@
 ### [Device Assignment](Functions-(Controller-Assignment))
 
 - [`input_assignment_tick(leaveVerb, maxPlayers, abortFunction)`](Functions-(Controller-Assignment)#input_assignment_tick)
-- [`input_hotswap([playerIndex])`](Functions-(Controller-Assignment)#input_hotswap)
+- [`input_hotswap_tick([playerIndex])`](Functions-(Controller-Assignment)#input_hotswap_tick)
 
 ### [Cursor](Functions-(Cursor))
 
