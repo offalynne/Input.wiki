@@ -16,7 +16,7 @@ If `maxPlayers` is `1` then players cannot abort controller assignment.
 
 ### `input_hotswap([playerIndex])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, indicating whether the player's [input source](Input-Sources) was changed this frame
 
 |Name           |Datatype      |Purpose                                             |
 |---------------|--------------|----------------------------------------------------|
