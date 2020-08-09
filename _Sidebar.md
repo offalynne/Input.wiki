@@ -4,11 +4,11 @@
 
 *Concepts*
 
-[Input Sources](Input-Sources)
+[Input Source](Input-Source)
 
 [Verbs and Alternate Bindings](Verbs-and-Alternate-Bindings)
 
-[Binding Structs](Binding-Structs)
+[Binding Structs](Binding-Struct)
 
 -----
 
