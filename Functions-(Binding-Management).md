@@ -26,7 +26,7 @@ Only bindings for the player's current [input source](Input-Sources) can be rebo
 
 ### `input_binding_get(verb, [playerIndex], [alternate], [source])`
 
-*Returns:* [Binding struct](Binding-Structs)
+*Returns:* Struct. See below.
 
 |Name           |Datatype       |Purpose                                                                                                            |
 |---------------|---------------|-------------------------------------------------------------------------------------------------------------------|
@@ -34,6 +34,13 @@ Only bindings for the player's current [input source](Input-Sources) can be rebo
 |`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used                                                               |
 |`[alternate]`  |integer        |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used                         |
 |`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
+
+This function returns a struct that describes the binding for the given verb. It has the following member variables:
+
+|Name   |Datatype|Purpose                  |
+|-------|--------|-------------------------|
+|`type` |string  |                         |
+|`value`|integer |                         |
 
 &nbsp;
 
