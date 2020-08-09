@@ -94,7 +94,7 @@ input_default_key(vk_right, eVerb.Right);
 input_default_key(vk_space, eVerb.Shoot);
 
 //Alternate keyboard bindings
-input_default_key(ord("A"), eVerb.Left, 1);
+input_default_key(ord("A"), eVerb.Left, 1); //We use 1 here to indicate we're setting an alternate binding
 input_default_key(ord("S"), eVerb.Right, 1);
 input_default_key(vk_enter, eVerb.Shoot, 1);
 
@@ -107,7 +107,7 @@ input_default_gp_button(gp_face1, eVerb.Shoot);
 input_default_gp_axis(gp_axislh, true, eVerb.Left, 1);
 input_default_gp_axis(gp_axislh, false, eVerb.Right, 1);
 input_default_gp_button(gp_face2, eVerb.Shoot, 1); //All the face buttons shoot!
-input_default_gp_button(gp_face3, eVerb.Shoot, 2);
+input_default_gp_button(gp_face3, eVerb.Shoot, 2); //Don't forget to use different numbers for different alternate binding slots
 input_default_gp_button(gp_face4, eVerb.Shoot, 3);
 
 
