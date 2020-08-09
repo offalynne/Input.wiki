@@ -31,12 +31,12 @@
 
 ### [Binding Management](Functions-(Binding-Management))
 
-- [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_rebind_tick)
-- [`input_binding_get(verb, [playerIndex], [alternate], [source])`](Functions-(Binding-Management)#input_binding_get)
-- [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_reset)
-- [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_write)
-- [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_read)
-- [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copy)
+- [`input_rebind_tick(verb, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate)
+- [`input_binding_get(verb, [playerIndex], [alternate], [source])`](Functions-(Binding-Management)#input_binding_getverb-playerindex-alternate-source)
+- [`input_bindings_reset([playerIndex], [source])`](Functions-(Binding-Management)#input_bindings_resetplayerindex-source)
+- [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)
+- [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_readstring-playerindex)
+- [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copysource-destination)
 
 ### [Device Assignment](Functions-(Controller-Assignment))
 
