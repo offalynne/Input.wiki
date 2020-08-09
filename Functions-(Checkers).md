@@ -50,3 +50,16 @@
 |`[playerIndex]`   |integer |Player to target. If not specified, player 0 is used|
 
 For on/off inputs, this function will return `0.0` or `1.0`.
+
+&nbsp;
+
+&nbsp;
+
+### `input_check(verb, [playerIndex])`
+
+*Returns:* Boolean, if the verb was last triggered by an analogue input (a gamepad axis)
+
+|Name              |Datatype           |Purpose                                             |
+|------------------|-------------------|----------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
+|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
