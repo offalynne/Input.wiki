@@ -4,7 +4,7 @@
 
 |Name              |Datatype           |Purpose                                             |
 |------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
 |`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
 |`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
 
@@ -18,7 +18,7 @@
 
 |Name              |Datatype           |Purpose                                             |
 |------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
 |`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
 |`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
 
@@ -32,7 +32,7 @@
 
 |Name              |Datatype           |Purpose                                             |
 |------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
 |`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
 |`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
 
@@ -46,5 +46,5 @@
 
 |Name              |Datatype|Purpose                                             |
 |------------------|--------|----------------------------------------------------|
-|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
 |`[playerIndex]`   |integer |Player to target. If not specified, player 0 is used|
