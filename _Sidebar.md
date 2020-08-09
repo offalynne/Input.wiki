@@ -8,7 +8,7 @@
 
 [Verbs and Alternate Bindings](Verbs-and-Alternate-Bindings)
 
-[Binding Structs](Binding-Struct)
+[Binding Structs](Binding-Structs)
 
 -----
 
