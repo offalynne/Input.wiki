@@ -38,10 +38,10 @@
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_readstring-playerindex)
 - [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copysource-destination)
 
-### [Device Assignment](Functions-(Controller-Assignment))
+### [Source Assignment](Functions-(Source-Assignment))
 
-- [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Controller-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
-- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Controller-Assignment)#input_hotswap_tickplayerindex)
+- [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Source-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
+- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
 
 ### [Cursor](Functions-(Cursor))
 
