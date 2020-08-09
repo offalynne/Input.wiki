@@ -30,10 +30,10 @@
 
 *Returns:* N/A (`undefined`)
 
-|Name           |Datatype      |Purpose                                             |
-|---------------|--------------|----------------------------------------------------|
-|`verb`         |string/numeric|Verb to consume                                     |
-|`[playerIndex]`|integer       |Player to target. If not specified, player 0 is used|
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to consume                                     |
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
 &nbsp;
 
