@@ -15,7 +15,7 @@
 
 ### `input_axis_threshold_get(axis, [playerIndex])`
 
-*Returns:* Two-element array, containing the minimum and maximum thresholds
+*Returns:* A struct with two member variables, `min` and `max`, containing the minimum and maximum thresholds
 
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
