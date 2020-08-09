@@ -47,14 +47,14 @@ This function returns a struct that describes the binding for the given verb. It
 
 &nbsp;
 
-### `input_bindings_reset([playerIndex], [source])`
+### `input_bindings_reset([source], [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
-|Name           |Datatype       |Purpose                                                         |
-|---------------|---------------|----------------------------------------------------------------|
-|`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
-|`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
+|Name           |Datatype       |Purpose                                                                                                         |
+|---------------|---------------|----------------------------------------------------------------------------------------------------------------|
+|`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, binding for all sources will be reset|
+|`[playerIndex]`|integer        |Player to target. If not specified, bindings for all players are reset                                          |
 
 &nbsp;
 
