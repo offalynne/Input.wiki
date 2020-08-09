@@ -38,7 +38,7 @@ Must be called **once** every frame in the [Begin Step](https://manual.yoyogames
 
 ### `input_async_system_event()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, if any player devices have been newly disconnected this frame
 
 |Name|Datatype|Purpose|
 |----|--------|-------|
