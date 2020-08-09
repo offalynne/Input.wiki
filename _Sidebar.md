@@ -6,9 +6,9 @@
 
 [Input Source](Sources)
 
-[Binding Struct](Binding-Struct)
+[Verbs and Alternates](Verbs-and-Alternates)
 
-[Verbs and Variants](Verbs-and-Variants)
+[Binding Struct](Binding-Struct)
 
 -----
 
