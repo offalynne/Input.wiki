@@ -1,6 +1,6 @@
 ### `input_rebind_tick(verb, [playerIndex], [alternate])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, indicating whether the player has newly rebound the given verb this frame
 
 |Name              |Datatype       |Purpose                                                                                   |
 |------------------|---------------|------------------------------------------------------------------------------------------|
