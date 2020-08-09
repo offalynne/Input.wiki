@@ -25,3 +25,5 @@ Players can join the game by pressing any button on their controller. Players ca
 |Name           |Datatype      |Purpose                                             |
 |---------------|--------------|----------------------------------------------------|
 |`[playerIndex]`|integer       |Player to target. If not specified, player 0 is used|
+
+This function handles [input source](Input-Sources) hotswapping for you by using an internal system. Call this function every frame when you want to allow a player to move between [input sources](Input-Sources) without having to go through manual reassignment.
