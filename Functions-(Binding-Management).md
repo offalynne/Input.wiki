@@ -37,10 +37,11 @@ Only bindings for the player's current [input source](Input-Sources) can be rebo
 
 This function returns a struct that describes the binding for the given verb. It has the following member variables:
 
-|Name   |Datatype|Purpose                  |
-|-------|--------|-------------------------|
-|`type` |string  |                         |
-|`value`|integer |                         |
+|Name           |Datatype|Purpose                    |
+|---------------|--------|---------------------------|
+|`type`         |string  |Type of binding, one of the following: `"key"` `"gp button"` `"gp axis"` `"mouse button"` `"wheel up"` `"wheel down"`|
+|`value`        |integer |                           |
+|`axis_negative`|boolean |                           |
 
 &nbsp;
 
