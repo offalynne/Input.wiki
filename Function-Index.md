@@ -13,13 +13,6 @@
 - [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connectedplayerindex)
 - [`input_players_connected()`](Functions-(Players)#input_players_connected)
 
-### [Getters](Functions-(Getters))
-
-- [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_checkverb-playerindex-bufferduration)
-- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_pressverb-playerindex-bufferduration)
-- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_releaseverb-playerindex-bufferduration)
-- [`input_value(verb, [playerIndex])`](Functions-(Getters)#input_valueverb-playerindex)
-
 ### [Default Bindings](Functions-(Default-Bindings))
 
 - [`input_default_key(key, verb, [alternate])`](Functions-(Default-Bindings)#input_default_keykey-verb-alternate)
@@ -28,6 +21,13 @@
 - [`input_default_mouse_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_buttonbutton-verb-alternate)
 - [`input_default_mouse_wheel_up(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_upverb-alternate)
 - [`input_default_mouse_wheel_down(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_downverb-alternate)
+
+### [Checkers](Functions-(Checkers))
+
+- [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_checkverb-playerindex-bufferduration)
+- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_pressverb-playerindex-bufferduration)
+- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_releaseverb-playerindex-bufferduration)
+- [`input_value(verb, [playerIndex])`](Functions-(Checkers)#input_valueverb-playerindex)
 
 ### [Binding Management](Functions-(Binding-Management))
 
