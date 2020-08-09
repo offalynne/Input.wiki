@@ -42,9 +42,11 @@
 
 ### `input_value(verb, [playerIndex])`
 
-*Returns:* Real, the analogue value of the input (after calculating the threshold). For on/off inputs, this function will return `0.0` or `1.0`
+*Returns:* Real, the analogue value of the input (after calculating the threshold)
 
 |Name              |Datatype|Purpose                                             |
 |------------------|--------|----------------------------------------------------|
 |`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
 |`[playerIndex]`   |integer |Player to target. If not specified, player 0 is used|
+
+For on/off inputs, this function will return `0.0` or `1.0`.
