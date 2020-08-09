@@ -1,4 +1,4 @@
-### `input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight)`
+### `input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight, speed)`
 
 *Returns:* N/A (`undefined`)
 
@@ -8,6 +8,7 @@
 |`verbDown` |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor down |
 |`verbLeft` |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor left |
 |`verbRight`|[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor right|
+|`speed`    |real                      |Speed of cursor movement                              |
 
 &nbsp;
 
