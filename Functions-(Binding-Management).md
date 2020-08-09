@@ -39,7 +39,7 @@ This function returns a struct that describes the binding for the given verb. It
 
 |Name           |Datatype|Purpose                    |
 |---------------|--------|---------------------------|
-|`type`         |string  |Type of binding, one of the following: `"key"` `"gp button"` `"gp axis"` `"mouse button"` `"wheel up"` `"wheel down"`|
+|`type`         |string  |Type of binding, one of the following:<br>`"key"` `"gp button"` `"gp axis"` `"mouse button"` `"wheel up"` `"wheel down"`|
 |`value`        |integer |                           |
 |`axis_negative`|boolean |                           |
 
