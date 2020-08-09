@@ -8,6 +8,6 @@ WIP page, but:
 
 [Controller hotswapping](Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
 
-[Device-agnostic Cursor](Functions-(Cursor))
+[Device-agnostic cursor](Functions-(Cursor))
 
-[Input Consuming](Functions-(Other)#input_consumeverb-playerindex)
+[Input consuming](Functions-(Other)#input_consumeverb-playerindex)
