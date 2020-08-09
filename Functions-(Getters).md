@@ -1,4 +1,4 @@
-### `input_check(verb, [playerIndex], [bufferDuration])`
+## `input_check(verb, [playerIndex], [bufferDuration])`
 
 *Returns:* Boolean, if the verb is currently being activated
 
@@ -12,7 +12,7 @@
 
 &nbsp;
 
-### `input_check_press(verb, [playerIndex], [bufferDuration])`
+## `input_check_press(verb, [playerIndex], [bufferDuration])`
 
 *Returns:* Boolean, if the verb is newly activated this frame
 
@@ -26,7 +26,7 @@
 
 &nbsp;
 
-### `input_check_release(verb, [playerIndex], [bufferDuration])`
+## `input_check_release(verb, [playerIndex], [bufferDuration])`
 
 *Returns:* Boolean, if the verb is newly deactivated this frame
 
@@ -40,7 +40,7 @@
 
 &nbsp;
 
-### `input_value(verb, [playerIndex])`
+## `input_value(verb, [playerIndex])`
 
 *Returns:* Real, the analogue value of the input (after calculating the threshold)
 
