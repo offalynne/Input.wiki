@@ -40,18 +40,18 @@
 
 ### [Device Assignment](Functions-(Controller-Assignment))
 
-- [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Controller-Assignment)#input_assignment_tick)
-- [`input_hotswap_tick([playerIndex])`](Functions-(Controller-Assignment)#input_hotswap_tick)
+- [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Controller-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
+- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Controller-Assignment)#input_hotswapplayerindex)
 
 ### [Cursor](Functions-(Cursor))
 
-- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight)`](Functions-(Cursor)#input_cursor_4dir)
-- [`input_cursor_axis(axisX, axisY, [playerIndex], [alternate])`](Functions-(Cursor)#input_cursor_axis)
-- [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_move)
-- [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_box)
-- [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circle)
-- [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_x)
-- [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_y)
+- [`input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight)`](Functions-(Cursor)#input_cursor_4dirverbup-verbdown-verbleft-verbright)
+- [`input_cursor_axis(axisX, axisY, [playerIndex], [alternate])`](Functions-(Cursor)#input_cursor_axisaxisx-axisy-playerindex-alternate)
+- [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)
+- [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_boxleft-top-right-bottom-playerindex)
+- [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circlecentrex-centrey-radius-playerindex)
+- [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_xplayerindex)
+- [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_yplayerindex)
 
 ### [Other](Functions-(Other))
 
