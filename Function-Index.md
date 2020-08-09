@@ -22,12 +22,12 @@
 
 ### [Default Bindings](Functions-(Default-Bindings))
 
-- [`input_default_key(key, verb, [alternate])`](Functions-(Default-Bindings)#input_default_key)
-- [`input_default_gp_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_button)
-- [`input_default_gp_axis(axis, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_axis)
-- [`input_default_mouse_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_button)
-- [`input_default_mouse_wheel_up(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_up)
-- [`input_default_mouse_wheel_down(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_down)
+- [`input_default_key(key, verb, [alternate])`](Functions-(Default-Bindings)#input_default_keykey-verb-alternate)
+- [`input_default_gp_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_buttonbutton-verb-alternate)
+- [`input_default_gp_axis(axis, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_axisaxis-verb-alternate)
+- [`input_default_mouse_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_buttonbutton-verb-alternate)
+- [`input_default_mouse_wheel_up(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_upverb-alternate)
+- [`input_default_mouse_wheel_down(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_downverb-alternate)
 
 ### [Binding Management](Functions-(Binding-Management))
 
