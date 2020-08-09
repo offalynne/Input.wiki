@@ -19,9 +19,9 @@
 
 |Name           |Datatype       |Purpose                                                                                                            |
 |---------------|---------------|-------------------------------------------------------------------------------------------------------------------|
-|`verb`         |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) to target                                                                    |
+|`verb`         |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target                                                |
 |`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used                                                               |
-|`[variant]`    |[variant](Verbs-and-Variants)|[Variant](Verbs-and-Variants) to target. If not specified, variant `"default"` is used               |
+|`[alternate]`  |integer        |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used                         |
 |`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
 
 &nbsp;
