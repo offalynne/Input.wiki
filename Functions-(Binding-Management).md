@@ -15,7 +15,7 @@
 
 ### `input_binding_get(verb, [playerIndex], [variant], [source])`
 
-*Returns:* [Binding struct](Binding-Struct)
+*Returns:* [Binding struct](Binding-Structs)
 
 |Name           |Datatype       |Purpose                                                                                                            |
 |---------------|---------------|-------------------------------------------------------------------------------------------------------------------|
