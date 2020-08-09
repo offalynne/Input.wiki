@@ -1,4 +1,4 @@
-## `input_player_source_set(source, [playerIndex])`
+### `input_player_source_set(source, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
@@ -11,7 +11,7 @@
 
 &nbsp;
 
-## `input_player_source_get([playerIndex])`
+### `input_player_source_get([playerIndex])`
 
 *Returns:* [`INPUT_SOURCE`](Input-Sources)
 
@@ -23,7 +23,7 @@
 
 &nbsp;
 
-## `input_player_gamepad_set(gamepad, [playerIndex])`
+### `input_player_gamepad_set(gamepad, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
@@ -36,7 +36,7 @@
 
 &nbsp;
 
-## `input_player_gamepad_get([playerIndex])`
+### `input_player_gamepad_get([playerIndex])`
 
 *Returns:* [Gamepad](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) index
 
@@ -60,7 +60,7 @@
 
 &nbsp;
 
-## `input_players_connected()`
+### `input_players_connected()`
 
 *Returns:* Integer, the number of players with connected devices
 
