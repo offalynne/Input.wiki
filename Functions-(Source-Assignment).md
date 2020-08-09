@@ -8,6 +8,12 @@
 |`maxPlayers`|integer                   |Maximum number of players that are allowed to play the current game mode                   |
 |`leaveVerb` |[verb](Verbs-and-Variants)|[Verb](Verbs-and-Variants) that lets a player leave the game or abort controller assignment|
 
+This function [input source](Input-Sources) for you by using an internal system. Call this function every frame when you want to allow players to swap controllers for a multiplayer mode. You can also call this function when a player's gamepad loses connection and you want to allow them to reconnect it.
+
+Players can join the game by pressing any button on their controller. Players can leave the game by activating the specified `leaveVerb` ([defined elsewhere by another function](Functions-(Default-Bindings))). If a player tries to leave the game but there are no players connected then Input deems this as a player wanting to abort source assignment. `input_assignment_tick()` will return `true` and you should return to the previous screen in your game.
+
+*N.B.* If `maxPlayers` is set to `1` it will not be possible to abort source assignment.
+
 &nbsp;
 
 &nbsp;
