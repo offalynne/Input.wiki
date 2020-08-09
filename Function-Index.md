@@ -15,10 +15,10 @@
 
 ### [Getters](Functions-(Getters))
 
-- [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check)
-- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_press)
-- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_release)
-- [`input_value(verb, [playerIndex])`](Functions-(Getters)#input_value)
+- [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_checkverb-playerindex-bufferduration)
+- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_pressverb-playerindex-bufferduration)
+- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Getters)#input_check_releaseverb-playerindex-bufferduration)
+- [`input_value(verb, [playerIndex])`](Functions-(Getters)#input_valueverb-playerindex)
 
 ### [Default Bindings](Functions-(Default-Bindings))
 
