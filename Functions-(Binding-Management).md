@@ -10,7 +10,7 @@
 
 This function handles verb rebinding for you by using an internal system. Call this function every frame when you want to allow a verb to be rebound. You can call this function simultaneously for more than one player, but don't call this function for multiple verbs for the same player.
 
-Only bindings for the player's current [input source](Input-Sources) can be rebound and if the player's [input source](Input-Sources) changes then this function will return `INPUT_REBIND_EVENT.ERROR`.
+Only bindings for the player's current [input source](Input-Sources) can be rebound and if the player's [input source](Input-Sources) changes whilst waiting for input this function will return `INPUT_REBIND_EVENT.ERROR`.
 
 `input_rebind_tick()` will return the follow values:
 
