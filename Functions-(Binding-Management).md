@@ -51,10 +51,10 @@ This function returns a struct that describes the binding for the given verb. It
 
 *Returns:* N/A (`undefined`)
 
-|Name           |Datatype       |Purpose                                                                                                         |
-|---------------|---------------|----------------------------------------------------------------------------------------------------------------|
-|`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, binding for all sources will be reset|
-|`[playerIndex]`|integer        |Player to target. If not specified, bindings for all players are reset                                          |
+|Name           |Datatype       |Purpose                                                                                                     |
+|---------------|---------------|------------------------------------------------------------------------------------------------------------|
+|`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, binding for all sources are reset|
+|`[playerIndex]`|integer        |Player to target. If not specified, bindings for all players are reset                                      |
 
 &nbsp;
 
@@ -68,7 +68,7 @@ This function returns a struct that describes the binding for the given verb. It
 |Name           |Datatype|Purpose                                                                                              |
 |---------------|--------|-----------------------------------------------------------------------------------------------------|
 |`pretty`       |boolean |Set to `true` to format the returned string for human readability. Set to `false` for faster encoding|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                                 |
+|`[playerIndex]`|integer |Player to target. If not specified, all player bindings are encoded                                  |
 
 &nbsp;
 
@@ -82,7 +82,7 @@ This function returns a struct that describes the binding for the given verb. It
 |Name           |Datatype|Purpose                                                                                              |
 |---------------|--------|-----------------------------------------------------------------------------------------------------|
 |`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                                 |
+|`[playerIndex]`|integer |Player to target. If not specified, all player bindings are set                                      |
 
 &nbsp;
 
