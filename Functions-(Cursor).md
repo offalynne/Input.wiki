@@ -1,4 +1,4 @@
-### `input_cursor_4dir(verbUp, verbDown, verbLeft, verbRight)`
+### `input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight)`
 
 *Returns:* N/A (`undefined`)
 
@@ -8,21 +8,6 @@
 |`verbDown` |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor down |
 |`verbLeft` |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor left |
 |`verbRight`|[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor right|
-
-&nbsp;
-
-&nbsp;
-
-### `input_cursor_axis(axisX, axisY, [playerIndex], [alternate])`
-
-*Returns:* N/A (`undefined`)
-
-|Name           |Datatype|Purpose                                                                                |
-|---------------|--------|---------------------------------------------------------------------------------------|
-|`axisX`        |integer |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) that controls x-axis movement of the cursor|
-|`axisY`        |integer |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) that controls y-axis movement of the cursor|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                   |
-|`[alternate]`  |integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set. If not specified, `0` is used|
 
 &nbsp;
 
