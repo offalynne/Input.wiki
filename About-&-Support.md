@@ -4,7 +4,7 @@ Input is supported for all GameMaker export modules, including consoles. If you'
 
 -----
 
-Input is built and maintained by [@jujuadams](https://twitter.com/jujuadams) who has been writing and rewriting input systems for years. Juju's worked on a lot of [commercial GameMaker games](http://www.jujuadams.com/); Input is the product of practical experience dealing with console porting and technical consultancy.
+Input is built and maintained by [@jujuadams](https://twitter.com/jujuadams) who has been writing and rewriting input systems for years. Juju's worked on a lot of [commercial GameMaker games](http://www.jujuadams.com/); Input is the product of practical experience working as a consultant and dealing with console ports.
 
 Many people have contributed to Input's development. They've reported bugs, provided feedback, and suggested features.
 
