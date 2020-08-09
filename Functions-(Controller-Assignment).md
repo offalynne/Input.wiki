@@ -12,7 +12,7 @@
 
 &nbsp;
 
-### `input_hotswap([playerIndex])`
+### `input_hotswap_tick([playerIndex])`
 
 *Returns:* Boolean, indicating whether the player's [input source](Input-Sources) was changed this frame
 
