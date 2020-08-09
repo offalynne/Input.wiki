@@ -12,7 +12,7 @@ This function [input source](Input-Sources) for you by using an internal system.
 
 Players can join the game by pressing any button on their controller. Players can leave the game by activating the specified `leaveVerb` ([defined elsewhere by another function](Functions-(Default-Bindings))). If a player tries to leave the game but there are no players connected then Input deems this as a player wanting to abort source assignment. `input_assignment_tick()` will return `true` and you should return to the previous screen in your game.
 
-*N.B.* If `maxPlayers` is set to `1` it will not be possible to abort source assignment.
+*N.B. If `maxPlayers` is set to `1` it will not be possible to abort source assignment.*
 
 &nbsp;
 
