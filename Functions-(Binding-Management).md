@@ -4,7 +4,7 @@
 
 |Name           |Datatype       |Purpose                                                         |
 |---------------|---------------|----------------------------------------------------------------|
-|`verb`         |string/numeric |Verb to target                                                  |
+|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to rebind|
 `callbackFunction`|function/method|Function to call when the player provides a new binding|
 |`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used            |
 |`[variant]`    |string/numeric |Variant to target. If not specified, variant `"default"` is used|
