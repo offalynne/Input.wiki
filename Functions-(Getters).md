@@ -18,7 +18,7 @@
 
 |Name              |Datatype           |Purpose                                             |
 |------------------|-------------------|----------------------------------------------------|
-|`verb`            |string/numeric     |Verb to check                                       |
+|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
 |`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
 |`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
 
@@ -32,7 +32,7 @@
 
 |Name              |Datatype           |Purpose                                             |
 |------------------|-------------------|----------------------------------------------------|
-|`verb`            |string/numeric     |Verb to check                                       |
+|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
 |`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
 |`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
 
@@ -44,7 +44,7 @@
 
 *Returns:* Real, the analogue value of the input (after calculating the threshold). For on/off inputs, this function will return `0.0` or `1.0`
 
-|Name              |Datatype           |Purpose                                             |
-|------------------|-------------------|----------------------------------------------------|
-|`verb`            |string/numeric     |Verb to check                                       |
-|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
+|Name              |Datatype|Purpose                                             |
+|------------------|--------|----------------------------------------------------|
+|`verb`            |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to check                                       |
+|`[playerIndex]`   |integer |Player to target. If not specified, player 0 is used|
