@@ -57,8 +57,8 @@ input_default_key(vk_right, eVerb.Right);
 input_default_key(vk_space, eVerb.Shoot);
 
 //Bind gamepad controls to verbs
-input_default_gp_button(gp_dpadl, eVerb.Left);
-input_default_gp_button(gp_dpadr, eVerb.Right);
+input_default_gp_button(gp_padl, eVerb.Left);
+input_default_gp_button(gp_padr, eVerb.Right);
 input_default_gp_button(gp_face1, eVerb.Shoot);
 
 
@@ -99,8 +99,8 @@ input_default_key(ord("S"), eVerb.Right, 1);
 input_default_key(vk_enter, eVerb.Shoot, 1);
 
 //Bind gamepad controls to verbs
-input_default_gp_button(gp_dpadl, eVerb.Left);
-input_default_gp_button(gp_dpadr, eVerb.Right);
+input_default_gp_button(gp_padl, eVerb.Left);
+input_default_gp_button(gp_padr, eVerb.Right);
 input_default_gp_button(gp_face1, eVerb.Shoot);
 
 //Alternate gamepad bindings
