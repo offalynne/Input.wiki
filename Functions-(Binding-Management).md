@@ -12,7 +12,7 @@ This function handles verb rebinding for you by using an internal system. Call t
 
 Only bindings for the player's current [input source](Input-Sources) can be rebound and if the player's [input source](Input-Sources) changes whilst waiting for input this function will return `INPUT_REBIND_EVENT.ERROR`. If a player chooses a key that's already bound to another verb (or an [alternate binding](Verbs-and-Alternate-Bindings) for a verb) then the old binding and the new binding will be swapped over.
 
-`input_rebind_tick()` will return the follow values:
+`input_rebind_tick()` will return the following values:
 
 |Value                       |Event
 |----------------------------|------------------------------------------------------------------------------|
