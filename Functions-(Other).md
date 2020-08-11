@@ -36,15 +36,3 @@
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
 When a verb has been consumed, [check functions](Functions-(Checkers)) that target the verb will return `false` until the button is released and pressed again.
-
-&nbsp;
-
-&nbsp;
-
-### `input_key_to_name(key)`
-
-*Returns:* String, the human-readable name of the keyboard key
-
-|Name |Datatype|Purpose       |
-|-----|--------|--------------|
-|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to target|
