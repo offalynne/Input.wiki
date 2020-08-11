@@ -55,7 +55,7 @@ This function returns a struct that describes the binding for the given verb. It
 
 |Variable       |Datatype|Purpose                    |
 |---------------|--------|---------------------------|
-|`type`         |string  |Type of binding, one of the following:<br>`"key"` `"gamepad button"` `"gamepad axis"` `"mouse button"` `"wheel up"` `"wheel down"`|
+|`type`         |string  |Type of binding, one of the following:<br>`"key"` `"gamepad button"` `"gamepad axis"` `"mouse button"` `mouse wheel up"` `mouse wheel down"`|
 |`value`        |integer |[Keycode](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html), [gamepad button](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html), [gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html), or [mouse button](https://docs.yoyogames.com/source/dadiospice/002_reference/mouse,%20keyboard%20and%20other%20controls/mouse%20input/index.html) that this binding uses. This variable is `undefined` for `"wheel up"` and `"wheel down"` types|
 |`axis_negative`|boolean |Whether this binding expects negative values (`"gp axis"` type only)|
 
