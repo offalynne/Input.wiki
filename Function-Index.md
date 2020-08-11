@@ -16,8 +16,8 @@
 ### [Default Bindings](Functions-(Default-Bindings))
 
 - [`input_default_key(key, verb, [alternate])`](Functions-(Default-Bindings)#input_default_keykey-verb-alternate)
-- [`input_default_gp_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_buttonbutton-verb-alternate)
-- [`input_default_gp_axis(axis, negative, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gp_axisaxis-negative-verb-alternate)
+- [`input_default_gamepad_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gamepad_buttonbutton-verb-alternate)
+- [`input_default_gamepad_axis(axis, negative, verb, [alternate])`](Functions-(Default-Bindings)#input_default_gamepad_axisaxis-negative-verb-alternate)
 - [`input_default_mouse_button(button, verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_buttonbutton-verb-alternate)
 - [`input_default_mouse_wheel_up(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_upverb-alternate)
 - [`input_default_mouse_wheel_down(verb, [alternate])`](Functions-(Default-Bindings)#input_default_mouse_wheel_downverb-alternate)
