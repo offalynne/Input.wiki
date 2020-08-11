@@ -12,7 +12,7 @@
 
 &nbsp;
 
-### `input_default_gp_button(button, verb, [alternate])`
+### `input_default_gamepad_button(button, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
@@ -26,7 +26,7 @@
 
 &nbsp;
 
-### `input_default_gp_axis(axis, negative, verb, [alternate])`
+### `input_default_gamepad_axis(axis, negative, verb, [alternate])`
 
 *Returns:* N/A (`undefined`)
 
