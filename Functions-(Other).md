@@ -1,6 +1,6 @@
 ### `input_axis_threshold_set(axis, min, max, [playerIndex])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* A struct with two member variables, `mini` and `maxi`, containing the minimum and maximum thresholds
 
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
