@@ -17,6 +17,8 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |`INPUT_DEFAULT_MAX_THRESHOLD`|`1.0`        |Default maximum threshold for gamepad axes      |
 |`INPUT_BUFFERED_REALTIME`    |`false`      |Set to `true` to use milliseconds instead of frames for [`input_check_*()`](Functions-(Checker)) functions|
 |`INPUT_HOTSWAP_DELAY`        |`200`        |Number of milliseconds between source swaps when using [`input_hotswap_tick()`](Functions-(Source-Assignment)#input_hotswap_tickplayerindex). This should be longer than a single frame (>17 ms)|
+|`INPUT_HOTSWAP_ON_MOUSE_MOVEMENT`|`true`|Whether to trigger a hotswap when the mouse is moved|
+|`INPUT_HOTSWAP_ON_GAMEPAD_AXIS`|`true`|Whether to trigger a hotswap when a gamepad axis is moved|
 
 &nbsp;
 
