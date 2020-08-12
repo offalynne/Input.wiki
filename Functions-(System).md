@@ -19,6 +19,8 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |`INPUT_HOTSWAP_DELAY`        |`200`        |Number of milliseconds between source swaps when using [`input_hotswap_tick()`](Functions-(Source-Assignment)#input_hotswap_tickplayerindex). This should be longer than a single frame (>17 ms)|
 |`INPUT_HOTSWAP_ON_MOUSE_MOVEMENT`|`true`|Whether to trigger a hotswap when the mouse is moved|
 |`INPUT_HOTSWAP_ON_GAMEPAD_AXIS`|`true`|Whether to trigger a hotswap when a gamepad axis is moved|
+|`INPUT_SDL2_DATABASE_FILENAME`|`"sdl2.txt"`|Name of the SDL2 database to read gamepad remapping definitions from. Use an empty string to **not** load any definitions|
+|`INPUT_SDL2_GP_SELECT_NAME`|`"back"`|SDL2 binding name for gp_select (GameMaker's documentation says "guide" but most SDL2 definitions use "back")|
 
 &nbsp;
 
