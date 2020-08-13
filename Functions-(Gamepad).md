@@ -5,7 +5,7 @@
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
-|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants|
+|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants. What physical input this checks is determined by SDL2 remapping|
 
 &nbsp;
 
@@ -18,7 +18,7 @@
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
-|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants|
+|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants. What physical input this checks is determined by SDL2 remapping|
 
 &nbsp;
 
@@ -31,7 +31,7 @@
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
-|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants|
+|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants. What physical input this checks is determined by SDL2 remapping|
 
 &nbsp;
 
@@ -44,7 +44,7 @@
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
-|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants|
+|`GMconstant`  |[virtual button/axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|[Button or axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to check, using GameMaker's native virtual button/axis constants. What physical input this checks is determined by SDL2 remapping|
 
 &nbsp;
 
