@@ -54,6 +54,14 @@
 - [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_xplayerindex)
 - [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_yplayerindex)
 
+### [Gamepad (Direct)](Functions-(Gamepad))
+
+- [`input_gamepad_check(gamepadIndex, GMconstant)`](Functions-(Gamepad)#input_cursor_verbsverbup-verbdown-verbleft-verbright-speed)
+- [`input_gamepad_check_press(gamepadIndex, GMconstant)`](Functions-(Gamepad)#input_cursor_movetargetx-targety-maxspeed-playerindex)
+- [`input_gamepad_check_release(gamepadIndex, GMconstant)`](Functions-(Gamepad)#input_cursor_limit_boxleft-top-right-bottom-playerindex)
+- [`input_gamepad_value(gamepadIndex, GMconstant)`](Functions-(Gamepad)#input_cursor_limit_circlecentrex-centrey-radius-playerindex)
+- [`input_gamepad_get_description(gamepadIndex)`](Functions-(Gamepad)#input_cursor_limit_circlecentrex-centrey-radius-playerindex)
+
 ### [Other](Functions-(Other))
 
 - [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)
