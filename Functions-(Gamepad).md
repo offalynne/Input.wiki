@@ -39,7 +39,7 @@
 
 ### `input_gamepad_value(gamepadIndex, GMconstant)`
 
-*Returns:* Real, the analogue value of the input (after applying SDL2 axis remapping)
+*Returns:* Real, the analogue value of the input (after applying SDL axis remapping)
 
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
@@ -52,7 +52,7 @@
 
 ### `input_gamepad_get_description(gamepadIndex)`
 
-*Returns:* String, the name of the gamepad (after SDL2 remapping)
+*Returns:* String, the name of the gamepad (after SDL remapping)
 
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
