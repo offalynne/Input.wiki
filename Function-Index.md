@@ -56,7 +56,7 @@
 
 ### [Gamepad (Direct)](Functions-(Gamepad))
 
-**Please note** that these functions are provided for convenience if you want to implement your own features using Input's SDL implementation. In general, [Player functions](Functions-(Players)) are the intended way to use Input and are preferred.
+**Please note** that Gamepad functions are provided for convenience if you want to implement your own features using Input's SDL implementation. In general, [Player functions](Functions-(Players)) are the intended way to use Input and are preferred.
 
 - [`input_gamepad_check(gamepadIndex, GMconstant)`](Functions-(Gamepad)#input_gamepad_checkgamepadindex-gmconstant)
 - [`input_gamepad_check_press(gamepadIndex, GMconstant)`](Functions-(Gamepad)#input_gamepad_check_pressgamepadindex-gmconstant)
