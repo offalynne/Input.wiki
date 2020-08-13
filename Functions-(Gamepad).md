@@ -1,5 +1,11 @@
 ### `input_gamepad_check(gamepadIndex, GMconstant)`
 
+**Please note** that these functions are provided for convenience if you want to implement your own features using Input's SDL implementation. In general, [Player functions](Functions-(Players)) are the intended way to use Input.
+
+&nbsp;
+
+&nbsp;
+
 *Returns:* Boolean, if the button/axis is currently activate
 
 |Name          |Datatype|Purpose                                               |
