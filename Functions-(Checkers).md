@@ -57,9 +57,9 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 |`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)|
 |`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                           |
 
-If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return the **sum** of the verb values for the player.
-
 For on/off inputs, this function will return `0.0` or `1.0`.
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return the **sum** of the verb values for the player.
 
 &nbsp;
 
