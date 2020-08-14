@@ -2,11 +2,13 @@
 
 *Returns:* Boolean, if the verb is currently activate
 
-|Name              |Datatype           |Purpose                                             |
-|------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
-|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
-|`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are currently active for the player.
 
 &nbsp;
 
@@ -17,11 +19,13 @@
 
 *Returns:* Boolean, if the verb is newly activated this frame
 
-|Name              |Datatype           |Purpose                                             |
-|------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
-|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
-|`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly activated this frame for the player.
 
 &nbsp;
 
@@ -32,11 +36,13 @@
 
 *Returns:* Boolean, if the verb is newly deactivated this frame
 
-|Name              |Datatype           |Purpose                                             |
-|------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
-|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
-|`[bufferDuration]`|frames/milliseconds|Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_BUFFERED_REALTIME`](Functions-(System)#__input_config)|
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly deactivated this frame for the player.
 
 &nbsp;
 
@@ -46,10 +52,12 @@
 
 *Returns:* Real, the analogue value of the input (after calculating the threshold)
 
-|Name              |Datatype|Purpose                                             |
-|------------------|--------|----------------------------------------------------|
-|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
-|`[playerIndex]`   |integer |Player to target. If not specified, player 0 is used|
+|Name              |Datatype                                  |Purpose                                                                                                        |
+|------------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)|
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                           |
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return the **sum** of the verb values for the player.
 
 For on/off inputs, this function will return `0.0` or `1.0`.
 
@@ -61,7 +69,9 @@ For on/off inputs, this function will return `0.0` or `1.0`.
 
 *Returns:* Boolean, if the verb was last triggered by an analogue input (a gamepad axis)
 
-|Name              |Datatype           |Purpose                                             |
-|------------------|-------------------|----------------------------------------------------|
-|`verb`            |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to check                                       |
-|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
+|Name              |Datatype                                  |Purpose                                                                                                        |
+|------------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)|
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                           |
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs was last triggered by an analogue input.
