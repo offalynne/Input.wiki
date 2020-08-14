@@ -25,6 +25,8 @@
 |`[maxDistance]`|real    |Maximum distance to move towards the given target. If not specified, the cursor will jump to the target position instantly|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
+If a cursor is following a camera (by using [`input_cursor_follow_camera()`]()) then `targetX` and `targetY` are relative to the camera.
+
 &nbsp;
 
 &nbsp;
