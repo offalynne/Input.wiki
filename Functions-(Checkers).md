@@ -75,3 +75,16 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 |`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                           |
 
 If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs was last triggered by an analogue input.
+
+&nbsp;
+
+&nbsp;
+
+### `input_check_press_most_recent([array], [playerIndex])`
+
+*Returns:* Most recent [verb](Verbs-and-Alternate-Bindings) pressed in the specified array, or `undefined` if no verb is active
+
+|Name              |Datatype                                  |Purpose                                                                                                                                                        |
+|------------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`[array]`         |[verb](Verbs-and-Alternate-Bindings) array|Array of [verbs](Verbs-and-Alternate-Bindings) to check. If keyword `all` is used, or this argument is not specified, then all verbs for the player are checked|
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                                                           |
