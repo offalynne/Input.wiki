@@ -25,7 +25,7 @@
 |`[maxDistance]`|real    |Maximum distance to move towards the given target. If not specified, the cursor will jump to the target position instantly|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
-If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)) then `targetX` and `targetY` are relative to the camera.
+If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)) then `targetX` and `targetY` are relative to the camera.
 
 &nbsp;
 
@@ -43,7 +43,7 @@ If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Fun
 |`bottom`       |real    |Bottom limit of the cursor                          |
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
-If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)) then the boundary is relative to the camera.
+If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)) then the boundary is relative to the camera.
 
 &nbsp;
 
@@ -60,7 +60,7 @@ If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Fun
 |`radius`       |real    |Radius of the cursor's circular boundary                        |
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
 
-If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)) then the boundary is relative to the camera.
+If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)) then the boundary is relative to the camera.
 
 &nbsp;
 
