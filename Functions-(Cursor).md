@@ -60,6 +60,19 @@
 
 &nbsp;
 
+### `input_cursor_follow_camera(camera, [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`camera`       |integer |[GameMaker camera](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/cameras%20and%20display/cameras/index.html) to target|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
 ### `input_cursor_x([playerIndex])`
 
 *Returns:* Real, the x-position of the cursor for the given player
