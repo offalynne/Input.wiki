@@ -29,6 +29,7 @@
 - [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_releaseverb-playerindex-bufferduration)
 - [`input_value(verb, [playerIndex])`](Functions-(Checkers)#input_valueverb-playerindex)
 - [`input_is_analogue(verb, [playerIndex])`](Functions-(Checkers)#input_is_analogueverb-playerindex)
+- [`input_check_press_most_recent([array], [playerIndex])`](Functions-(Checkers)#input_check_press_most_recentarray-playerindex)
 
 ### [Binding Management](Functions-(Binding-Management))
 
