@@ -36,7 +36,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 Must be called **once every frame** in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event (typically in a persistent instance).
 
-**N.B. This function should never be called more than once a frame.*
+*N.B. This function should never be called more than once a frame.*
 
 &nbsp;
 
