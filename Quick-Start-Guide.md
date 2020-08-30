@@ -12,11 +12,11 @@ To get this whole rigamaroll on the road, first thing you're gonna want to do is
 
 Now since we're on a roll, why don't you make some kind of controller input object?  I'm gonna call mine `obj_controller_manager`, but you might have a better or funnier name or whatever.  Add yourself a Create event, a Begin Step event, a Step Event, and and an Async - Systems event.  I know, I know.  I've never used an Async event until now either.
 
-Firstly, you're going to want to put `input_tick();` into your Begin Step event.
-`input_tick()` is a function that does a few important things, all you need to know for now is that it belongs there.
+Firstly, you're going to want to put [`input_tick()`](Functions-(System)#input_tick) into your Begin Step event.
+[`input_tick()`](Functions-(System)#input_tick) is a function that does a few important things, all you need to know for now is that it belongs there.
 
-Secondly, you're going to want to add `input_async_system_event()` in the Async - System event.
-I've been told that `input_async_system_event()` does some important things, and that quote "it'll handle gamepad disconnection/reconnection... it's best to just always have it in there".  Seems pretty important to me, so here it is.
+Secondly, you're going to want to add [`input_async_system_event()`](Functions-(System)#input_async_system_event) in the Async - System event.
+I've been told that [`input_async_system_event()`](Functions-(System)#input_async_system_event) does some important things, and that quote "it'll handle gamepad disconnection/reconnection... it's best to just always have it in there".  Seems pretty important to me, so here it is.
 
 &nbsp;
 
