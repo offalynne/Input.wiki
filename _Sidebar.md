@@ -4,7 +4,7 @@
 
 [Features](Features)
 
-[Quick Start](Quick-Start)
+[Quick Start Guide](Quick-Start-Guide)
 
 -----
 
