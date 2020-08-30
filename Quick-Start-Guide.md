@@ -92,9 +92,6 @@ input_default_gamepad_button(gp_face1, eVerb.Shoot);
 input_player_source_set(INPUT_SOURCE.GAMEPAD);
 input_player_gamepad_set(0)
 ```
-(untested code srry no controller handy)
-
-Assuming this works like i think it do:
 
 Congratulations, you now have controller input!  and you didn't even have to *touch* the step event!
 
