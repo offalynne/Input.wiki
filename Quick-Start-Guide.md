@@ -6,9 +6,9 @@ Hey there! Maybe you heard on the grapevine that the pug has some new tools for 
 
 ## Step 1:  Setup
 
-To get this whole rigamaroll on the road, first thing you're gonna want to do is to drag the .yymps file you got into your project.  Some kind of screen will pop up and you just gotta hit "add all" and then "OK".  This will leave you with a new folder in your Asset Browser labeled "Input".  That's good.  You want that.
+To get this whole rigamaroll on the road, first thing you're gonna want to do is to drag the [.yymps file](https://github.com/JujuAdams/Input/releases) you got into your project.  Some kind of screen will pop up and you just gotta hit "add all" and then "OK".  This will leave you with a new folder in your Asset Browser labeled "Input".  That's good.  You want that.
 
-Now since we're on a roll, why don't you make some kind of controller input object?  I'm gonna call mine "obj_controller_manager", but you might have a better or funnier name or whatever.  Add yourself a Create event, a Begin Step event, a Step Event, and and an Async - Systems event.  I know, I know.  I've never used an Async event until now either.
+Now since we're on a roll, why don't you make some kind of controller input object?  I'm gonna call mine `obj_controller_manager`, but you might have a better or funnier name or whatever.  Add yourself a Create event, a Begin Step event, a Step Event, and and an Async - Systems event.  I know, I know.  I've never used an Async event until now either.
 
 Firstly, you're going to want to put `input_tick();` into your Begin Step event.
 `input_tick()` is a function that does a few important things, all you need to know for now is that it belongs there.
