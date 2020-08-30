@@ -44,11 +44,11 @@ input_default_key(ord('A'), eVerb.Shoot);
 
 input_player_source_set(INPUT_SOURCE.KEYBOARD_AND_MOUSE);
 ```
-We've got our convienent enum storage unit for our verb list, and we've got the `input_default_key` functions taking the normal key inputs for the standard GM input system and then the verb we want to match it to. 
+We've got our convienent enum storage unit for our verb list, and we've got the [`input_default_key()`](Functions-(Default-Bindings)#input_default_keykey-verb-alternate) functions taking the normal key inputs for the standard GM input system and then the verb we want to match it to. 
 
-`input_player_source_set()`is vital to operations, as it sets what controller you're using.  Since we didn't specify a second argument, it'll automatically set the controller for port 0.  Great!  Now we're only one step away from using these tasty functions in game.  By uh, using them.  In game.
+[`input_player_source_set()`](Functions-(Players)#input_player_source_setsource-playerindex) is vital to operations, as it sets what controller you're using.  Since we didn't specify a second argument, it'll automatically set the controller for port 0.  Great!  Now we're only one step away from using these tasty functions in game. By uh, using them. In game.
 
-Here's a step event for yout to put in a character object or whatever!
+Here's a Step event for yout to put in a character object or whatever!
 
  ```
  //Move the player if the Leftor Down verb is activated
