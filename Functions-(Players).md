@@ -52,7 +52,7 @@ This function will return `INPUT_NO_GAMEPAD` if the player has no connected game
 
 &nbsp;
 
-## `input_player_connected([playerIndex])`
+### `input_player_connected([playerIndex])`
 
 *Returns:* Boolean, whether the player's device is connected
 
