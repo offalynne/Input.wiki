@@ -4,6 +4,8 @@
 
 Hey there! Maybe you heard on the grapevine that the pug has some new tools for you to play with.  Maybe you've tried to get this to work already, and missed one or two crucial details that were required to make it work.  Well, fear no more because I'm about to show you the ropes.  This guide assumes you have a pretty baseline level on how to use GMS, it won't be going into how to make any of the gamey bits, just how to make the input system start y'know, reading your inputs.
 
+&nbsp;
+
 ## Step 1:  Setup
 
 To get this whole rigamaroll on the road, first thing you're gonna want to do is to drag the [.yymps file](https://github.com/JujuAdams/Input/releases) you got into your project.  Some kind of screen will pop up and you just gotta hit "add all" and then "OK".  This will leave you with a new folder in your Asset Browser labeled "Input".  That's good.  You want that.
@@ -15,6 +17,8 @@ Firstly, you're going to want to put `input_tick();` into your Begin Step event.
 
 Secondly, you're going to want to add `input_async_system_event()` in the Async - System event.
 I've been told that `input_async_system_event()` does some important things, and that quote "it'll handle gamepad disconnection/reconnection... it's best to just always have it in there".  Seems pretty important to me, so here it is.
+
+&nbsp;
 
 ## Step 2: The Enum Zone
 
@@ -62,6 +66,8 @@ Now, compile and look at your hard work! Dang, aren't those inputs just tasty? o
 But by this point, you must be asking yourself "well grace, why didn't i just use keyboard_check functions and save myself all of this finagling?
 
 Oh you sweet summer child, did you think we were done?
+
+&nbsp;
 
 ## Step 3: Alternate bindings and more!
 
