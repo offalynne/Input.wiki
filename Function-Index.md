@@ -25,8 +25,8 @@
 ### [Checkers](Functions-(Checkers))
 
 - [`input_check(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_checkverb-playerindex-bufferduration)
-- [`input_check_press(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_pressverb-playerindex-bufferduration)
-- [`input_check_release(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_releaseverb-playerindex-bufferduration)
+- [`input_check_pressed(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_pressedverb-playerindex-bufferduration)
+- [`input_check_released(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_releasedverb-playerindex-bufferduration)
 - [`input_value(verb, [playerIndex])`](Functions-(Checkers)#input_valueverb-playerindex)
 - [`input_is_analogue(verb, [playerIndex])`](Functions-(Checkers)#input_is_analogueverb-playerindex)
 - [`input_check_press_most_recent([array], [playerIndex])`](Functions-(Checkers)#input_check_press_most_recentarray-playerindex)
