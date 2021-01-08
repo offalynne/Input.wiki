@@ -37,7 +37,7 @@
 - [`input_rebind_undo()`](Functions-(Binding-Management)#input_rebind_undo)
 - [`input_binding_get(verb, [source], [playerIndex], [alternate])`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)
 - [`input_bindings_reset([source], [playerIndex])`](Functions-(Binding-Management)#input_bindings_resetsource-playerindex)
-- [`input_bindings_write(pretty, [playerIndex])`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)
+- [`input_bindings_write([playerIndex])`](Functions-(Binding-Management)#input_bindings_writeplayerindex)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_readstring-playerindex)
 - [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copysource-destination)
 
