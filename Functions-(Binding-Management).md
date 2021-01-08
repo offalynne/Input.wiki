@@ -96,7 +96,7 @@ This function returns a struct that describes the binding for the given verb. It
 
 |Name           |Datatype|Purpose                                                                                              |
 |---------------|--------|-----------------------------------------------------------------------------------------------------|
-|`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writepretty-playerindex)|
+|`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writeplayerindex)|
 |`[playerIndex]`|integer |Player to target. If not specified, all player bindings are set                                      |
 
 &nbsp;
