@@ -77,14 +77,13 @@ This function returns a struct that describes the binding for the given verb. It
 &nbsp;
 
 
-### `input_bindings_write(pretty, [playerIndex])`
+### `input_bindings_write([playerIndex])`
 
 *Returns:* JSON encoded as a string
 
-|Name           |Datatype|Purpose                                                                                              |
-|---------------|--------|-----------------------------------------------------------------------------------------------------|
-|`pretty`       |boolean |Set to `true` to format the returned string for human readability. Set to `false` for faster encoding|
-|`[playerIndex]`|integer |Player to target. If not specified, all player bindings are encoded                                  |
+|Name           |Datatype|Purpose                                                            |
+|---------------|--------|-------------------------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, all player bindings are encoded|
 
 &nbsp;
 
