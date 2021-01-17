@@ -2,7 +2,6 @@
 
 - [`__input_config()`](Functions-(System)#__input_config)
 - [`input_tick()`](Functions-(System)#input_tick)
-- [`input_async_system_event()`](Functions-(System)#input_async_system_event)
 
 ### [Players](Functions-(Players))
 
