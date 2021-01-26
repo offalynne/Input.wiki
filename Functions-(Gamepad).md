@@ -78,7 +78,7 @@
 
 XInput controllers will typically return `"xb360"` whereas any unrecognised gamepad will return `"unknown"`. The following are valid strings that this function may return:
 
-|Result     |           |           |           |           |           |
+|Results    |           |           |           |           |           |
 |-----------|-----------|-----------|-----------|-----------|-----------|
 |`"3do"`    |`"8bd"`    |`"cd32"`   |`"dc"`     |`"free"`   |`"gametel"`|
 |`"gc"`     |`"intera"` |`"jag"`    |`"joyconl"`|`"joyconr"`|`"n64"`    |
