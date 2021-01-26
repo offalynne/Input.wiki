@@ -55,6 +55,14 @@
 - [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_xplayerindex)
 - [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_yplayerindex)
 
+### [History](Functions-(History))
+
+- [`input_history_global_include(verbName, [verbName...])`](Functions-(History)#input_history_global_includeverbName-verbName)
+- [`input_history_start([playerIndex])`](Functions-(History)#input_history_startplayerIndex)
+- [`input_history_clear([playerIndex])`](Functions-(History)#input_history_clearplayerIndex)
+- [`input_history_get([playerIndex])`](Functions-(History)#input_history_getplayerIndex)
+- [`input_history_end([playerIndex])`](Functions-(History)#input_history_endplayerIndex)
+
 ### [Gamepad (Direct)](Functions-(Gamepad))
 
 **Please note** that Gamepad functions are provided for convenience if you want to implement your own features using Input's SDL implementation. In general, [Player functions](Function-Index#players) are the intended way to use Input and are preferred.
