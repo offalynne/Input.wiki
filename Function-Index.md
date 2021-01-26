@@ -48,7 +48,7 @@
 
 - [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Source-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
 - [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
-- [`input_source_get_name(source)`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)input_source_get_namesource)
+- [`input_source_get_name(source)`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_source_get_namesource)
 
 ### [Cursor](Functions-(Cursor))
 
