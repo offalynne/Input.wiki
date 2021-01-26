@@ -59,6 +59,9 @@
 - [`input_cursor_follow_camera(camerea, [playerIndex])`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)
 - [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_xplayerindex)
 - [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_yplayerindex)
+- [`input_cursor_prev_x([playerIndex])`](Functions-(Cursor)#input_cursor_prev_xplayerindex)
+- [`input_cursor_prev_y([playerIndex])`](Functions-(Cursor)#input_cursor_prev_yplayerindex)
+- [`input_cursor_moved([playerIndex], [bufferDuration])`](Functions-(Cursor)#input_cursor_prev_yplayerindex-bufferduration)
 
 ### [History](Functions-(History))
 
