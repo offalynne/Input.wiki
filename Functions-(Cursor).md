@@ -124,3 +124,18 @@ Use a negative value or `undefined` to un-follow a camera.
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
+### `input_cursor_moved([playerIndex], [bufferDuration])`
+
+*Returns:* Boolean, whether the cursor has been moved within the given buffer duration
+
+|Name              |Datatype           |Purpose                                             |
+|------------------|-------------------|----------------------------------------------------|
+|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
+|`[bufferDuration]`|frames/milliseconds|Buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
+
+If no value is provided for `bufferDuration` then this function will return if the cursor has been moved over the last frame.
