@@ -48,6 +48,7 @@
 
 - [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Source-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
 - [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
+- [`input_source_get_name(source)`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)input_source_get_namesource)
 
 ### [Cursor](Functions-(Cursor))
 
@@ -61,11 +62,11 @@
 
 ### [History](Functions-(History))
 
-- [`input_history_global_include(verbName, [verbName...])`](Functions-(History)#input_history_global_includeverbName-verbName)
-- [`input_history_start([playerIndex])`](Functions-(History)#input_history_startplayerIndex)
-- [`input_history_clear([playerIndex])`](Functions-(History)#input_history_clearplayerIndex)
-- [`input_history_get([playerIndex])`](Functions-(History)#input_history_getplayerIndex)
-- [`input_history_end([playerIndex])`](Functions-(History)#input_history_endplayerIndex)
+- [`input_history_global_include(verbName, [verbName...])`](Functions-(History)#input_history_global_includeverbname-verbname)
+- [`input_history_start([playerIndex])`](Functions-(History)#input_history_startplayerindex)
+- [`input_history_clear([playerIndex])`](Functions-(History)#input_history_clearplayerindex)
+- [`input_history_get([playerIndex])`](Functions-(History)#input_history_getplayerindex)
+- [`input_history_end([playerIndex])`](Functions-(History)#input_history_endplayerindex)
 
 ### [Gamepad (Direct)](Functions-(Gamepad))
 
