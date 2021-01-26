@@ -58,7 +58,7 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 |`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
 |`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are currently active for the player.
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are currently active for the player. The maximum delay between button presses to activate this function is given by [`INPUT_DOUBLE_DELAY`](Functions-(System)#__input_config).
 
 &nbsp;
 
@@ -74,7 +74,7 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 |`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
 |`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly activated this frame for the player.
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly activated this frame for the player. The maximum delay between button presses to activate this function is given by [`INPUT_DOUBLE_DELAY`](Functions-(System)#__input_config).
 
 &nbsp;
 
@@ -90,7 +90,7 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 |`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
 |`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly deactivated this frame for the player.
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly deactivated this frame for the player. The maximum delay between button presses to activate this function is given by [`INPUT_DOUBLE_DELAY`](Functions-(System)#__input_config).
 
 &nbsp;
 
