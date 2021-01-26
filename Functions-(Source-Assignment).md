@@ -29,3 +29,18 @@ Players can join the game by pressing any button on their controller. Players ca
 This function handles [input source](Input-Sources) and [gamepad](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) hotswapping for you by using an internal system. Call this function **every frame** when you want to allow a player to move between [input sources](Input-Sources) or [gamepads](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) without having to go through manual reassignment.
 
 *N.B. Turn off hotswapping when in a multiplayer mode!*
+
+&nbsp;
+
+&nbsp;
+
+### `input_source_get_name(source)`
+
+*Returns:* String, the name of the source
+
+|Name    |Datatype      |Purpose                                                           |
+|--------|--------------|------------------------------------------------------------------|
+|`source`|[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to get the name for|
+
+This function will return `"none"`, `"keyboard and mouse"`, or `"gamepad"`. If the source type is not recognised then `"unknown"` will be returned.
+
