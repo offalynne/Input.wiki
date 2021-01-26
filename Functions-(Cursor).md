@@ -85,9 +85,9 @@ Use a negative value or `undefined` to un-follow a camera.
 
 *Returns:* Real, the x-position of the cursor for the given player
 
-|Name           |Datatype|Purpose                                                         |
-|---------------|--------|----------------------------------------------------------------|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
 &nbsp;
 
@@ -97,6 +97,30 @@ Use a negative value or `undefined` to un-follow a camera.
 
 *Returns:* Real, the y-position of the cursor for the given player
 
-|Name           |Datatype|Purpose                                                         |
-|---------------|--------|----------------------------------------------------------------|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
+### `input_cursor_prev_x([playerIndex])`
+
+*Returns:* Real, the x-position of the cursor for the given player for the previous frame
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
+### `input_cursor_prev_y([playerIndex])`
+
+*Returns:* Real, the y-position of the cursor for the given player for the previous frame
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
