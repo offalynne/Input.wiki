@@ -63,3 +63,47 @@
 |Name          |Datatype                  |Purpose                                               |
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
+
+&nbsp;
+
+&nbsp;
+
+### `input_gamepad_get_type(gamepadIndex)`
+
+*Returns:* String, the gamepad type (after SDL remapping)
+
+|Name          |Datatype                  |Purpose                                               |
+|--------------|--------------------------|------------------------------------------------------|
+|`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
+
+XInput controllers will typically return `"xb360"` whereas any unrecognised gamepad will return `"unknown"`. This function returns one of the following:
+
+|Result     |
+|-----------|
+|`"3do"`    |
+|`"8bd"`    |
+|`"cd32"`   |
+|`"dc"`     |
+|`"free"`   |
+|`"gametel"`|
+|`"gc"`     |
+|`"intera"` |
+|`"jag"`    |
+|`"joyconl"`|
+|`"joyconr"`|
+|`"n64"`    |
+|`"nec"`    |
+|`"negcon"` |
+|`"neogeo"` |
+|`"ouya"`   |
+|`"ps3"`    |
+|`"ps4"`    |
+|`"sat"`    |
+|`"snes"`   |
+|`"stadia"` |
+|`"steam"`  |
+|`"wii"`    |
+|`"xb360"`  |
+|`"xbone"`  |
+|`"xbox"`   |
+|`"zero"`   |
