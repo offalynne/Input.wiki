@@ -25,7 +25,7 @@ This function will scan for input from a player and then return a binding struct
 
 Because this function can return multiple different datatypes, it's important to carefully test values being returned from this function before passing them into other functions. Here's an example of how to do basic remapping for your game:
 
-```
+```GML
 //If we're currently trying to rebind a control
 if (rebinding)
 {
