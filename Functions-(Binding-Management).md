@@ -68,6 +68,40 @@ Error codes that this function can return are as follows. These are all elements
 
 &nbsp;
 
+### `input_binding_set(verb, binding, [playerIndex], [alternate])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype                            |Purpose                                                                                                                                                                                                                                             |
+|---------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target                                                                                                                                                                                                      |
+|`binding`      |binding                             |Binding to set, as returned by [`input_binding_scan_tick()`](Functions-(Binding-Management)#input_binding_scan_ticksource-playerindex) or [`input_binding_get()`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)|
+|`[playerIndex]`|integer                             |Player to target. If not specified, player 0 is used                                                                                                                                                                                                |
+|`[alternate]`  |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used                                                                                                                                                          |
+
+Straightforwardly sets the binding for a verb, overwriting what was already there.
+
+&nbsp;
+
+&nbsp;
+
+### `input_binding_set_safe(verb, binding, [playerIndex], [alternate])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype                            |Purpose                                                                                                                                                                                                                                             |
+|---------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target                                                                                                                                                                                                      |
+|`binding`      |binding                             |Binding to set, as returned by [`input_binding_scan_tick()`](Functions-(Binding-Management)#input_binding_scan_ticksource-playerindex) or [`input_binding_get()`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)|
+|`[playerIndex]`|integer                             |Player to target. If not specified, player 0 is used                                                                                                                                                                                                |
+|`[alternate]`  |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used                                                                                                                                                          |
+
+In contrast to [`input_binding_set()`](), this function will set the binding for a verb but also try to automatically handle any input conflicts by swapping over bindings. This is effective for simple control schemes but may fail in more complex situations - in these cases, you'll need to handle conflict resolution yourself.
+
+&nbsp;
+
+&nbsp;
+
 ### `input_binding_get(verb, [source], [playerIndex], [alternate])`
 
 *Returns:* Struct. See below.
