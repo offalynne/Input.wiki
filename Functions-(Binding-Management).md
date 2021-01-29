@@ -6,7 +6,7 @@
 |-------|--------|--------------|
 |`value`|N/A     |Value to check|
 
-Useful for verifying if a value returned from [``]() is a valid binding.
+Useful for verifying if a value returned from [`input_binding_scan_tick()`](Functions-(Binding-Management)#input_binding_scan_ticksource-playerindex) is a valid binding.
 
 &nbsp;
 
