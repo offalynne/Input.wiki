@@ -78,10 +78,11 @@
 
 XInput controllers will typically return `"xb360"` whereas any unrecognised gamepad will return `"unknown"`. The following are valid strings that this function may return:
 
-|Results    |           |           |           |           |           |
-|-----------|-----------|-----------|-----------|-----------|-----------|
-|`"3do"`    |`"8bd"`    |`"cd32"`   |`"dc"`     |`"free"`   |`"gametel"`|
-|`"gc"`     |`"intera"` |`"jag"`    |`"joyconl"`|`"joyconr"`|`"n64"`    |
-|`"nec"`    |`"negcon"` |`"neogeo"` |`"ouya"`   |`"ps3"`    |`"ps4"`    |
-|`"sat"`    |`"snes"`   |`"stadia"` |`"steam"`  |`"wii"`    |`"xb360"`  |
-|`"xbone"`  |`"xbox"`   |`"zero"`   |           |           |           |
+|Results     |          |          |          |           |           |
+|------------|----------|----------|----------|-----------|-----------|
+|`"3do"`     |`"8bd"`   |`"apple"` |`"cd32"`  |`"dc"`     |`"free"`   |
+|`"gametel"` |`"gc"`    |`"intera"`|`"jag"`   |`"joyconl"`|`"joyconr"`|
+|`"n64"`     |`"nec"`   |`"negcon"`|`"neogeo"`|`"ouya"`   |`"ps3"`    |
+|`"ps4"`     |`"ps5"`   |`"sat"`   |`"snes"`  |`"stadia"` |`"steam"`  |
+|`"steam v2"`|`"switch"`|`"wii"`   |`"xb360"` |`"xbone"`  |`"xbox"`   |
+|`"zero"`    |
