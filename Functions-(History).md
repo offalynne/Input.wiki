@@ -43,7 +43,7 @@ Clears the verb history for the given player. This function won't start or end h
 
 ### `input_history_get([playerIndex])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Array of verb event structs, see below
 
 |Name           |Datatype|Purpose                                             |
 |---------------|--------|----------------------------------------------------|
