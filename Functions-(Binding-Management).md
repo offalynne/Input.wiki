@@ -141,7 +141,7 @@ The structs returned in the array contain the following:
 |Variable   |Datatype                            |Purpose                     |
 |-----------|------------------------------------|----------------------------|
 |`verb`     |[verb](Verbs-and-Alternate-Bindings)|Verb binding that conflicts |
-|`alternate`[integer                             |Alternate index for the verb|
+|`alternate`|integer                             |Alternate index for the verb|
 
 &nbsp;
 
