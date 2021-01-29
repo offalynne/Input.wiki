@@ -35,18 +35,18 @@ if (rebinding)
     //If we have some sort of result - error or success - then proceed
     if (_binding != undefined)
     {
-	    if (input_value_is_binding(_binding)
-		{
-		    //If we got a valid binding then do some rebinding...
+        if (input_value_is_binding(_binding)
+        {
+            //If we got a valid binding then do some rebinding...
             input_binding_set_safe(verb_to_rebind, _binding);
-		}
-		else
-		{
-		    //...otherwise spit out an error into the debug log
-		    show_debug_message("Error during rebinding! (" + string(_binding) + ")");
-		}
+        }
+        else
+        {
+            //...otherwise spit out an error into the debug log
+            show_debug_message("Error during rebinding! (" + string(_binding) + ")");
+        }
 		
-		//Whatever the weather, stop rebinding
+        //Whatever the weather, stop rebinding
         rebinding = false;
     }
 }
