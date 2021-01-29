@@ -31,8 +31,8 @@ if (rebinding)
 {
     //Scan for input from our player
     var _binding = input_binding_scan_tick();
-	
-	//If we have some sort of result - error or success - then proceed
+    
+    //If we have some sort of result - error or success - then proceed
     if (_binding != undefined)
     {
 	    if (input_value_is_binding(_binding)
