@@ -63,7 +63,7 @@
 
 ### [History](Functions-(History))
 
-- [`input_history_global_include(verb, [verb...])`](Functions-(History)#input_history_global_includeverb-verb)
+- [`input_history_global_include(verb, ...)`](Functions-(History)#input_history_global_includeverb)
 - [`input_history_start([playerIndex])`](Functions-(History)#input_history_startplayerindex)
 - [`input_history_clear([playerIndex])`](Functions-(History)#input_history_clearplayerindex)
 - [`input_history_get([playerIndex])`](Functions-(History)#input_history_getplayerindex)
