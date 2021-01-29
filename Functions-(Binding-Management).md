@@ -189,6 +189,8 @@ Returns the name of the binding in a way that is (mostly!) human-readable. This 
 |`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, binding for all sources are reset|
 |`[playerIndex]`|integer        |Player to target. If not specified, bindings for all players are reset                                      |
 
+Clears the currently bindings for the given player, resetting them to the [defaults](Functions-(Default-Bindings)).
+
 &nbsp;
 
 &nbsp;
@@ -201,6 +203,8 @@ Returns the name of the binding in a way that is (mostly!) human-readable. This 
 |Name           |Datatype|Purpose                                                            |
 |---------------|--------|-------------------------------------------------------------------|
 |`[playerIndex]`|integer |Player to target. If not specified, all player bindings are encoded|
+
+Outputs a string that contains a JSON definition for the given bindings. This can then be saved to a file etc. so that custom bindings can be restored in the future.
 
 &nbsp;
 
@@ -216,6 +220,8 @@ Returns the name of the binding in a way that is (mostly!) human-readable. This 
 |`string`       |string  |JSON encoded as a string, as returned by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writeplayerindex)|
 |`[playerIndex]`|integer |Player to target. If not specified, all player bindings are set                                      |
 
+Reads a JSON string that contains binding definitions. Such a string should be created using [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_readstring-playerindex).
+
 &nbsp;
 
 &nbsp;
@@ -228,3 +234,5 @@ Returns the name of the binding in a way that is (mostly!) human-readable. This 
 |-------------|--------|----------------------------|
 |`source`     |integer |Player to copy bindings from|
 |`destination`|integer |Player to copy bindings to  |
+
+Duplicates one player's bindings and copies them over to another player.
