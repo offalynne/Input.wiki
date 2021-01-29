@@ -36,7 +36,14 @@
 
 ### [Binding Management](Functions-(Binding-Management))
 
+- [`input_value_is_binding(value)`](Functions-(Binding-Management)#input_value_is_bindingvalue)
+- [`input_binding_scan_tick([source], [playerIndex])`](Functions-(Binding-Management)#input_binding_scan_ticksource-playerindex)
+- [`input_binding_set(verb, binding, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_binding_setverb-binding-playerindex-alternate)
+- [`input_binding_set_safe(verb, binding, [playerIndex], [alternate])`](Functions-(Binding-Management)#input_binding_set_safeverb-binding-playerindex-alternate)
 - [`input_binding_get(verb, [source], [playerIndex], [alternate])`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)
+- [`input_binding_get_collisions(binding, [playerIndex])`](Functions-(Binding-Management)#input_binding_get_collisionsbinding-playerindex)
+- [`input_binding_swap(verbA, alternateA, verbB, alternateB, [source], [playerIndex])`](Functions-(Binding-Management)#input_binding_swapverba-alternatea-verbb-alternateb-source-playerindex)
+- [`input_binding_get_name(binding)`](Functions-(Binding-Management)#input_binding_get_namebinding)
 - [`input_bindings_reset([source], [playerIndex])`](Functions-(Binding-Management)#input_bindings_resetsource-playerindex)
 - [`input_bindings_write([playerIndex])`](Functions-(Binding-Management)#input_bindings_writeplayerindex)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_readstring-playerindex)
