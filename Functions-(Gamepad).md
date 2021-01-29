@@ -76,7 +76,7 @@
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
 
-XInput controllers will typically return `"xb360"` whereas any unrecognised gamepad will return `"unknown"`. Whilst the controller type database included with Input is extensive, usually you'll want to ignore exotic controller types and default to a more common type (usually an XBox controller).
+XInput controllers will typically return `"xb360"` whereas any unrecognised gamepad will return `"unknown"`. Whilst the controller type database included with Input is extensive, usually you'll want to ignore exotic controller types and default to a more common type (usually an Xbox controller).
 
 The following are valid strings that this function may return:
 
