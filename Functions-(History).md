@@ -9,6 +9,8 @@
 
 Sets which verbs should be recorded by the history functions laid out below. This is a global setting and should be executed once at the start of the game.
 
+Please see [`input_history_get()`](Functions-(History)#input_history_getplayerindex) for a description of verb events.
+
 &nbsp;
 
 &nbsp;
@@ -50,6 +52,14 @@ Clears the verb history for the given player. This function won't start or end h
 |`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
 Returns the verb history for the given player, see below for the layout of the data. This function won't start or end history recording, please use the associated functions for that.
+
+The array returned by the function contains structs representing verb events: points in time where the **value** of a verb has changed. Each struct has three member variables:
+
+|Variable|Dataype                                                              |Purpose                                                                                                                                                                      |
+|--------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`verb`  |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|Verb for this event                                                                                                                                                          |
+|`value` |number                                                               |Value of the verb when the state changed. For verbs driven by buttons, a value of `1` indicates a verb has been pressed and a value of `0` indicates a verb has been released|
+|`time`  |number                                                               |The time when the verb's state changed. Time units are controlled by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)                                         |
 
 &nbsp;
 
