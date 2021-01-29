@@ -96,7 +96,7 @@ Straightforwardly sets the binding for a verb, overwriting what was already ther
 |`[playerIndex]`|integer                             |Player to target. If not specified, player 0 is used                                                                                                                                                                                                |
 |`[alternate]`  |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used                                                                                                                                                          |
 
-In contrast to [`input_binding_set()`](), this function will set the binding for a verb but also try to automatically handle any input conflicts by swapping over bindings. This is effective for simple control schemes but may fail in more complex situations - in these cases, you'll need to handle conflict resolution yourself.
+In contrast to [`input_binding_set()`](Functions-(Binding-Management)#input_binding_setverb-binding-playerindex-alternate), this function will set the binding for a verb but also try to automatically handle any input conflicts by swapping over bindings. This is effective for simple control schemes but may fail in more complex situations - in these cases, you'll need to handle conflict resolution yourself.
 
 &nbsp;
 
@@ -106,12 +106,12 @@ In contrast to [`input_binding_set()`](), this function will set the binding for
 
 *Returns:* Struct. See below.
 
-|Name           |Datatype       |Purpose                                                                                                            |
-|---------------|---------------|-------------------------------------------------------------------------------------------------------------------|
-|`verb`         |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target                                                |
-|`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
-|`[playerIndex]`|integer        |Player to target. If not specified, player 0 is used                                                               |
-|`[alternate]`  |integer        |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used                         |
+|Name           |Datatype                            |Purpose                                                                                            |
+|---------------|------------------------------------|---------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target                                                     |
+|`[source]`     |[`INPUT_SOURCE`](Input-Sources)     |[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
+|`[playerIndex]`|integer                             |Player to target. If not specified, player 0 is used                                               |
+|`[alternate]`  |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used         |
 
 This function returns a struct that describes the binding for the given verb. It has the following member variables:
 
@@ -120,6 +120,61 @@ This function returns a struct that describes the binding for the given verb. It
 |`type`         |string  |Type of binding, one of the following:<br>`"key"` `"gamepad button"` `"gamepad axis"` `"mouse button"` `"mouse wheel up"` `"mouse wheel down"`|
 |`value`        |integer |[Keycode](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html), [gamepad button](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html), [gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html), or [mouse button](https://docs.yoyogames.com/source/dadiospice/002_reference/mouse,%20keyboard%20and%20other%20controls/mouse%20input/index.html) that this binding uses. This variable is `undefined` for `"mouse wheel up"` and `"mouse wheel down"` types|
 |`axis_negative`|boolean |Whether this binding expects negative values (`"gamepad axis"` type only)|
+
+&nbsp;
+
+&nbsp;
+
+### `input_binding_get_collisions(binding, [playerIndex])`
+
+*Returns:* Array of structs containing conflicting verb/alternate indexes
+
+|Name           |Datatype|Purpose                                                                                                                                                                                                                                                       |
+|---------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`binding`      |binding |Binding to check against, as returned by [`input_binding_scan_tick()`](Functions-(Binding-Management)#input_binding_scan_ticksource-playerindex) or [`input_binding_get()`](Functions-(Binding-Management)#input_binding_getverb-source-playerindex-alternate)|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used                                                                                                                                                                                                          |
+
+The array that this function returns contains structs that define which verb bindings conflict with the given binding. If the array is empty then there are no conflicting bindings.
+
+The structs returned in the array contain the following:
+
+|Variable   |Datatype                            |Purpose                     |
+|-----------|------------------------------------|----------------------------|
+|`verb`     |[verb](Verbs-and-Alternate-Bindings)|Verb binding that conflicts |
+|`alternate`[integer                             |Alternate index for the verb|
+
+&nbsp;
+
+&nbsp;
+
+### `input_binding_swap(verbA, alternateA, verbB, alternateB, [source], [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype                            |Purpose                                                                                            |
+|---------------|------------------------------------|---------------------------------------------------------------------------------------------------|
+|`verbA`        |[verb](Verbs-and-Alternate-Bindings)|First [verb](Verbs-and-Alternate-Bindings) to target                                               |
+|`alternateA`   |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target for the first verb                     |
+|`verbB`        |[verb](Verbs-and-Alternate-Bindings)|Second [verb](Verbs-and-Alternate-Bindings) to target                                              |
+|`alternateB`   |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target for the second verb                    |
+|`[source]`     |[`INPUT_SOURCE`](Input-Sources)     |[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
+|`[playerIndex]`|integer                             |Player to target. If not specified, player 0 is used                                               |
+
+Swaps over the two verb bindings specified.
+
+&nbsp;
+
+&nbsp;
+
+### `input_binding_get_name(binding)`
+
+*Returns:* String, the human-readable name for the binding
+
+|Name     |Datatype|Purpose                       |
+|---------|--------|------------------------------|
+|`binding`|binding |Binding to return the name for|
+
+Returns the name of the binding in a way that is (mostly!) human-readable. This string can be the name of a keyboard key or the name of a gamepad axis, including direction of travel. The intention is for this information to be parsed by your own code and then used to display a string or icon to the player indicating which button/key etc. is associated with which verb.
 
 &nbsp;
 
