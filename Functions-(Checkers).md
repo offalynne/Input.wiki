@@ -113,6 +113,43 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 
 &nbsp;
 
+### `input_direction(verbLeft, verbRight, verbUp, verbDown, [playerIndex], [minThreshold])`
+
+*Returns:* Real or `undefined` - the direction (in degrees) represented by the sum of the verb values, or `undefined` if the vector length is below the minimum threshold
+
+|Name            |Datatype                  |Purpose                                                                                                                    |
+|----------------|--------------------------|---------------------------------------------------------------------------------------------------------------------------|
+|`verbUp`        |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim up                                                                  |
+|`verbDown`      |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim down                                                                |
+|`verbLeft`      |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim left                                                                |
+|`verbRight`     |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim right                                                               |
+|`[playerIndex]` |integer                   |Player to target. If not specified, player 0 is used                                                                       |
+|`[minThreshold]`|number                    |Minimum allowed length of the aiming vector. Defaults to [`INPUT_DEFAULT_MIN_THRESHOLD`](Functions-(System)#__input_config)|
+
+If the point of aim is below the minimum threshold then this function will return `undefined`.
+
+&nbsp;
+
+&nbsp;
+
+### `input_distance(verbLeft, verbRight, verbUp, verbDown, [playerIndex], [minThreshold], [maxThreshold])`
+
+*Returns:* Real from `0.0` to `1.0`, the length of the vector represented by the sum of the verb values
+
+|Name            |Datatype                  |Purpose                                                                                                                                                         |
+|----------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`verbUp`        |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim up                                                                                                       |
+|`verbDown`      |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim down                                                                                                     |
+|`verbLeft`      |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim left                                                                                                     |
+|`verbRight`     |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim right                                                                                                    |
+|`[playerIndex]` |integer                   |Player to target. If not specified, player 0 is used                                                                                                            |
+|`[minThreshold]`|number                    |Minimum length of the aiming vector, under which this function will return `0.0`. Defaults to [`INPUT_DEFAULT_MIN_THRESHOLD`](Functions-(System)#__input_config)|
+|`[maxThreshold]`|number                    |Maximum length of the aiming vector, after which this function will return `1.0`. Defaults to [`INPUT_DEFAULT_MAX_THRESHOLD`](Functions-(System)#__input_config)|
+
+&nbsp;
+
+&nbsp;
+
 ### `input_is_analogue(verb, [playerIndex])`
 
 *Returns:* Boolean, if the verb was last triggered by an analogue input (a gamepad axis)
