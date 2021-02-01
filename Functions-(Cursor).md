@@ -1,141 +1,172 @@
-### `input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight, speed)`
+### `input_check(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, if the verb is currently activate
 
-|Name       |Datatype                  |Purpose                                               |
-|-----------|--------------------------|------------------------------------------------------|
-|`verbUp`   |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor up   |
-|`verbDown` |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor down |
-|`verbLeft` |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor left |
-|`verbRight`|[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the cursor right|
-|`speed`    |real                      |Speed of cursor movement                              |
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-&nbsp;
-
-&nbsp;
-
-### `input_cursor_move(targetX, targetY, [maxSpeed], [playerIndex])`
-
-*Returns:* N/A (`undefined`)
-
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`targetX`      |real    |Target x position for the cursor                    |
-|`targetY`      |real    |Target y position for the cursor                    |
-|`[maxDistance]`|real    |Maximum distance to move towards the given target. If not specified, the cursor will jump to the target position instantly|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
-
-If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)) then `targetX` and `targetY` are relative to the camera.
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are currently active for the player.
 
 &nbsp;
 
 &nbsp;
 
-### `input_cursor_limit_box(left, top, right, bottom, [playerIndex])`
+### `input_check_pressed(verb, [playerIndex], [bufferDuration])`
+### `input_check_p(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, if the verb is newly activated this frame
 
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`left`         |real    |Left-hand limit of the cursor                       |
-|`top`          |real    |Top limit of the cursor                             |
-|`right`        |real    |Right-hand limit of the cursor                      |
-|`bottom`       |real    |Bottom limit of the cursor                          |
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)) then the boundary is relative to the camera.
-
-&nbsp;
-
-&nbsp;
-
-### `input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`
-
-*Returns:* N/A (`undefined`)
-
-|Name           |Datatype|Purpose                                                         |
-|---------------|--------|----------------------------------------------------------------|
-|`centreX`      |real    |x-position of the centre of the circular boundary for the cursor|
-|`centreY`      |real    |y-position of the centre of the circular boundary for the cursor|
-|`radius`       |real    |Radius of the cursor's circular boundary                        |
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used            |
-
-If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)) then the boundary is relative to the camera.
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly activated this frame for the player.
 
 &nbsp;
 
 &nbsp;
 
-### `input_cursor_follow_camera(camera, [playerIndex])`
+### `input_check_released(verb, [playerIndex], [bufferDuration])`
+### `input_check_r(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, if the verb is newly deactivated this frame
 
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`camera`       |integer |[GameMaker camera](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/cameras%20and%20display/cameras/index.html) to target|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-Use a negative value or `undefined` to un-follow a camera.
-
-&nbsp;
-
-&nbsp;
-
-### `input_cursor_x([playerIndex])`
-
-*Returns:* Real, the x-position of the cursor for the given player
-
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly deactivated this frame for the player.
 
 &nbsp;
 
 &nbsp;
 
-### `input_cursor_y([playerIndex])`
+### `input_check_double(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* Real, the y-position of the cursor for the given player
+*Returns:* Boolean, if the verb is currently activate
 
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-&nbsp;
-
-&nbsp;
-
-### `input_cursor_prev_x([playerIndex])`
-
-*Returns:* Real, the x-position of the cursor for the given player for the previous frame
-
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are currently active for the player. The maximum delay between button presses to activate this function is given by [`INPUT_DOUBLE_DELAY`](Functions-(System)#__input_config).
 
 &nbsp;
 
 &nbsp;
 
-### `input_cursor_prev_y([playerIndex])`
+### `input_check_double_pressed(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* Real, the y-position of the cursor for the given player for the previous frame
+*Returns:* Boolean, if the verb is newly activated this frame
 
-|Name           |Datatype|Purpose                                             |
-|---------------|--------|----------------------------------------------------|
-|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly activated this frame for the player. The maximum delay between button presses to activate this function is given by [`INPUT_DOUBLE_DELAY`](Functions-(System)#__input_config).
 
 &nbsp;
 
 &nbsp;
 
-### `input_cursor_moved([playerIndex], [bufferDuration])`
+### `input_check_double_released(verb, [playerIndex], [bufferDuration])`
 
-*Returns:* Boolean, whether the cursor has been moved within the given buffer duration
+*Returns:* Boolean, if the verb is newly deactivated this frame
 
-|Name              |Datatype           |Purpose                                             |
-|------------------|-------------------|----------------------------------------------------|
-|`[playerIndex]`   |integer            |Player to target. If not specified, player 0 is used|
-|`[bufferDuration]`|frames/milliseconds|Buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
+|Name              |Datatype                                  |Purpose                                                                                                                      |
+|------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)              |
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                         |
+|`[bufferDuration]`|frames/milliseconds                       |Input buffering duration, the units of which are determined by [`INPUT_TIMER_MILLISECONDS`](Functions-(System)#__input_config)|
 
-If no value is provided for `bufferDuration` then this function will return if the cursor has been moved over the last frame.
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs are newly deactivated this frame for the player. The maximum delay between button presses to activate this function is given by [`INPUT_DOUBLE_DELAY`](Functions-(System)#__input_config).
+
+&nbsp;
+
+&nbsp;
+
+### `input_value(verb, [playerIndex])`
+
+*Returns:* Real, the analogue value of the input (after calculating the threshold)
+
+|Name              |Datatype                                  |Purpose                                                                                                        |
+|------------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)|
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                           |
+
+For on/off inputs, this function will return `0.0` or `1.0`.
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return the **sum** of the verb values for the player.
+
+&nbsp;
+
+&nbsp;
+
+### `input_direction(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`
+
+*Returns:* Real or `undefined` - the direction represented by the sum of the verb values, or `undefined` if none of the verbs are active
+
+|Name           |Datatype                  |Purpose                                                     |
+|---------------|--------------------------|------------------------------------------------------------|
+|`verbUp`       |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim up   |
+|`verbDown`     |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim down |
+|`verbLeft`     |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim left |
+|`verbRight`    |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim right|
+|`[playerIndex]`|integer                   |Player to target. If not specified, player 0 is used        |
+
+If the point of aim is at `0, 0` (i.e. there is no input on any of the verbs and the length of the aiming vector is 0) then this function will return `undefined`.
+
+&nbsp;
+
+&nbsp;
+
+### `input_distance(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`
+
+*Returns:* Real, the length of the vector represented by the sum of the verb values
+
+|Name           |Datatype                  |Purpose                                                     |
+|---------------|--------------------------|------------------------------------------------------------|
+|`verbUp`       |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim up   |
+|`verbDown`     |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim down |
+|`verbLeft`     |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim left |
+|`verbRight`    |[verb](Alternate-Bindings)|[Verb](Alternate-Bindings) that moves the point of aim right|
+|`[playerIndex]`|integer                   |Player to target. If not specified, player 0 is used        |
+
+&nbsp;
+
+&nbsp;
+
+### `input_is_analogue(verb, [playerIndex])`
+
+*Returns:* Boolean, if the verb was last triggered by an analogue input (a gamepad axis)
+
+|Name              |Datatype                                  |Purpose                                                                                                        |
+|------------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+|`verb`            |[verb](Verbs-and-Alternate-Bindings)/array|[Verb](Verbs-and-Alternate-Bindings) to check, or an array of [verbs](Verbs-and-Alternate-Bindings) (see below)|
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                           |
+
+If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` parameter, this function will return `true` if **any** of the verbs was last triggered by an analogue input.
+
+&nbsp;
+
+&nbsp;
+
+### `input_check_press_most_recent([array], [playerIndex])`
+
+*Returns:* Most recent [verb](Verbs-and-Alternate-Bindings) pressed in the specified array, or `undefined` if no verb is active
+
+|Name              |Datatype                                  |Purpose                                                                                                                                                        |
+|------------------|------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`[array]`         |[verb](Verbs-and-Alternate-Bindings) array|Array of [verbs](Verbs-and-Alternate-Bindings) to check. If keyword `all` is used, or this argument is not specified, then all verbs for the player are checked|
+|`[playerIndex]`   |integer                                   |Player to target. If not specified, player 0 is used                                                                                                           |
