@@ -126,7 +126,7 @@ If an array of [verbs](Verbs-and-Alternate-Bindings) is provided for the `verb` 
 |`[playerIndex]` |integer                   |Player to target. If not specified, player 0 is used                                                                       |
 |`[minThreshold]`|number                    |Minimum allowed length of the aiming vector. Defaults to [`INPUT_DEFAULT_MIN_THRESHOLD`](Functions-(System)#__input_config)|
 
-If the point of aim is below the minimum threshold then this function will return `undefined`.
+**N.B.** If the distance to the point of aim is below the minimum threshold then this function will return `undefined`.
 
 &nbsp;
 
