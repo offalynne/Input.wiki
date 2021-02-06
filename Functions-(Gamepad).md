@@ -78,7 +78,7 @@
 
 XInput controllers will typically return `"xbox 360"` whereas any unrecognised gamepad will return `"unknown"`. Whilst the controller type database included with Input is extensive, usually you'll want to ignore exotic controller types and default to a more common type (usually an Xbox 360 controller).
 
-[`INPUT_SIMPLIFY_CONTROLLER_TYPES`](Functions-(System)#__input_config) can be used to toggle between Input's default simplified results and the raw results found in the controller type database (`controllertypes.csv`). This macro defaults to `true`, but when this macro is set to `false` then the raw types are returned from the database.
+[`INPUT_SIMPLIFY_CONTROLLER_TYPES`](Functions-(System)#__input_config) can be used to toggle between Input's default simplified results and the raw results found in the controller type database (`controllertypes.csv`). This macro defaults to `true`, but when set to `false`, raw types are returned from the database.
 
 The following are valid strings that this function may return when [`INPUT_SIMPLIFY_CONTROLLER_TYPES`](Functions-(System)#__input_config) is set to `true`:
 
