@@ -76,15 +76,14 @@
 |--------------|--------------------------|------------------------------------------------------|
 |`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
 
-XInput controllers will typically return `"xb360"` whereas any unrecognised gamepad will return `"unknown"`. Whilst the controller type database included with Input is extensive, usually you'll want to ignore exotic controller types and default to a more common type (usually an Xbox controller).
+XInput controllers will typically return `"xbox 360"` whereas any unrecognised gamepad will return `"unknown"`. Whilst the controller type database included with Input is extensive, usually you'll want to ignore exotic controller types and default to a more common type (usually an Xbox controller).
 
 The following are valid strings that this function may return:
 
-|Results     |          |          |          |           |           |
-|------------|----------|----------|----------|-----------|-----------|
-|`"3do"`     |`"8bd"`   |`"apple"` |`"cd32"`  |`"dc"`     |`"free"`   |
-|`"gametel"` |`"gc"`    |`"intera"`|`"jag"`   |`"joyconl"`|`"joyconr"`|
-|`"n64"`     |`"nec"`   |`"negcon"`|`"neogeo"`|`"ouya"`   |`"ps3"`    |
-|`"ps4"`     |`"ps5"`   |`"sat"`   |`"snes"`  |`"stadia"` |`"steam"`  |
-|`"steam v2"`|`"switch"`|`"wii"`   |`"xb360"` |`"xbone"`  |`"xbox"`   |
-|`"zero"`    |
+|Results           |                        |                         |              |
+|------------------|------------------------|-------------------------|--------------|
+| `"steam"`        | `"xbox"`               | `"xbox 360"`            | `"xbox one"` |
+| `"psx"`          | `"ps4"`                | `"ps5"`                 | `"apple"`    |
+| `"switch pro"`   | `"switch joycon left"` | `"switch joycon right"` | `"switch"`   |
+| `"mobile touch"` | `"saturn"`             | `"snes"`                | `"8bitdo"`   |
+| `"gamecube"`     | `"ouya"`               | `"stadia" `             | `"unknown"`  |
