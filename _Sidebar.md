@@ -1,7 +1,5 @@
 [Home](Home)
 
-[About & Support](About-&-Support)
-
 [FAQ](FAQ)
 
 [Features](Features)
