@@ -2,6 +2,8 @@
 
 [About & Support](About-&-Support)
 
+[FAQ](FAQ)
+
 [Features](Features)
 
 [Quick Start Guide](Quick-Start-Guide)
