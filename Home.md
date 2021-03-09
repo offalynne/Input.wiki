@@ -8,7 +8,7 @@
 
 &nbsp;
 
-|[![About & Support](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/faq.png)](About-&-Support)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)](Features)|[![Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/code.png)](Function-Index)|
+|[![FAQ](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/faq.png)](FAQ)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)](Features)|[![Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/code.png)](Function-Index)|
 |----------------------|----------------------|----------------------|
-|<p align="center">[About & Support](About-&-Support)</p>|<p align="center">[Features](Features)</p>|<p align="center">[Functions](Function-Index)</p>|
-|Who made Input and how to get help| Synopsis of Input's features | Every Input function |
+|<p align="center">[FAQ](FAQ)</p>|<p align="center">[Features](Features)</p>|<p align="center">[Functions](Function-Index)</p>|
+|Commonly asked questions about Input| Synopsis of Input's features | Every Input function |
