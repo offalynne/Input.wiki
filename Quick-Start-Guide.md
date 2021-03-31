@@ -37,7 +37,7 @@ enum eVerb
 //Bind keyboard controls to verbs
 input_default_key(vk_left, eVerb.Left);
 input_default_key(vk_right, eVerb.Right);
-input_default_key(ord('A'), eVerb.Shoot); 
+input_default_key(ord("A"), eVerb.Shoot); 
 
 input_player_source_set(INPUT_SOURCE.KEYBOARD_AND_MOUSE);
 ```
@@ -84,7 +84,7 @@ enum eVerb
 //Bind keyboard controls to verbs
 input_default_key(vk_left, eVerb.Left);
 input_default_key(vk_right, eVerb.Right);
-input_default_key(ord('A'), eVerb.Shoot); 
+input_default_key(ord("A"), eVerb.Shoot); 
 
 //Bind gamepad controls to verbs
 input_default_gamepad_button(gp_padl, eVerb.Left);
