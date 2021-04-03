@@ -1,5 +1,7 @@
 WIP page, but:
 
+[Controller mapping](Controller-mapping)
+
 [Axis thresholds](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)
 
 [Control rebinding](Functions-(Binding-Management)#input_rebind_tickverb-playerindex-alternate)
