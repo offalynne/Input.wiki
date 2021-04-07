@@ -1,6 +1,6 @@
 <h1 align="center">The Input Wiki</h1>
 
-<p align="center">v3.2.2</p>
+<p align="center">v3.2.3</p>
 
 &nbsp;
 
