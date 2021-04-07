@@ -1,5 +1,7 @@
 ### `input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight, speed)`
 
+**This function has been deprecated and will be removed in a future release.**
+
 *Returns:* N/A (`undefined`)
 
 |Name       |Datatype                  |Purpose                                               |
@@ -15,6 +17,8 @@
 &nbsp;
 
 ### `input_cursor_move(targetX, targetY, [maxSpeed], [playerIndex])`
+
+**This function has been deprecated and will be removed in a future release.**
 
 *Returns:* N/A (`undefined`)
 
@@ -32,6 +36,8 @@ If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Fun
 &nbsp;
 
 ### `input_cursor_limit_box(left, top, right, bottom, [playerIndex])`
+
+**This function has been deprecated and will be removed in a future release.**
 
 *Returns:* N/A (`undefined`)
 
@@ -51,6 +57,8 @@ If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Fun
 
 ### `input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`
 
+**This function has been deprecated and will be removed in a future release.**
+
 *Returns:* N/A (`undefined`)
 
 |Name           |Datatype|Purpose                                                         |
@@ -68,6 +76,8 @@ If a cursor is following a camera (by using [`input_cursor_follow_camera()`](Fun
 
 ### `input_cursor_follow_camera(camera, [playerIndex])`
 
+**This function has been deprecated and will be removed in a future release.**
+
 *Returns:* N/A (`undefined`)
 
 |Name           |Datatype|Purpose                                             |
@@ -82,6 +92,8 @@ Use a negative value or `undefined` to un-follow a camera.
 &nbsp;
 
 ### `input_cursor_x([playerIndex])`
+
+**This function has been deprecated and will be removed in a future release.**
 
 *Returns:* Real, the x-position of the cursor for the given player
 
@@ -107,6 +119,8 @@ Use a negative value or `undefined` to un-follow a camera.
 
 ### `input_cursor_prev_x([playerIndex])`
 
+**This function has been deprecated and will be removed in a future release.**
+
 *Returns:* Real, the x-position of the cursor for the given player for the previous frame
 
 |Name           |Datatype|Purpose                                             |
@@ -119,6 +133,8 @@ Use a negative value or `undefined` to un-follow a camera.
 
 ### `input_cursor_prev_y([playerIndex])`
 
+**This function has been deprecated and will be removed in a future release.**
+
 *Returns:* Real, the y-position of the cursor for the given player for the previous frame
 
 |Name           |Datatype|Purpose                                             |
@@ -130,6 +146,8 @@ Use a negative value or `undefined` to un-follow a camera.
 &nbsp;
 
 ### `input_cursor_moved([playerIndex], [bufferDuration])`
+
+**This function has been deprecated and will be removed in a future release.**
 
 *Returns:* Boolean, whether the cursor has been moved within the given buffer duration
 
