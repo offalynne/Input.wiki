@@ -180,14 +180,15 @@ Returns the name of the binding in a way that is (mostly!) human-readable. This 
 
 &nbsp;
 
-### `input_bindings_reset([source], [playerIndex])`
+### `input_bindings_reset([source], [playerIndex], [resetThresholds])`
 
 *Returns:* N/A (`undefined`)
 
-|Name           |Datatype       |Purpose                                                                                                     |
-|---------------|---------------|------------------------------------------------------------------------------------------------------------|
-|`[source]`     |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, binding for all sources are reset|
-|`[playerIndex]`|integer        |Player to target. If not specified, bindings for all players are reset                                      |
+|Name               |Datatype       |Purpose                                                                                                     |
+|-------------------|---------------|------------------------------------------------------------------------------------------------------------|
+|`[source]`         |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to target. If not specified, binding for all sources are reset|
+|`[playerIndex]`    |integer        |Player to target. If not specified, bindings for all players are reset                                      |
+|`[resetThresholds]`|boolean        |Whether to reset axis thresholds as well. Defaults to `true`, resetting axis thresholds                     |
 
 Clears the currently bindings for the given player, resetting them to the [defaults](Functions-(Default-Bindings)).
 
