@@ -107,6 +107,8 @@ Use a negative value or `undefined` to un-follow a camera.
 
 ### `input_cursor_y([playerIndex])`
 
+**This function has been deprecated and will be removed in a future release.**
+
 *Returns:* Real, the y-position of the cursor for the given player
 
 |Name           |Datatype|Purpose                                             |
