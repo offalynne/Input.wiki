@@ -1,94 +1,80 @@
-### `input_default_key(key, verb, [alternate])`
+### `input_axis_threshold_set(axis, min, max, [playerIndex])`
+
+*Returns:* A struct with two member variables, `mini` and `maxi`, containing the minimum and maximum thresholds
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`axis`         |real    |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to target|
+|`min`          |real    |Minimum threshold value                             |
+|`max`          |real    |Maximum threshold value                             |
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+&nbsp;
+
+&nbsp;
+
+### `input_axis_threshold_get(axis, [playerIndex])`
+
+*Returns:* A struct with two member variables, `mini` and `maxi`, containing the minimum and maximum thresholds
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`axis`         |real    |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to target|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+If the axis does not have a threshold definition (as set by `input_axis_threshold_set()`) when this function is called then a new definition is created using `INPUT_DEFAULT_MIN_THRESHOLD` and `INPUT_DEFAULT_MAX_THRESHOLD`.
+
+&nbsp;
+
+&nbsp;
+
+### `input_consume(verb, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
-|Name         |Datatype|Purpose       |
-|-------------|--------|--------------|
-|`key`        |integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to bind|
-|`verb`       |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
-|`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
+|Name           |Datatype                                                             |Purpose                                                                         |
+|---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------|
+|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to consume|
+|`[playerIndex]`|integer                                                              |Player to target. If not specified, player 0 is used                            |
+
+When a verb has been consumed, [check functions](Functions-(Checkers)) that target the verb will return `false` until the button is released and pressed again.
 
 &nbsp;
 
 &nbsp;
 
-### `input_default_mouse_button(button, verb, [alternate])`
+### `input_verb_set(verb, value, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
-|Name       |Datatype      |Purpose       |
-|-----------|--------------|--------------|
-|`button`   |integer       |[Mouse button](https://docs.yoyogames.com/source/dadiospice/002_reference/mouse,%20keyboard%20and%20other%20controls/mouse%20input/index.html) to bind|
-|`verb`     |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
-|`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
+|Name           |Datatype                                                             |Purpose                                                                                                 |
+|---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to consume                        |
+|`value`        |number                                                               |Value to set for the verb, from `-1` to `+1` (though most verbs will only expect values from `0` to `+1`|
+|`[playerIndex]`|integer                                                              |Player to target. If not specified, player 0 is used                                                    |
+
+Sets a value directly for a verb. It's recommend that verb values are set before executing [`input_tick()`](Functions-(System)#input_tick) in a frame such that pressed/released states are appropriately triggered.
 
 &nbsp;
 
 &nbsp;
 
-### `input_default_mouse_wheel_up(verb, [alternate])`
+### `input_ignore_key_add(key)`
 
 *Returns:* N/A (`undefined`)
 
-|Name       |Datatype      |Purpose       |
-|-----------|--------------|--------------|
-|`verb`     |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
-|`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
+|Name |Datatype|Purpose                                                                                                                 |
+|-----|--------|------------------------------------------------------------------------------------------------------------------------|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to add|
 
 &nbsp;
 
 &nbsp;
 
-### `input_default_mouse_wheel_down(verb, [alternate])`
+### `input_ignore_key_remove(key)`
 
 *Returns:* N/A (`undefined`)
 
-|Name       |Datatype      |Purpose       |
-|-----------|--------------|--------------|
-|`verb`     |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
-|`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
-
-&nbsp;
-
-&nbsp;
-
-### `input_default_gamepad_button(button, verb, [alternate])`
-
-*Returns:* N/A (`undefined`)
-
-|Name       |Datatype      |Purpose       |
-|-----------|--------------|--------------|
-|`button`   |integer       |[Gamepad button](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
-|`verb`     |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
-|`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
-
-&nbsp;
-
-&nbsp;
-
-### `input_default_gamepad_axis(axis, negative, verb, [alternate])`
-
-*Returns:* N/A (`undefined`)
-
-|Name       |Datatype      |Purpose       |
-|-----------|--------------|--------------|
-|`axis`     |integer       |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
-|`negative` |boolean       |Whether the axis expects negative values|
-|`verb`     |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target|
-|`[alternate]`|integer |[Alternate binding](Verbs-and-Alternate-Bindings) to set|
-
-&nbsp;
-
-&nbsp;
-
-### `input_default_gamepad_swap_ab(state)`
-
-*Returns:* N/A (`undefined`)
-
-|Name   |Datatype|Purpose       |
-|-------|--------|--------------|
-|`state`|boolean |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to bind|
-
-Swapping A/O with B/X is a global setting and, once set, cannot be changed during game operation. As a result, this function should be called once at the start of the game before [`input_default_gamepad_button()`](https://github.com/JujuAdams/Input/wiki/Functions-(Default-Bindings)#input_default_gamepad_buttonbutton-verb-alternate).
-
-If you *would* like to swap A/O with B/X during gameplay, please use the [binding functions](https://github.com/JujuAdams/Input/wiki/Functions-(Binding-Management)).
+|Name |Datatype|Purpose                                                                                                                    |
+|-----|--------|---------------------------------------------------------------------------------------------------------------------------|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to remove|
