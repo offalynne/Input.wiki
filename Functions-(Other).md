@@ -54,3 +54,31 @@ When a verb has been consumed, [check functions](Functions-(Checkers)) that targ
 |`[playerIndex]`|integer                                                              |Player to target. If not specified, player 0 is used                                                    |
 
 Sets a value directly for a verb. It's recommend that verb values are set before executing [`input_tick()`](Functions-(System)#input_tick) in a frame such that pressed/released states are appropriately triggered.
+
+&nbsp;
+
+&nbsp;
+
+### `input_ignore_key_add(key)`
+
+*Returns:* N/A (`undefined`)
+
+|Name |Datatype|Purpose                                                                                                                 |
+|-----|--------|------------------------------------------------------------------------------------------------------------------------|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to add|
+
+Adds a keyboard key to be ignored by Input. This will affect binding detection, but any existing bindings set up to scan for this key will still work to prevent players from getting themselves into a position where the game doesn't work (!).
+
+&nbsp;
+
+&nbsp;
+
+### `input_ignore_key_remove(key)`
+
+*Returns:* N/A (`undefined`)
+
+|Name |Datatype|Purpose                                                                                                                    |
+|-----|--------|---------------------------------------------------------------------------------------------------------------------------|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to remove|
+
+Removes a keyboard key from the ignore list.
