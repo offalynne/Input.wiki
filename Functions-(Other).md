@@ -59,4 +59,4 @@ You can modify this list at any time by calling [`input_ignore_key_add()`](Funct
 
 Must be called **once every frame** in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event (typically in a persistent instance).
 
-**Please note** that this function should **never** be called more than once a frame.
+**Please note** that this function should __never__ be called more than once a frame.
