@@ -206,6 +206,8 @@ Clears the currently bindings for the given player, resetting them to the [defau
 
 Outputs a string that contains a JSON definition for the given bindings. This can then be saved to a file etc. so that custom bindings can be restored in the future.
 
+This function also serialises axis thresholds (as set by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writeplayerindex)).
+
 &nbsp;
 
 &nbsp;
@@ -222,6 +224,8 @@ Outputs a string that contains a JSON definition for the given bindings. This ca
 
 Reads a JSON string that contains binding definitions. Such a string should be created using [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_readstring-playerindex).
 
+This function also deserialises axis thresholds (as set by [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_writeplayerindex)).
+
 &nbsp;
 
 &nbsp;
@@ -235,4 +239,4 @@ Reads a JSON string that contains binding definitions. Such a string should be c
 |`source`     |integer |Player to copy bindings from|
 |`destination`|integer |Player to copy bindings to  |
 
-Duplicates one player's bindings and copies them over to another player.
+Duplicates one player's bindings and copies them over to another player (including [axis thresholds](Functions-(Binding-Management)#input_bindings_writeplayerindex)).
