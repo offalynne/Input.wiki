@@ -31,8 +31,11 @@
 - [`input_check_double_pressed(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_double_pressedverb-playerindex-bufferduration)
 - [`input_check_double_released(verb, [playerIndex], [bufferDuration])`](Functions-(Checkers)#input_check_double_releasedverb-playerindex-bufferduration)
 - [`input_value(verb, [playerIndex])`](Functions-(Checkers)#input_valueverb-playerindex)
-- [`input_direction(verbLeft, verbRight, verbUp, verbDown, [playerIndex], [minThreshold])`](Functions-(Checkers)#input_directionverbleft-verbright-verbup-verbdown-playerindex-minthreshold)
-- [`input_distance(verbLeft, verbRight, verbUp, verbDown, [playerIndex], [minThreshold], [maxThreshold])`](Functions-(Checkers)#input_distanceverbleft-verbright-verbup-verbdown-playerindex-minthreshold-maxthreshold)
+- [`input_x(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`](Functions-(Checkers)#input_xverbleft-verbright-verbup-verbdown-playerindex)
+- [`input_y(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`](Functions-(Checkers)#input_xverbleft-verbright-verbup-verbdown-playerindex)
+- [`input_xy(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`](Functions-(Checkers)#input_yverbleft-verbright-verbup-verbdown-playerindex)
+- [`input_direction(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`](Functions-(Checkers)#input_directionverbleft-verbright-verbup-verbdown-playerindex)
+- [`input_distance(verbLeft, verbRight, verbUp, verbDown, [playerIndex])`](Functions-(Checkers)#input_distanceverbleft-verbright-verbup-verbdown-playerindex)
 - [`input_is_analogue(verb, [playerIndex])`](Functions-(Checkers)#input_is_analogueverb-playerindex)
 - [`input_check_press_most_recent([array], [playerIndex])`](Functions-(Checkers)#input_check_press_most_recentarray-playerindex)
 
