@@ -52,7 +52,7 @@
 - [`input_binding_get_collisions(binding, [playerIndex])`](Functions-(Binding-Management)#input_binding_get_collisionsbinding-playerindex)
 - [`input_binding_swap(verbA, alternateA, verbB, alternateB, [source], [playerIndex])`](Functions-(Binding-Management)#input_binding_swapverba-alternatea-verbb-alternateb-source-playerindex)
 - [`input_binding_get_name(binding)`](Functions-(Binding-Management)#input_binding_get_namebinding)
-- [`input_bindings_reset([source], [playerIndex])`](Functions-(Binding-Management)#input_bindings_resetsource-playerindex)
+- [`input_bindings_reset([source], [playerIndex], [resetThresholds])`](Functions-(Binding-Management)#input_bindings_resetsource-playerindex-resetthresholds)
 - [`input_bindings_write([playerIndex])`](Functions-(Binding-Management)#input_bindings_writeplayerindex)
 - [`input_bindings_read(string, [playerIndex])`](Functions-(Binding-Management)#input_bindings_readstring-playerindex)
 - [`input_bindings_copy(source, destination)`](Functions-(Binding-Management)#input_bindings_copysource-destination)
