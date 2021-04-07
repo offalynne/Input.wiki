@@ -67,8 +67,6 @@ Sets a value directly for a verb. It's recommend that verb values are set before
 |-----|--------|------------------------------------------------------------------------------------------------------------------------|
 |`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to add|
 
-Adds a keyboard key to be ignored by Input. This will affect binding detection, but any existing bindings set up to scan for this key will still work to prevent players from getting themselves into a position where the game doesn't work (!).
-
 &nbsp;
 
 &nbsp;
@@ -80,5 +78,3 @@ Adds a keyboard key to be ignored by Input. This will affect binding detection, 
 |Name |Datatype|Purpose                                                                                                                    |
 |-----|--------|---------------------------------------------------------------------------------------------------------------------------|
 |`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to remove|
-
-Removes a keyboard key from the ignore list.
