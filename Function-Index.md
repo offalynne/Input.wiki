@@ -63,19 +63,6 @@
 - [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
 - [`input_source_get_name(source)`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_source_get_namesource)
 
-### [Cursor](Functions-(Cursor))
-
-- [`input_cursor_verbs(verbUp, verbDown, verbLeft, verbRight, speed)`](Functions-(Cursor)#input_cursor_verbsverbup-verbdown-verbleft-verbright-speed)
-- [`input_cursor_move(targetX, targetY, [maxDistance], [playerIndex])`](Functions-(Cursor)#input_cursor_movetargetx-targety-maxspeed-playerindex)
-- [`input_cursor_limit_box(left, top, right, bottom, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_boxleft-top-right-bottom-playerindex)
-- [`input_cursor_limit_circle(centreX, centreY, radius, [playerIndex])`](Functions-(Cursor)#input_cursor_limit_circlecentrex-centrey-radius-playerindex)
-- [`input_cursor_follow_camera(camerea, [playerIndex])`](Functions-(Cursor)#input_cursor_follow_cameracamera-playerindex)
-- [`input_cursor_x([playerIndex])`](Functions-(Cursor)#input_cursor_xplayerindex)
-- [`input_cursor_y([playerIndex])`](Functions-(Cursor)#input_cursor_yplayerindex)
-- [`input_cursor_prev_x([playerIndex])`](Functions-(Cursor)#input_cursor_prev_xplayerindex)
-- [`input_cursor_prev_y([playerIndex])`](Functions-(Cursor)#input_cursor_prev_yplayerindex)
-- [`input_cursor_moved([playerIndex], [bufferDuration])`](Functions-(Cursor)#input_cursor_prev_yplayerindex-bufferduration)
-
 ### [History](Functions-(History))
 
 - [`input_history_global_include(verb, ...)`](Functions-(History)#input_history_global_includeverb)
