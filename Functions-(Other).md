@@ -34,9 +34,9 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 `INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
 
-- `0`: Don't ignore any keys
-- `1`: Ignore Alt & Windows/Command (Mac) keys
-- `2`: Ignore all reserved and/or system keys:
+0. Don't ignore any keys
+1. Ignore Alt & Windows/Command (Mac) keys
+2. Ignore all reserved and/or system keys:
     - Alt & Windows/Command (Mac)
     - Num lock & Scroll lock
     - IME keys (`0x15  ->  0x1A`, `0xE5`)
