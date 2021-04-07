@@ -1,62 +1,84 @@
-### `__input_config()`
+### `input_axis_threshold_set(axis, min, max, [playerIndex])`
 
-*Returns:* N/A (`undefined`)
+*Returns:* A struct with two member variables, `mini` and `maxi`, containing the minimum and maximum thresholds
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
-
-This script holds a number of macros that customise the behaviour of Input. `__input_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Input to work.
-
-**You should edit this script to customise Input for your own purposes.**
-
-|Name                                      |Typical Value|Purpose                                                                                                                                               |
-|------------------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-|`INPUT_MAX_PLAYERS`                       |`4`          |Maximum number of players that the game supports                                                                                                      |
-|`INPUT_MAX_ALTERNATE_BINDINGS`            |`2`          |Maximum number of alternate bindings per verb per input source                                                                                        |
-|`INPUT_DEFAULT_MIN_THRESHOLD`             |`0.3`        |Default minimum threshold for gamepad axes. This value is used for detecting gamepad input in [`input_hotswap_tick()`](https://github.com/JujuAdams/Input/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex) so make sure you set it above `0.0`|
-|`INPUT_DEFAULT_MAX_THRESHOLD`             |`1.0`        |Default maximum threshold for gamepad axes                                                                                                            |
-|`INPUT_2D_CLAMP`                          |`true`       |Whether to clamp [2D input](https://github.com/JujuAdams/Input/wiki/Functions-(2D-Checkers)) to a maximum distance of 1 unit                          |
-|`INPUT_TIMER_MILLISECONDS`                |`false`      |Set to `true` to use milliseconds instead of frames for [`input_check_*()`](Functions-(Checker)) functions                                            |
-|`INPUT_DOUBLE_DELAY`                      |`12`         |Delay between key presses for it to register as a double press. Whether this is in frames or milliseconds is controlled by `INPUT_TIMER_MILLISECONDS` |
-|`INPUT_HISTORY_LENGTH`                    |`20`         |Maximum number of verb events to record. Each event is a struct containing the time, verb name, and verb value                                        |
-|`INPUT_HOTSWAP_DELAY`                     |`200`        |Number of milliseconds between source swaps when using [`input_hotswap_tick()`](Functions-(Source-Assignment)#input_hotswap_tickplayerindex). This should be longer than a single frame (>17 ms at 60FPS)|
-|`INPUT_HOTSWAP_ON_GAMEPAD_AXIS`           |`true`       |Whether to trigger a hotswap when a gamepad axis is moved                                                                                             |
-|`INPUT_HOTSWAP_ON_MOUSE_MOVEMENT`         |`true`       |Whether to trigger a hotswap when the mouse is moved                                                                                                  |
-|`INPUT_MOUSE_MODE`                        |`0`          |What coordinate system to use for the mouse position. `0` = view-space, `1` = GUI-space, `2` = device-space                                           |
-|`INPUT_MOUSE_MOVE_DEADZONE`               |`2`          |Size of the deadzone for detecting mouse movement, measured in pixels                                                                                 |
-|`INPUT_SDL2_REMAPPING`                    |`true`       |Whether to use our own SDL2 database to remap controllers                                                                                             |
-|`INPUT_SDL2_ALLOW_EXTERNAL`               |`true`       |Whether to allow external SDL2 database loading from environment variable `%SDL_GAMECONTROLLERCONFIG%`                                                |
-|`INPUT_SDL2_ALLOW_GUIDE`                  |`false`      |Whether to allow use of SDL2's "guide" binding, accessed using Input's custom `gp_guide` macro. This generally only works with DInput controllers     |
-|`INPUT_SDL2_ALLOW_MISC1`                  |`false`      |Whether to allow use of SDL2's "misc1" binding, accessed using Input's custom `gp_misc1` macro. What this maps to varies from controller to controller|
-|`INPUT_SIMPLIFY_CONTROLLER_TYPES`         |`true`       |Whether to alias the controller database to easier-to-use types                                                                                       |
-|`INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL`|`2`          |Controls default key filtering behaviour on desktop platforms (Windows + Mac + Linux). See below                                                      |
-
-`INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
-
-0. Don't ignore any keys
-1. Ignore Alt & Windows/Command (Mac) keys
-2. Ignore all reserved and/or system keys:
-    - Alt & Windows/Command (Mac)
-    - Num lock & Scroll lock
-    - IME keys (`0x15  ->  0x1A`, `0xE5`)
-    - Browser keys (`0xA6  ->  0xAC`)
-    - Media keys (`0xAD  -  0xB7`)
-	
-You can modify this list at any time by calling [`input_ignore_key_add()`](Functions-(Other)#input_ignore_key_addkey) or [`input_ignore_key_remove()`](Functions-(Other)#input_ignore_key_removekey). This setting only affects Input and will not filter these keys from native GameMaker functions.
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`axis`         |real    |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to target|
+|`min`          |real    |Minimum threshold value                             |
+|`max`          |real    |Maximum threshold value                             |
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
 
 &nbsp;
 
 &nbsp;
 
-### `input_tick()`
+### `input_axis_threshold_get(axis, [playerIndex])`
+
+*Returns:* A struct with two member variables, `mini` and `maxi`, containing the minimum and maximum thresholds
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`axis`         |real    |[Gamepad axis](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html) to target|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+If the axis does not have a threshold definition (as set by `input_axis_threshold_set()`) when this function is called then a new definition is created using `INPUT_DEFAULT_MIN_THRESHOLD` and `INPUT_DEFAULT_MAX_THRESHOLD`.
+
+&nbsp;
+
+&nbsp;
+
+### `input_consume(verb, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name           |Datatype                                                             |Purpose                                                                         |
+|---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------|
+|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to consume|
+|`[playerIndex]`|integer                                                              |Player to target. If not specified, player 0 is used                            |
 
-Must be called **once every frame** in the [Begin Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event (typically in a persistent instance).
+When a verb has been consumed, [check functions](Functions-(Checkers)) that target the verb will return `false` until the button is released and pressed again.
 
-*N.B. This function should never be called more than once a frame.*
+&nbsp;
+
+&nbsp;
+
+### `input_verb_set(verb, value, [playerIndex])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype                                                             |Purpose                                                                                                 |
+|---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates)|[Verb](https://github.com/JujuAdams/input3/wiki/Verbs-and-Alternates) to consume                        |
+|`value`        |number                                                               |Value to set for the verb, from `-1` to `+1` (though most verbs will only expect values from `0` to `+1`|
+|`[playerIndex]`|integer                                                              |Player to target. If not specified, player 0 is used                                                    |
+
+Sets a value directly for a verb. It's recommend that verb values are set before executing [`input_tick()`](Functions-(System)#input_tick) in a frame such that pressed/released states are appropriately triggered.
+
+&nbsp;
+
+&nbsp;
+
+### `input_ignore_key_add(key)`
+
+*Returns:* N/A (`undefined`)
+
+|Name |Datatype|Purpose                                                                                                                 |
+|-----|--------|------------------------------------------------------------------------------------------------------------------------|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to add|
+
+Adds a keyboard key to be ignored by Input. This will affect binding detection, but any existing bindings set up to scan for this key will still work to prevent players from getting themselves into a position where the game doesn't work (!).
+
+&nbsp;
+
+&nbsp;
+
+### `input_ignore_key_remove(key)`
+
+*Returns:* N/A (`undefined`)
+
+|Name |Datatype|Purpose                                                                                                                    |
+|-----|--------|---------------------------------------------------------------------------------------------------------------------------|
+|`key`|integer |[Key](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/index.html) to remove|
+
+Removes a keyboard key from the ignore list.
