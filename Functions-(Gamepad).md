@@ -56,13 +56,25 @@
 
 &nbsp;
 
+### `input_gamepad_is_connected(gamepadIndex)`
+
+*Returns:* Boolean, whether the given gamepad is connected
+
+|Name          |Datatype|Purpose                                               |
+|--------------|--------|-------------------------------------------------------|
+|`gamepadIndex`|integer |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
+
+&nbsp;
+
+&nbsp;
+
 ### `input_gamepad_get_description(gamepadIndex)`
 
 *Returns:* String, the name of the gamepad (after SDL remapping)
 
-|Name          |Datatype                  |Purpose                                               |
-|--------------|--------------------------|------------------------------------------------------|
-|`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
+|Name          |Datatype|Purpose                                               |
+|--------------|--------|------------------------------------------------------|
+|`gamepadIndex`|integer |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
 
 &nbsp;
 
