@@ -50,6 +50,7 @@
 - [`input_binding_set_safe(verb, binding, [playerIndex], [alternate])`](Functions-(Bindings)#input_binding_set_safeverb-binding-playerindex-alternate)
 - [`input_binding_get(verb, [source], [playerIndex], [alternate])`](Functions-(Bindings)#input_binding_getverb-source-playerindex-alternate)
 - [`input_binding_get_collisions(binding, [playerIndex])`](Functions-(Bindings)#input_binding_get_collisionsbinding-playerindex)
+- [`input_binding_remove(verb, source, [playerIndex], [alternate])`](Functions-(Bindings)#input_binding_removeverb-source-playerindex-alternate)
 - [`input_binding_swap(verbA, alternateA, verbB, alternateB, [source], [playerIndex])`](Functions-(Bindings)#input_binding_swapverba-alternatea-verbb-alternateb-source-playerindex)
 - [`input_binding_get_name(binding)`](Functions-(Bindings)#input_binding_get_namebinding)
 
