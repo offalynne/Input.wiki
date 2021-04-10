@@ -147,6 +147,23 @@ The structs returned in the array contain the following:
 
 &nbsp;
 
+### `input_binding_remove(verb, source, [playerIndex], [alternate])`
+
+*Returns:* N/A (`undefined`)
+
+|Name           |Datatype                            |Purpose                                                                                            |
+|---------------|------------------------------------|---------------------------------------------------------------------------------------------------|
+|`verb`         |[verb](Verbs-and-Alternate-Bindings)|[Verb](Verbs-and-Alternate-Bindings) to target                                                     |
+|`source`       |[`INPUT_SOURCE`](Input-Sources)     |[Input source](Input-Sources) to target. If not specified, the player's current source will be used|
+|`[playerIndex]`|integer                             |Player to target. If not specified, player 0 is used                                               |
+|`[alternate]`  |integer                             |[Alternate binding](Verbs-and-Alternate-Bindings) to target. If not specified, `0` is used         |
+
+Removes a binding from Input. **Be very careful with this function!** It's possible to remove any binding and this could potentially make your game unplayable.
+
+&nbsp;
+
+&nbsp;
+
 ### `input_binding_swap(verbA, alternateA, verbB, alternateB, [source], [playerIndex])`
 
 *Returns:* N/A (`undefined`)
