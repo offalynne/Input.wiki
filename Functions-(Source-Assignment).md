@@ -44,3 +44,20 @@ This function handles [input source](Input-Sources) and [gamepad](https://docs2.
 
 This function will return `"none"`, `"keyboard and mouse"`, or `"gamepad"`. If the source type is not recognised then `"unknown"` will be returned.
 
+&nbsp;
+
+&nbsp;
+
+### `input_source_detect(source, [gamepad])`
+
+*Returns:* Boolean, whether **new** input is detected from this source
+
+|Name       |Datatype                       |Purpose                                                                                                                                                                              |
+|-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`source`   |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to check                                                                                                                                               |
+|`[gamepad]`|integer                        |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
+
+This function will return `false` if the source has been assigned to a player.
+
+
+
