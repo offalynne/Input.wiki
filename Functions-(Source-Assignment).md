@@ -50,7 +50,7 @@ This function will return `"none"`, `"keyboard and mouse"`, or `"gamepad"`. If t
 
 ### `input_source_detect(source, [gamepad])`
 
-*Returns:* Boolean, whether **new** input is detected from this source
+*Returns:* Boolean, whether **new** input is detected from this [source](Input-Sources)
 
 |Name       |Datatype                       |Purpose                                                                                                                                                                              |
 |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -59,5 +59,30 @@ This function will return `"none"`, `"keyboard and mouse"`, or `"gamepad"`. If t
 
 This function will return `false` if the source has been assigned to a player.
 
+&nbsp;
+
+&nbsp;
+
+### `input_source_detect_any()`
+
+*Returns:* Struct containing data on a [source](Input-Sources) that has presented **new** input, see below
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
+
+This function returns a struct with two member variables: `source` contains a member of the [`INPUT_SOURCE`](Input-Sources) enum, and `gamepad` will contain the [gamepad index](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html). If new input is detected from the keyboard and mouse, `.gamepad` will contain `INPUT_NO_GAMEPAD`. If no new input is detected, `.source` will be `INPUT_SOURCE.NONE`.
+
+&nbsp;
+
+&nbsp;
 
 
+### `input_source_is_available(source, [gamepad])`
+
+*Returns:* Boolean, whether the given [source](Input-Sources) is unassigned
+
+|Name       |Datatype                       |Purpose                                                                                                                                                                              |
+|-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`source`   |[`INPUT_SOURCE`](Input-Sources)|[Input source](Input-Sources) to check                                                                                                                                               |
+|`[gamepad]`|integer                        |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
