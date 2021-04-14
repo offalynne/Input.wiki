@@ -71,7 +71,7 @@ This function will return `false` if the source has been assigned to a player.
 |----|--------|-------|
 |None|        |       |
 
-This function returns a struct with two member variables: `source` contains a member of the [`INPUT_SOURCE`](Input-Sources) enum, and `gamepad` will contain the [gamepad index](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html). If new input is detected from the keyboard and mouse, `.gamepad` will contain `INPUT_NO_GAMEPAD`. If no new input is detected, `.source` will be `INPUT_SOURCE.NONE`.
+This function returns a struct with two member variables: `.source` contains a member of the [`INPUT_SOURCE`](Input-Sources) enum, and `.gamepad` will contain the [gamepad index](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html). If new input is detected from the keyboard and mouse, `.gamepad` will contain `INPUT_NO_GAMEPAD`. If no new input is detected, `.source` will be `INPUT_SOURCE.NONE`.
 
 &nbsp;
 
