@@ -64,8 +64,11 @@
 ### [Source Assignment](Functions-(Source-Assignment))
 
 - [`input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`](Functions-(Source-Assignment)#input_assignment_tickminplayers-maxplayers-leaveverb)
-- [`input_hotswap_tick([playerIndex])`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
-- [`input_source_get_name(source)`](https://github.com/JujuAdams/input3/wiki/Functions-(Source-Assignment)#input_source_get_namesource)
+- [`input_hotswap_tick([playerIndex])`](Functions-(Source-Assignment)#input_hotswap_tickplayerindex)
+- [`input_source_get_name(source)`](Functions-(Source-Assignment)#input_source_get_namesource)
+- [`input_source_detect(source, [gamepad])`](Functions-(Source-Assignment)#input_source_detectsource-gamepad)
+- [`input_source_detect_any()`](Functions-(Source-Assignment)#input_source_detect_any)
+- [`input_source_is_available(source, [gamepad])`](Functions-(Source-Assignment)#input_source_is_availablesource-gamepad)
 
 ### [History](Functions-(History))
 
