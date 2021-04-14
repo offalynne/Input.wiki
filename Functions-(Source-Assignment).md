@@ -65,7 +65,7 @@ This function will return `false` if the source has been assigned to a player.
 
 ### `input_source_detect_any()`
 
-*Returns:* Struct containing data on a [source](Input-Sources) that has presented **new** input, see below
+*Returns:* Struct containing data on a [source](Input-Sources) that has presented **new** input and is unassigned, see below
 
 |Name|Datatype|Purpose|
 |----|--------|-------|
