@@ -50,7 +50,7 @@ This function will return `"none"`, `"keyboard and mouse"`, or `"gamepad"`. If t
 
 ### `input_source_detect(source, [gamepad])`
 
-*Returns:* Boolean, whether **new** input is detected from this [source](Input-Sources)
+*Returns:* Boolean, whether new input is detected from this [source](Input-Sources) (and the source is unassigned)
 
 |Name       |Datatype                       |Purpose                                                                                                                                                                              |
 |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
