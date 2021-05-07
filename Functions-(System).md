@@ -29,7 +29,6 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |`INPUT_SDL2_ALLOW_EXTERNAL`               |`true`       |Whether to allow external SDL2 database loading from environment variable `%SDL_GAMECONTROLLERCONFIG%`                                                |
 |`INPUT_SDL2_ALLOW_GUIDE`                  |`false`      |Whether to allow use of SDL2's "guide" binding, accessed using Input's custom `gp_guide` macro. This generally only works with DInput controllers     |
 |`INPUT_SDL2_ALLOW_MISC1`                  |`false`      |Whether to allow use of SDL2's "misc1" binding, accessed using Input's custom `gp_misc1` macro. What this maps to varies from controller to controller|
-|`INPUT_SIMPLIFY_CONTROLLER_TYPES`         |`true`       |Whether to alias the controller database to easier-to-use types                                                                                       |
 |`INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL`|`2`          |Controls default key filtering behaviour on desktop platforms (Windows + Mac + Linux). See below                                                      |
 
 `INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
