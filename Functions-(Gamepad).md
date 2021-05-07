@@ -96,8 +96,8 @@ The following are valid strings that this function may return when [`INPUT_SIMPL
 
 |Results           |                        |                         |              |
 |------------------|------------------------|-------------------------|--------------|
-| `"steam"`        | `"xbox"`               | `"xbox 360"`            | `"xbox one"` |
+| `"unknown"`      | `"steam"`              | `"xbox 360"`            | `"xbox one"` |
 | `"psx"`          | `"ps4"`                | `"ps5"`                 | `"apple"`    |
 | `"switch pro"`   | `"switch joycon left"` | `"switch joycon right"` | `"switch"`   |
 | `"mobile touch"` | `"saturn"`             | `"snes"`                | `"8bitdo"`   |
-| `"gamecube"`     | `"ouya"`               | `"stadia" `             | `"unknown"`  |
+| `"gamecube"`     | `"ouya"`               | `"stadia" `             | `"luna"`     |
