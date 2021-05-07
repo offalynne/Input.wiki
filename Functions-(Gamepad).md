@@ -99,5 +99,5 @@ The following are valid strings that this function may return when [`INPUT_SIMPL
 | `"unknown"`      | `"steam"`              | `"xbox 360"`            | `"xbox one"` |
 | `"psx"`          | `"ps4"`                | `"ps5"`                 | `"apple"`    |
 | `"switch pro"`   | `"switch joycon left"` | `"switch joycon right"` | `"switch"`   |
-| `"saturn"`       | `"snes"`               | `"gamecube"`            | `"apple"`    |
+| `"saturn"`       | `"snes"`               | `"gamecube"`            |              |
 | `"ouya"`         | `"stadia" `            | `"luna"`                |              |
