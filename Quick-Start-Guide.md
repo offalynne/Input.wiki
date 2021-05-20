@@ -53,10 +53,10 @@ if (input_check(eVerb.Left)) x -= 4;
 if (input_check(eVerb.Right)) x += 4;
 
 //If the player pressed the "Shoot" button, shoot a bullet
-if (input_check_press(eVerb.Shoot)) show_debug_message("bang");
+if (input_check_pressed(eVerb.Shoot)) show_debug_message("bang");
 ```
 
-If you're at all familiar with how the standard GML input functions work, this should look pretty familiar to you. [`input_check()`](Functions-(Checkers)#input_checkverb-playerindex-bufferduration) is like [`keyboard_check()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/keyboard_check.html) and [`input_check_press()`](Functions-(Checkers)#input_check_pressverb-playerindex-bufferduration) is like [`keyboard_check_pressed()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/keyboard_check_pressed.html) (i *know* how could you juju my muscle memory smh)
+If you're at all familiar with how the standard GML input functions work, this should look pretty familiar to you. [`input_check()`](Functions-(Checkers)#input_checkverb-playerindex-bufferduration) is like [`keyboard_check()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/keyboard_check.html) and [`input_check_pressed()`](Functions-(Checkers)#input_check_pressedverb-playerindex-bufferduration) is like [`keyboard_check_pressed()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/keyboard%20input/keyboard_check_pressed.html) (i *know* how could you juju my muscle memory smh)
 
 Now, compile and look at your hard work! Dang, aren't those inputs just tasty? ooh, looky here, buttons!
 
