@@ -17,7 +17,7 @@
 
 &nbsp;
 
-### `input_gamepad_check_press(gamepadIndex, GMconstant)`
+### `input_gamepad_check_pressed(gamepadIndex, GMconstant)`
 
 *Returns:* Boolean, if the button/axis is newly activated this frame
 
@@ -30,7 +30,7 @@
 
 &nbsp;
 
-### `input_gamepad_check_release(gamepadIndex, GMconstant)`
+### `input_gamepad_check_released(gamepadIndex, GMconstant)`
 
 *Returns:* Boolean, if the button/axis is newly deactivated this frame
 
