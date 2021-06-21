@@ -119,5 +119,5 @@ This function will return one of the following:
 |`"segments"`   |PlayStation                             |
 |`"buttons"`    |Switch (handheld mode)                  |
 |`"stick"`      |Switch single joycon                    |
-|`"unknown"`    |                                        |
+|`"unknown"`    |Any unrecognised or unsupported gamepad |
 
