@@ -5,12 +5,15 @@
 
 ### [Players](Functions-(Players))
 
+- [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connectedplayerindex)
+- [`input_players_connected()`](Functions-(Players)#input_players_connected)
 - [`input_player_source_set(source, [playerIndex])`](Functions-(Players)#input_player_source_setsource-playerindex)
 - [`input_player_source_get([playerIndex])`](Functions-(Players)#input_player_source_getplayerindex)
 - [`input_player_gamepad_set(gamepad, [playerIndex])`](Functions-(Players)#input_player_gamepad_setgamepad-playerindex)
 - [`input_player_gamepad_get([playerIndex])`](Functions-(Players)#input_player_gamepad_getplayerindex)
-- [`input_player_connected([playerIndex])`](Functions-(Players)#input_player_connectedplayerindex)
-- [`input_players_connected()`](Functions-(Players)#input_players_connected)
+- [`input_player_gamepad_get_description([playerIndex])`](Functions-(Players)#input_player_gamepad_get_descriptionplayerindex)
+- [`input_player_gamepad_get_type([playerIndex])`](Functions-(Players)#input_player_gamepad_get_typeplayerindex)
+- [`input_player_gamepad_get_dpad_style([playerIndex])`](Functions-(Players)#input_player_gamepad_get_dpad_styleplayerindex)
 
 ### [Default Bindings](Functions-(Default-Bindings))
 
@@ -90,6 +93,7 @@
 - [`input_gamepad_is_connected(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_is_connectedgamepadindex)
 - [`input_gamepad_get_description(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_descriptiongamepadindex)
 - [`input_gamepad_get_type(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_typegamepadindex)
+- [`input_gamepad_get_dpad_style(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_dpad_stylegamepadindex)
 
 ### [Other](Functions-(Other))
 
