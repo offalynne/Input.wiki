@@ -97,3 +97,27 @@ XInput controllers will typically return `"xbox 360"` whereas any unrecognised g
 | `"switch pro"`   | `"switch joycon left"` | `"switch joycon right"` | `"switch"`   |
 | `"saturn"`       | `"snes"`               | `"gamecube"`            |              |
 | `"ouya"`         | `"stadia" `            | `"luna"`                |              |
+
+&nbsp;
+
+&nbsp;
+
+### `input_gamepad_get_dpad_style(gamepadIndex)`
+
+*Returns:* String, the style of the gamepad's dpad (after SDL remapping)
+
+|Name          |Datatype                  |Purpose                                               |
+|--------------|--------------------------|------------------------------------------------------|
+|`gamepadIndex`|integer                   |Index of the gamepad to target, using GameMaker's native [gamepad indexes](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/controls/gamepad%20input/index.html)|
+
+This function will return one of the following:
+
+|Returned string|Gamepad type                            |
+|---------------|----------------------------------------|
+|`"cross"`      |Gamecube, Switch Pro, Switch Lite       |
+|`"disc"`       |Steam Controller, Xbox 360, Saturn, Ouya|
+|`"segments"`   |PlayStation                             |
+|`"buttons"`    |Switch (handheld mode)                  |
+|`"stick"`      |Switch single joycon                    |
+|`"unknown"`    |                                        |
+
