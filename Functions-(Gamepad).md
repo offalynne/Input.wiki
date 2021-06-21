@@ -112,12 +112,12 @@ XInput controllers will typically return `"xbox 360"` whereas any unrecognised g
 
 This function will return one of the following:
 
-|Returned string|Gamepad type                            |
-|---------------|----------------------------------------|
-|`"cross"`      |Gamecube, Switch Pro, Switch Lite       |
-|`"disc"`       |Steam Controller, Xbox 360, Saturn, Ouya|
-|`"segments"`   |PlayStation                             |
-|`"buttons"`    |Switch (handheld mode)                  |
-|`"stick"`      |Switch single joycon                    |
-|`"unknown"`    |Any unrecognised or unsupported gamepad |
+|Returned string|Gamepad type                                      |
+|---------------|--------------------------------------------------|
+|`"cross"`      |Gamecube, Switch Pro, Switch Lite, MFi, SNES, Luna|
+|`"disc"`       |Steam Controller, Xbox 360, Saturn, Ouya          |
+|`"segments"`   |PlayStation                                       |
+|`"buttons"`    |Switch (handheld mode)                            |
+|`"stick"`      |Switch single joycon                              |
+|`"unknown"`    |Any unrecognised or unsupported gamepad           |
 
