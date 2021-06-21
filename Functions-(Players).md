@@ -71,3 +71,45 @@ This function will return `INPUT_NO_GAMEPAD` if the player has no connected game
 |Name|Datatype|Purpose|
 |----|--------|-------|
 |None|        |       |
+
+&nbsp;
+
+&nbsp;
+
+### `input_player_gamepad_get_description([playerIndex])`
+
+*Returns:* String, the name of the player's gamepad (after SDL remapping)
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+Returns the same values as [`input_gamepad_get_description()`](https://github.com/JujuAdams/Input/wiki/Functions-(Gamepad)#input_gamepad_get_descriptiongamepadindex).
+
+&nbsp;
+
+&nbsp;
+
+### `input_player_gamepad_get_type([playerIndex])`
+
+*Returns:* String, the player's gamepad's type (after SDL remapping)
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+Returns the same values as [`input_gamepad_get_type()`](https://github.com/JujuAdams/Input/wiki/Functions-(Gamepad)#input_gamepad_get_typegamepadindex).
+
+&nbsp;
+
+&nbsp;
+
+### `input_player_gamepad_get_dpad_style([playerIndex])`
+
+*Returns:* String, the player's gamepad's dpad style (after SDL remapping)
+
+|Name           |Datatype|Purpose                                             |
+|---------------|--------|----------------------------------------------------|
+|`[playerIndex]`|integer |Player to target. If not specified, player 0 is used|
+
+Returns the same values as [`input_gamepad_get_dpad_style()`](https://github.com/JujuAdams/Input/wiki/Functions-(Gamepad)#input_gamepad_get_dpad_stylegamepadindex).
