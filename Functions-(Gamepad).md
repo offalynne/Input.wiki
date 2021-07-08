@@ -90,13 +90,13 @@
 
 XInput controllers will typically return `"xbox 360"` whereas any unrecognised gamepad will return `"unknown"`. The following are valid strings that this function may return:
 
-|Results           |                        |                         |              |
-|------------------|------------------------|-------------------------|--------------|
-| `"unknown"`      | `"steam"`              | `"xbox 360"`            | `"xbox one"` |
-| `"psx"`          | `"ps4"`                | `"ps5"`                 | `"apple"`    |
-| `"switch pro"`   | `"switch joycon left"` | `"switch joycon right"` | `"switch"`   |
-| `"saturn"`       | `"snes"`               | `"gamecube"`            |              |
-| `"ouya"`         | `"stadia" `            | `"luna"`                |              |
+|Results              |                        |                         |                        |
+|---------------------|------------------------|-------------------------|------------------------|
+| `"unknown"`         | `"steam"`              | `"xbox 360"`            | `"xbox one"`           |
+| `"psx"`             | `"ps4"`                | `"ps5"`                 | `"apple"`              |
+| `"switch handheld"` | `"switch joycon left"` | `"switch joycon right"` | `"switch joycon pair"` |
+| `"switch pro"`      | `"switch"`             | `"gamecube"`            | `"snes"`               |
+| `"saturn"`          | `"ouya"`               | `"stadia" `             | `"luna"`               |
 
 &nbsp;
 
