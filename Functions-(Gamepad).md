@@ -90,7 +90,7 @@
 
 XInput controllers will typically return `"xbox 360"` whereas any unrecognised gamepad will return `"unknown"`. The following are valid strings that this function may return:
 
-|Results              |                        |                         |                        |
+|Results                                                                                          |
 |---------------------|------------------------|-------------------------|------------------------|
 | `"unknown"`         | `"steam"`              | `"xbox 360"`            | `"xbox one"`           |
 | `"psx"`             | `"ps4"`                | `"ps5"`                 | `"apple"`              |
