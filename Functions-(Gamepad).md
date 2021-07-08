@@ -116,6 +116,6 @@ This function will return one of the following:
 |---------------|-----------------------------------------|
 |`"disc"`       |Xbox 360, Steam Controller, Ouya, Saturn |
 |`"segments"`   |PlayStation                              |
-|`"buttons"`    |Switch (JoyCon Pair)                     |
+|`"buttons"`    |Switch (JoyCon pair)                     |
 |`"stick"`      |Switch (single JoyCon)                   |
 |`"cross"`      |Default                                  |
