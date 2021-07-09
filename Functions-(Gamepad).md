@@ -94,9 +94,9 @@ XInput controllers will typically return `"xbox 360"` whereas any unrecognised g
 |---------------------|------------------------|-------------------------|------------------------|
 | `"unknown"`         | `"steam"`              | `"xbox 360"`            | `"xbox one"`           |
 | `"psx"`             | `"ps4"`                | `"ps5"`                 | `"apple"`              |
-| `"switch handheld"` | `"switch joycon left"` | `"switch joycon right"` | `"switch joycon pair"` |
-| `"switch pro"`      | `"switch"`             | `"gamecube"`            | `"snes"`               |
-| `"saturn"`          | `"ouya"`               | `"stadia" `             | `"luna"`               |
+| `"switch"`          | `"switch joycon left"` | `"switch joycon right"` |                        |
+| `"snes"`            | `"saturn"`             |`"gamecube"`             |                        |
+| `"ouya"`            | `"stadia" `            | `"luna"`                |                        |
 
 &nbsp;
 
