@@ -116,7 +116,6 @@ This function will return one of the following:
 |---------------|-----------------------------------------|
 |`"disc"`       |Xbox 360, Steam Controller, Ouya, Saturn |
 |`"segments"`   |PlayStation                              |
-|`"arrows"`     |Switch Handheld, [Switch Pro](https://i.imgur.com/uyHjXUV.jpg)| 
-|`"buttons"`    |Switch JoyCon pair                       |
+|`"arrows"`     |Switch Handheld, dual JoyCons, [Switch Pro](https://i.imgur.com/uyHjXUV.jpg)| 
 |`"stick"`      |Switch (single JoyCon)                   |
 |`"cross"`      |Default                                  |
