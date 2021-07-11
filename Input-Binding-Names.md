@@ -62,9 +62,9 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 |`clear`                  |`help`       |`menu`<sup>1</sup> |
 |`capslock`               |`scroll lock`|`numlock`          |
 |`left meta`<sup>2</sup>  |`right meta`<sup>2</sup> |       |
+
 <sub><sup>1</sup> Apps<br>
 <sup>2</sup> Windows, Command (Mac), Search (Chrome OS)</sub>
-
 
 ## Note:
 
