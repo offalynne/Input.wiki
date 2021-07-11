@@ -25,11 +25,13 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 | `gamepad button thumbstick r right` | `gamepad button thumbstick r up`    | `gamepad button thumbstick r down`  |
 | `gamepad button thumbstick l click` | `gamepad button thumbstick r click` | `gamepad button unknown`            |
 
-| Gamepad axis                      |                                   |                                   |                                   |
-|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
-| `gamepad axis trigger l`          | `gamepad axis trigger r`          |                                   |                                   |
-| `gamepad axis thumbstick l left`  | `gamepad axis thumbstick l right` | `gamepad axis thumbstick l up`    | `gamepad axis thumbstick l down`  |
-| `gamepad axis thumbstick r left`  | `gamepad axis thumbstick r right` | `gamepad axis thumbstick r up`    | `gamepad axis thumbstick r down`  |
+| Gamepad axis                      |                                   |
+|-----------------------------------|-----------------------------------|
+| `gamepad axis trigger l`          | `gamepad axis trigger r`          |
+| `gamepad axis thumbstick l up`    | `gamepad axis thumbstick l down`  |
+| `gamepad axis thumbstick l left`  | `gamepad axis thumbstick l right` |
+| `gamepad axis thumbstick r up`    | `gamepad axis thumbstick r down`  |
+| `gamepad axis thumbstick r left`  | `gamepad axis thumbstick r right` |
 | `gamepad axis unknown`            |
 
 
