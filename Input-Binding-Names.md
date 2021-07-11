@@ -1,129 +1,70 @@
-## Mouse button
+List of possible return strings for [Input binding names](Functions-(Bindings)#input_binding_get_namebinding)
 
-- `mouse button left`
-- `mouse button middle`
-- `mouse button right`
-<!-- - `mouse button back`    (TBD) -->
-<!-- - `mouse button forward` (TBD) -->
-- `mouse button unknown`
-- `mouse wheel up`
-- `mouse wheel up`
-- `mouse wheel down`
+## Mouse
 
-## Gamepad button
+| Mouse button          |                       |                       |
+|-----------------------|-----------------------|-----------------------|
+| `mouse button left`   | `mouse button right`  | `mouse button middle` |
+| `mouse button back`   | `mouse button forward`| `mouse button unknown`|
 
-- `gamepad button a`
-- `gamepad button b`
-- `gamepad button x`
-- `gamepad button y`
-- `gamepad button shoulder l`
-- `gamepad button shoulder r`
-- `gamepad button trigger l`
-- `gamepad button trigger r`
-- `gamepad button select`
-- `gamepad button start`
-- `gamepad button thumbstick l click`
-- `gamepad button thumbstick r click`
-- `gamepad button dpad up`
-- `gamepad button dpad down`
-- `gamepad button dpad left`
-- `gamepad button dpad right`
-- `gamepad button guide`
-- `gamepad button misc 1`
-- `gamepad button thumbstick l left`
-- `gamepad button thumbstick l right`
-- `gamepad button thumbstick l up`
-- `gamepad button thumbstick l down`
-- `gamepad button thumbstick l left`
-- `gamepad button thumbstick l right`
-- `gamepad button thumbstick l up`
-- `gamepad button thumbstick l down`
-- `gamepad button unknown`
+| Mouse wheel           |                       |
+|-----------------------|-----------------------|
+| `mouse wheel up`      | `mouse wheel down`    |
 
-## Gamepad axis
+## Gamepad
 
-- `gamepad axis trigger l`
-- `gamepad axis trigger r`
-- `gamepad axis thumbstick l left`
-- `gamepad axis thumbstick l right`
-- `gamepad axis thumbstick l up`
-- `gamepad axis thumbstick l down`
-- `gamepad axis thumbstick r left`
-- `gamepad axis thumbstick r right`
-- `gamepad axis thumbstick r up`
-- `gamepad axis thumbstick r down`
-- `gamepad axis unknown`
+|Gamepad button                       |                                     |                                  |                                   |
+|-------------------------------------|-------------------------------------|----------------------------------|-----------------------------------|
+| `gamepad button a`                  | `gamepad button b`                  | `gamepad button x`               | `gamepad button y`                |
+| `gamepad button shoulder l`         | `gamepad button shoulder r`         | `gamepad button trigger l`       | `gamepad button trigger r`        |
+| `gamepad button select`             | `gamepad button start`              | `gamepad button guide`           | `gamepad button misc 1`           |
+| `gamepad button dpad up`            | `gamepad button dpad down`          | `gamepad button dpad left`       | `gamepad button dpad right`       |
+| `gamepad button thumbstick l left`  | `gamepad button thumbstick l right` | `gamepad button thumbstick l up` | `gamepad button thumbstick l down`|
+| `gamepad button thumbstick r left`  | `gamepad button thumbstick r right` | `gamepad button thumbstick r up` | `gamepad button thumbstick r down`|
+| `gamepad button thumbstick l click` | `gamepad button thumbstick r click` | `gamepad button unknown`         |
 
-## Keyboard keys
+| Gamepad axis                      |                                   |                                   |                                   |
+|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
+| `gamepad axis trigger l`          | `gamepad axis trigger r`          |                                   |                                   |
+| `gamepad axis thumbstick l left`  | `gamepad axis thumbstick l right` | `gamepad axis thumbstick l up`    | `gamepad axis thumbstick l down`  |
+| `gamepad axis thumbstick r left`  | `gamepad axis thumbstick r right` | `gamepad axis thumbstick r up`    | `gamepad axis thumbstick r down`  |
+| `gamepad axis unknown`            |
 
-- `0`-`9`
-- `A`-`Z`
-- `F1`-`F24`
 
-### Keyboard symbols
+## Keyboard
 
-- `|`
-- `;`
-- `=`
-- `,`
-- `-`
-- `.`
-- `/`
-- `'`
-- `[`
-- `\`
-- `]`
-- `#`
-- `` ` ``
+|Keys      |          |          |
+|----------|----------|----------|
+| `0`-`9`  | `A`-`Z`  |`F1`-`F24`|
 
-## Keyboard numpad
+| Symbols | | | | | | | | | | | |                                       |
+|---|---|---|---|---|---|---|---|---|-------------------|---|---|-------|
+|`|`|`;`|`=`|`,`|`-`|`.`|`/`|`'`|`[`|<code>&bsol;</code>|`]`|`#`|`` ` ``|
 
-- `numpad 0-9`
-- `numpad /`
-- `numpad .`
-- `numpad *`
-- `numpad +`
-- `numpad -`
 
-## Keyboard command keys
+|Numpad        |            |            |
+|--------------|------------|------------|
+| `numpad 0-9` | `numpad /` | `numpad .` |
+| `numpad *`   | `numpad +` | `numpad -` |
+
+| Command        |                |                |               |
+|----------------|----------------|----------------|---------------|
+| `arrow up`     | `arrow down`   | `arrow left`   | `arrow right` |
+| `escape`       | `backspace`    | `space`        | `tab`         |
+| `enter`        | `home`         | `end`          | `insert`      | 
+| `delete`       | `page up`      | `page down`    | `print screen`|
+| `shift`        | `right shift`  | `left shift`   | `pause break`  |
+| `ctrl`         | `right ctrl`   | `left ctrl`    |               |
+| `alt`          | `right alt`    | `left alt`     |               |
             
-- `right shift`
-- `left shift`
-- `shift`
-- `right ctrl`
-- `left ctrl`
-- `ctrl`
-- `right alt`
-- `left alt`
-- `alt`          
-- `arrow up`
-- `arrow down`
-- `arrow left`
-- `arrow right`           
-- `escape`
-- `backspace`
-- `space`
-- `tab`
-- `enter`          
-- `home`
-- `end`
-- `insert`
-- `delete`
-- `page down`
-- `page up`
-- `print screen`
-- `pause break`
-            
-## Other keyboard keys
+|Miscellaneous            |             |                   |
+|-------------------------|-------------|-------------------|
+|`clear`                  |`help`       |`menu`<sup>1</sup> |
+|`capslock`               |`scroll lock`|`numlock`          |
+|`left meta`<sup>2</sup>  |`right meta`<sup>2</sup> |       |
+<sub><sup>1</sup> Apps<br>
+<sup>2</sup> Windows, Command (Mac), Search (Chrome OS)</sub>
 
-- `clear`
-- `capslock`
-- `help`
-- `left meta` aka 'Windows', 'Command' (Mac), 'Search' (Chrome OS)
-- `right meta`
-- `menu` aka 'Apps'
-- `numlock`
-- `scroll lock`
 
 ## Note:
 
