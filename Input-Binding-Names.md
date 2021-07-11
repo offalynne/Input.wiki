@@ -72,7 +72,7 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 |`capslock`               |`scroll lock`|`numlock`          |
 |`left meta`<sup>2</sup>  |`right meta`<sup>2</sup> |       |
 
-<sub><sup>1</sup> Apps<br>
-<sup>2</sup> Windows, Command (Mac), Search (Chrome OS)</sub>
+<sub><sup>1</sup>aka Apps<br>
+<sup>2</sup>aka Windows, Command (Mac), Search (Chrome OS)</sub>
 
 Keyboard values falling outside the above-specified range including letters with diacritics and non-latin characters fall back to the string they produce via [`keyboard_lastchar`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/keyboard_lastchar.htm).
