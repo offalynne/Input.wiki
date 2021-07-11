@@ -19,7 +19,7 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 | `gamepad button x`                  | `gamepad button y`                  |
 | `gamepad button shoulder l`         | `gamepad button shoulder r`         |
 | `gamepad button trigger l`          | `gamepad button trigger r`          |
-| `gamepad button select`             || `gamepad button start`             |
+| `gamepad button select`             | `gamepad button start`              |
 | `gamepad button guide`              | `gamepad button misc 1`             |
 | `gamepad button dpad up`            | `gamepad button dpad down`          |
 | `gamepad button dpad left`          | `gamepad button dpad right`         |
