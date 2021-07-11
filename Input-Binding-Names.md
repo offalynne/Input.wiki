@@ -13,15 +13,17 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 
 ## Gamepad
 
-|Gamepad button                       |                                     |                                  |                                   |
-|-------------------------------------|-------------------------------------|----------------------------------|-----------------------------------|
-| `gamepad button a`                  | `gamepad button b`                  | `gamepad button x`               | `gamepad button y`                |
-| `gamepad button shoulder l`         | `gamepad button shoulder r`         | `gamepad button trigger l`       | `gamepad button trigger r`        |
-| `gamepad button select`             | `gamepad button start`              | `gamepad button guide`           | `gamepad button misc 1`           |
-| `gamepad button dpad up`            | `gamepad button dpad down`          | `gamepad button dpad left`       | `gamepad button dpad right`       |
-| `gamepad button thumbstick l left`  | `gamepad button thumbstick l right` | `gamepad button thumbstick l up` | `gamepad button thumbstick l down`|
-| `gamepad button thumbstick r left`  | `gamepad button thumbstick r right` | `gamepad button thumbstick r up` | `gamepad button thumbstick r down`|
-| `gamepad button thumbstick l click` | `gamepad button thumbstick r click` | `gamepad button unknown`         |
+|Gamepad button                       |                                     |                                     |
+|-------------------------------------|-------------------------------------|-------------------------------------|
+| `gamepad button a`                  | `gamepad button b`                  | `gamepad button x`                  |
+| `gamepad button y`                  | `gamepad button shoulder l`         | `gamepad button shoulder r`         |
+| `gamepad button trigger l`          | `gamepad button trigger r`          | `gamepad button select`             |
+| `gamepad button start`              | `gamepad button guide`              | `gamepad button misc 1`             |
+| `gamepad button dpad up`            | `gamepad button dpad down`          | `gamepad button dpad left`          |
+| `gamepad button dpad right`         | `gamepad button thumbstick l left`  | `gamepad button thumbstick l right` |
+| `gamepad button thumbstick l up`    | `gamepad button thumbstick l down`  | `gamepad button thumbstick r left`  |
+| `gamepad button thumbstick r right` | `gamepad button thumbstick r up`    | `gamepad button thumbstick r down`  |
+| `gamepad button thumbstick l click` | `gamepad button thumbstick r click` | `gamepad button unknown`            |
 
 | Gamepad axis                      |                                   |                                   |                                   |
 |-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
