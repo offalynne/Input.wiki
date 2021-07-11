@@ -118,4 +118,5 @@ This function will return one of the following:
 |`"segments"`   |PlayStation                              | <img alt="Segments art example" width="150" src="https://i.imgur.com/Lmaya8O.png">|
 |`"arrows"`     |Switch                                   | <img alt="Arrows art example" width="150" src="https://i.imgur.com/V9qOstK.png">|
 |`"cross"`      |Default                                  | <img alt="Cross art example" width="150" src="https://i.imgur.com/b7f8Gnj.png">|
+
 <small>Example art courtesy https://thoseawesomeguys.com/prompts/</small>
