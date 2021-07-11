@@ -127,4 +127,4 @@
 
 ## Note:
 
-*Values falling outside the above-specified range including letters with diacritics and non-latin characters fall back to the string they produce via `keyboard_lastchar`.*
+*Values falling outside the above-specified range including letters with diacritics and non-latin characters fall back to the string they produce via [`keyboard_lastchar`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/keyboard_lastchar.htm).*
