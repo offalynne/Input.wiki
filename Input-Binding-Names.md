@@ -46,9 +46,9 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 |----------|----------|----------|
 | `0`-`9`  | `A`-`Z`  |`F1`-`F24`|
 
-|Symbols| | | | | | | | | | | |                                       |
-|-------|-|-|-|-|-|-|-|-|-|-|-|
-|<code>&vert;</code>|`;`|`=`|`,`|`-`|`.`|`/`|`'`|`[`|<code>&bsol;</code>|`]`|`#`|`` ` ``|
+|Symbols| | | | | | | | | | | | |
+|-------|-|-|-|-|-|-|-|-|-|-|-|-|
+|<code>&#124;</code>|<code>&#59;</code>|<code>&#61;</code>|<code>&#44;</code>|<code>&#45;</code>|<code>&#46;</code>|<code>&#47;</code>|<code>&#39;</code>|<code>&#91;</code>|<code>&#92;</code>|<code>&#93;</code>|<code>&#35;</code>|<code>&#96;</code>|
 
 
 |Numpad        |            |            |
