@@ -193,6 +193,8 @@ Swaps over the two verb bindings specified.
 
 Returns the name of the binding in a way that is (mostly!) human-readable. This string can be the name of a keyboard key or the name of a gamepad axis, including direction of travel. The intention is for this information to be parsed by your own code and then used to display a string or icon to the player indicating which button/key etc. is associated with which verb.
 
+[List of input binding names](Input-Binding-Names)
+
 &nbsp;
 
 &nbsp;
