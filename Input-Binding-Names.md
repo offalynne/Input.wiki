@@ -46,31 +46,39 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 |----------|----------|----------|
 | `0`-`9`  | `A`-`Z`  |`F1`-`F24`|
 
-|Symbols| | | | | | | | | | | | |
-|-------|-|-|-|-|-|-|-|-|-|-|-|-|
-|<code>&#124;</code>|<code>&#59;</code>|<code>&#61;</code>|<code>&#44;</code>|<code>&#45;</code>|<code>&#46;</code>|<code>&#47;</code>|<code>&#39;</code>|<code>&#91;</code>|<code>&#92;</code>|<code>&#93;</code>|<code>&#35;</code>|<code>&#96;</code>|
+| Symbols |
+|---------|
+|<code>&#124;</code> <code>&#59;</code> <code>&#61;</code> <code>&#44;</code> <code>&#45;</code> <code>&#46;</code> <code>&#47;</code> <code>&#39;</code> <code>&#91;</code> <code>&#92;</code> <code>&#93;</code> <code>&#35;</code> <code>&#96;</code>|
 
 
-|Numpad        |            |            |
-|--------------|------------|------------|
-| `numpad 0-9` | `numpad /` | `numpad .` |
-| `numpad *`   | `numpad +` | `numpad -` |
+|Numpad        |            |
+|--------------|------------|
+| `numpad 0-9` | `numpad .` |
+| `numpad /`   | `numpad *` |
+| `numpad -`   | `numpad +` |
 
-| Command        |                |                |               |
-|----------------|----------------|----------------|---------------|
-| `arrow up`     | `arrow down`   | `arrow left`   | `arrow right` |
-| `escape`       | `backspace`    | `space`        | `tab`         |
-| `enter`        | `home`         | `end`          | `insert`      | 
-| `delete`       | `page up`      | `page down`    | `print screen`|
-| `shift`        | `right shift`  | `left shift`   | `pause break`  |
-| `ctrl`         | `right ctrl`   | `left ctrl`    |               |
-| `alt`          | `right alt`    | `left alt`     |               |
+| Command        |                |
+|----------------|----------------|
+| `arrow up`     | `arrow down`   |
+| `arrow left`   | `arrow right`  |
+| `escape`       | `backspace`    |
+| `enter`        | `delete`       |
+| `home`         | `end`          |
+| `space`        | `tab`          |
+| `insert`       | `print screen` |
+| `page down`    | `page up`      |
+| `shift`        | `pause break`  |
+| `ctrl`         | `alt`          |
+| `left shift`   | `right shift`  |
+| `left ctrl`    | `right ctrl`   |
+| `left alt`     | `right alt`    |
             
-|Miscellaneous            |             |                   |
-|-------------------------|-------------|-------------------|
-|`clear`                  |`help`       |`menu`<sup>1</sup> |
-|`capslock`               |`scroll lock`|`numlock`          |
-|`left meta`<sup>2</sup>  |`right meta`<sup>2</sup> |       |
+|Miscellaneous            |                         |
+|-------------------------|-------------------------|
+|`clear`                  |`help`                   |
+|`menu`<sup>1</sup>       |`scroll lock`            |
+|`capslock`               |`numlock`                |
+|`left meta`<sup>2</sup>  |`right meta`<sup>2</sup> |
 
 <sub><sup>1</sup>aka Apps<br>
 <sup>2</sup>aka Windows, Command (Mac), Search (Chrome OS)</sub>
