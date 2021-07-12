@@ -43,7 +43,7 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 
 ## Keyboard
 
-|Keys      |          |          |
+|Primary   |          |          |
 |----------|----------|----------|
 | `0`-`9`  | `A`-`Z`  |`F1`-`F24`|
 
