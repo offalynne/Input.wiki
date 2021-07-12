@@ -1,6 +1,4 @@
-List of possible return strings for [`input_binding_get_name()`](Functions-(Bindings)#input_binding_get_namebinding)
-
-*Keyboard values falling outside the ranges below - including letters with diacritics and non-latin characters - fall back to the string they produce via [`keyboard_lastchar`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/keyboard_lastchar.htm).*
+Below is a list of possible return strings for [`input_binding_get_name()`](Functions-(Bindings)#input_binding_get_namebinding). Keyboard values not covered - including letters with diacritics and non-latin characters - by these specific output strings fall back to the string the keyboard key produce via [`keyboard_lastchar`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/keyboard_lastchar.htm).
 
 ## Mouse
 
