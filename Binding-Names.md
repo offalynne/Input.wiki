@@ -1,5 +1,9 @@
 Below is a list of possible return strings for [`input_binding_get_name()`](Functions-(Bindings)#input_binding_get_namebinding). Keyboard bindings not covered by these specific output strings, such as letters with diacritics and non-Latin characters in general, fall back to the string the keyboard key produces via [`keyboard_lastchar`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Game_Input/Keyboard_Input/keyboard_lastchar.htm).
 
+&nbsp;
+
+&nbsp;
+
 ## Mouse
 
 | Mouse button          |                       |
@@ -8,9 +12,15 @@ Below is a list of possible return strings for [`input_binding_get_name()`](Func
 | `mouse button back`   | `mouse button forward`|
 | `mouse button middle` | `mouse button unknown`|
 
+&nbsp;
+
 | Mouse wheel           |                       |
 |-----------------------|-----------------------|
 | `mouse wheel up`      | `mouse wheel down`    |
+
+&nbsp;
+
+&nbsp;
 
 ## Gamepad
 
@@ -31,6 +41,8 @@ Below is a list of possible return strings for [`input_binding_get_name()`](Func
 | `gamepad button thumbstick l click` | `gamepad button thumbstick r click` |
 | `gamepad button unknown`            |
 
+&nbsp;
+
 | Gamepad axis                      |                                   |
 |-----------------------------------|-----------------------------------|
 | `gamepad axis trigger l`          | `gamepad axis trigger r`          |
@@ -40,6 +52,9 @@ Below is a list of possible return strings for [`input_binding_get_name()`](Func
 | `gamepad axis thumbstick r left`  | `gamepad axis thumbstick r right` |
 | `gamepad axis unknown`            |
 
+&nbsp;
+
+&nbsp;
 
 ## Keyboard
 
@@ -47,16 +62,21 @@ Below is a list of possible return strings for [`input_binding_get_name()`](Func
 |----------|----------|----------|
 | `0`-`9`  | `A`-`Z`  |`F1`-`F24`|
 
+&nbsp;
+
 | Symbols |
 |---------|
 |<code>&#124;</code> <code>&#59;</code> <code>&#61;</code> <code>&#44;</code> <code>&#45;</code> <code>&#46;</code> <code>&#47;</code> <code>&#39;</code> <code>&#91;</code> <code>&#92;</code> <code>&#93;</code> <code>&#35;</code> <code>&#96;</code>|
 
+&nbsp;
 
 |Numpad        |            |
 |--------------|------------|
 | `numpad 0-9` | `numpad .` |
 | `numpad /`   | `numpad *` |
 | `numpad -`   | `numpad +` |
+
+&nbsp;
 
 | Command        |                |
 |----------------|----------------|
@@ -73,7 +93,9 @@ Below is a list of possible return strings for [`input_binding_get_name()`](Func
 | `left shift`   | `right shift`  |
 | `left ctrl`    | `right ctrl`   |
 | `left alt`     | `right alt`    |
-            
+
+&nbsp;
+
 |Miscellaneous            |                         |
 |-------------------------|-------------------------|
 |`clear`                  |`help`                   |
@@ -81,5 +103,5 @@ Below is a list of possible return strings for [`input_binding_get_name()`](Func
 |`capslock`               |`numlock`                |
 |`left meta`<sup>2</sup>  |`right meta`<sup>2</sup> |
 
-<sub><sup>1</sup>aka Apps<br>
-<sup>2</sup>aka Windows, Command (Mac), Search (Chrome OS)</sub>
+<sub><sup>1</sup>a.k.a. Apps<br>
+<sup>2</sup>a.k.a. Windows, Command (Mac), Search (Chrome OS)</sub>
