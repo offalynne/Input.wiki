@@ -2,10 +2,11 @@ List of possible return strings for [Input binding names](Functions-(Bindings)#i
 
 ## Mouse
 
-| Mouse button          |                       |                       |
-|-----------------------|-----------------------|-----------------------|
-| `mouse button left`   | `mouse button right`  | `mouse button middle` |
-| `mouse button back`   | `mouse button forward`| `mouse button unknown`|
+| Mouse button          |                       |
+|-----------------------|-----------------------|
+| `mouse button left`   | `mouse button right`  |
+| `mouse button back`   | `mouse button forward`|
+| `mouse button middle` | `mouse button unknown`|
 
 | Mouse wheel           |                       |
 |-----------------------|-----------------------|
