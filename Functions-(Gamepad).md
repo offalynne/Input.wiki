@@ -6,7 +6,7 @@
 
 ### `input_gamepad_check(gamepadIndex, GMconstant)`
 
-*Returns:* Boolean, if the button/axis is currently activate
+*Returns:* Boolean, if the button/axis is currently activated
 
 |Name          |Datatype|Purpose                                               |
 |--------------|--------|------------------------------------------------------|
