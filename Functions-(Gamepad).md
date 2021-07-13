@@ -112,11 +112,12 @@ XInput controllers will typically return `"xbox 360"` whereas any unrecognised g
 
 This function will return one of the following:
 
-|Returned string|Gamepad type                             |Presentation example |
-|---------------|-----------------------------------------|-------------|
-|`"disc"`       |Xbox 360, Steam Controller, Ouya, Saturn | <img alt="Disc art example" width="150" src="https://i.imgur.com/IO0DjVQ.png">|
-|`"segments"`   |PlayStation                              | <img alt="Segments art example" width="150" src="https://i.imgur.com/Lmaya8O.png">|
-|`"arrows"`     |Switch                                   | <img alt="Arrows art example" width="150" src="https://i.imgur.com/V9qOstK.png">|
-|`"cross"`      |Default                                  | <img alt="Cross art example" width="150" src="https://i.imgur.com/b7f8Gnj.png">|
+|Returned string|Gamepad type                                    |Presentation example |
+|---------------|------------------------------------------------|-------------|
+|`"disc"`       |Xbox 360, Steam Controller, Ouya, Saturn        | <img alt="Disc art example" width="150" src="https://i.imgur.com/IO0DjVQ.png">|
+|`"segments"`   |PlayStation                                     | <img alt="Segments art example" width="150" src="https://i.imgur.com/Lmaya8O.png">|
+|`"arrows"`     |Switch (handheld, Pro Controller, dual Joy-Cons)| <img alt="Arrows art example" width="150" src="https://i.imgur.com/V9qOstK.png">|
+|`"none"`       |Swtch (single Joy-Con)                          | *Dpad not accessible for this configuration* |
+|`"cross"`      |Default                                         | <img alt="Cross art example" width="150" src="https://i.imgur.com/b7f8Gnj.png">|
 
 *Example art courtesy https://thoseawesomeguys.com/prompts, CC0*
