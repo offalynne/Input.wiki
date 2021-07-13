@@ -95,6 +95,14 @@
 - [`input_gamepad_get_type(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_typegamepadindex)
 - [`input_gamepad_get_dpad_style(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_dpad_stylegamepadindex)
 
+### [Mouse (Direct)](Functions-(Gamepad))
+
+**Please note** that Mouse functions are provided for convenience if you want to implement your own features using Input's mouse implementation. In general, [Player functions](Function-Index#players) are the intended way to use Input and are preferred.
+
+- [`input_mouse_check(button)`](Mouse-(Direct)#input_mouse_check_buttonbutton)
+- [`input_mouse_check_pressed(button)`](Mouse-(Direct)#input_mouse_check_pressedbutton)
+- [`input_mouse_check_released(button)`](Mouse-(Direct)#input_mouse_check_releasedbutton)
+
 ### [Other](Functions-(Other))
 
 - [`input_axis_threshold_set(axis, min, max, [playerIndex])`](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)
