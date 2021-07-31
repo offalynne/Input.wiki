@@ -1,6 +1,6 @@
 ### `input_assignment_tick(minPlayers, maxPlayers, leaveVerb)`
 
-*Returns:* Boolean, set to `true` then a player attempts to abort controller assignment
+*Returns:* Boolean, set to `true` when a player attempts to abort controller assignment
 
 |Name        |Datatype                  |Purpose                                                                                    |
 |------------|--------------------------|-------------------------------------------------------------------------------------------|
