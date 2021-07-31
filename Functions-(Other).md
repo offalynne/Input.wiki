@@ -45,17 +45,17 @@ When a verb has been consumed, [check functions](Functions-(Checkers)) that targ
 
 ### `input_guess_keyboard_layout()`
 
-*Returns:* String indicating keyboard layout hint, `"QWERTY"` `"AZERTY"` or `"QWERTZ"`
+*Returns:* String indicating keyboard layout hint, `QWERTY` `AZERTY` or `QWERTZ`
 
 |Name           |Datatype                                                             |Purpose                                                                         |
 |---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------|
 |None         | |
 
-Returns a hint for default Latin keyboard layout. Utility for building safe default bindings based on [keyboard layout differences](https://www.typingpal.com/en/news/what-is-the-difference-between-QWERTY-QWERTZ-and-AZERTY-keyboards). Note that while system software determines the active keyboard layout and we can not accurately determine the current layout in use, this function provides a good hint as to the system-default layout based on OS locale info ([ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) and [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1)).
+Provides a hint for default Latin keyboard layout based on available information. Utility for building safe default bindings based on [keyboard layout differences](https://www.typingpal.com/en/news/what-is-the-difference-between-QWERTY-QWERTZ-and-AZERTY-keyboards). Note that while system software determines the active keyboard layout and we can not detect this at runtime, this function provides a suggestion as to the system-default using OS locale info ([ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) and [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1)).
 
-Example usage:
-```
-if (input_guess_keyboard_layout() == "AZERTY")
+<figure>
+  <figcaption>Example use</figcaption>
+  <code>if (input_guess_keyboard_layout() == "AZERTY")
 {
     input_default_key(ord("E"), VERB.UP);
     input_default_key(ord("S"), VERB.LEFT);
@@ -68,8 +68,8 @@ else
     input_default_key(ord("A"), VERB.LEFT);
     input_default_key(ord("S"), VERB.DOWN);
     input_default_key(ord("D"), VERB.RIGHT);
-}
-```
+}</code>
+</figure>
 
 &nbsp;
 
