@@ -43,6 +43,38 @@ When a verb has been consumed, [check functions](Functions-(Checkers)) that targ
 
 &nbsp;
 
+### `input_guess_keyboard_layout()`
+
+*Returns:* String indicating keyboard layout hint, `"QWERTY"` `"AZERTY"` or `"QWERTZ"`
+
+|Name           |Datatype                                                             |Purpose                                                                         |
+|---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------|
+|None         | |
+
+Returns a hint for default Latin keyboard layout. Utility for building safe default bindings based on [keyboard layout differences](https://www.typingpal.com/en/news/what-is-the-difference-between-QWERTY-QWERTZ-and-AZERTY-keyboards). Note that while system software determines the active keyboard layout and we can not accurately determine the current layout in use, this function provides a good hint as to the system-default layout based on language locale via [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) and [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1).
+
+*Example use*
+```
+if (input_guess_keyboard_layout() == "AZERTY")
+{
+    input_default_key(ord("E"), VERB.UP);
+    input_default_key(ord("S"), VERB.LEFT);
+    input_default_key(ord("D"), VERB.DOWN);
+    input_default_key(ord("F"), VERB.RIGHT);
+}
+else
+{
+    input_default_key(ord("W"), VERB.UP);
+    input_default_key(ord("A"), VERB.LEFT);
+    input_default_key(ord("S"), VERB.DOWN);
+    input_default_key(ord("D"), VERB.RIGHT);
+}
+```
+
+&nbsp;
+
+&nbsp;
+
 ### `input_verb_set(verb, value, [playerIndex])`
 
 *Returns:* N/A (`undefined`)
