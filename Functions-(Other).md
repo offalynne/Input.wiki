@@ -51,9 +51,9 @@ When a verb has been consumed, [check functions](Functions-(Checkers)) that targ
 |---------------|---------------------------------------------------------------------|--------------------------------------------------------------------------------|
 |None         | |
 
-Returns a hint for default Latin keyboard layout. Utility for building safe default bindings based on [keyboard layout differences](https://www.typingpal.com/en/news/what-is-the-difference-between-QWERTY-QWERTZ-and-AZERTY-keyboards). Note that while system software determines the active keyboard layout and we can not accurately determine the current layout in use, this function provides a good hint as to the system-default layout based on language locale via [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) and [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1).
+Returns a hint for default Latin keyboard layout. Utility for building safe default bindings based on [keyboard layout differences](https://www.typingpal.com/en/news/what-is-the-difference-between-QWERTY-QWERTZ-and-AZERTY-keyboards). Note that while system software determines the active keyboard layout and we can not accurately determine the current layout in use, this function provides a good hint as to the system-default layout based on OS locale info ([ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) and [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1)).
 
-*Example use*
+Example usage:
 ```
 if (input_guess_keyboard_layout() == "AZERTY")
 {
