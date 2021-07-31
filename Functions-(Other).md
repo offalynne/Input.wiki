@@ -55,7 +55,8 @@ Provides a hint for default Latin keyboard layout based on available information
 
 <figure>
   <figcaption>Example use</figcaption>
-  <code>if (input_guess_keyboard_layout() == "AZERTY")
+  ```
+if (input_guess_keyboard_layout() == "AZERTY")
 {
     input_default_key(ord("E"), VERB.UP);
     input_default_key(ord("S"), VERB.LEFT);
@@ -68,7 +69,8 @@ else
     input_default_key(ord("A"), VERB.LEFT);
     input_default_key(ord("S"), VERB.DOWN);
     input_default_key(ord("D"), VERB.RIGHT);
-}</code>
+}
+```
 </figure>
 
 &nbsp;
