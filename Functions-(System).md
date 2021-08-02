@@ -34,13 +34,14 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 `INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
 
 - `0`: Don't ignore any keys
-- `1`: Ignore Alt & Windows/Command (Mac) keys
+- `1`: Ignore Alt & Windows/Command (Mac) keys, and F11 when running through a browser
 - `2`: Ignore all reserved and/or system keys:
     - Alt & Windows/Command (Mac)
     - Num lock & Scroll lock
     - IME keys (`0x15  ->  0x1A`, `0xE5`)
     - Browser keys (`0xA6  ->  0xAC`)
     - Media keys (`0xAD  -  0xB7`)
+    - F11 (web only)
 	
 You can modify this list at any time by calling [`input_ignore_key_add()`](Functions-(Other)#input_ignore_key_addkey) or [`input_ignore_key_remove()`](Functions-(Other)#input_ignore_key_removekey). This setting only affects Input and will not filter these keys from native GameMaker functions.
 
