@@ -29,3 +29,4 @@ The following additional setup steps may be necessary for proper gamepad operati
 ## Ubuntu
 - [X11 gamepad-mouse double input terminal fix](https://ubuntuforums.org/showthread.php?t=1489328): `sudo rm /usr/share/X11/xorg.conf.d/50-joystick.conf`
 - [Xbox One Wireless Adapter setup](https://github.com/medusalix/xow)
+- [Nintendo Switch Controller setup](https://github.com/nicman23/dkms-hid-nintendo)
