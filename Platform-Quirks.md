@@ -14,7 +14,7 @@ _Input works to normalize behavior across supported platforms. Each platform bri
 
 - Input addresses a runtime bug (marked 'wontfix' by YYG) preventing touchpad taps from registering as mouse clicks when they are configured to do so by system software.
 
-- Switch Pro Controllers interact poorly with Input over USB when used with Steam. This should be improved in the future.
+- Switch Pro Controllers interact poorly with Input over USB when configured for use with Steam, even if the game itself is being run outside of Steam. This should be improved in the future.
 
 ### MacOS 
 
