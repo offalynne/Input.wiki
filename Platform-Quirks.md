@@ -56,7 +56,7 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 - Due to up-stream bugs in the Android kernel, many gamepads do not have a functional dpad.
 
-- Switch Joycons are not properly handled by the Android kernel. As a result, Switch Joycons cannot be supported by Input.
+- Switch Joycons are not properly handled by some versions of the Android kernel. As a result, Switch Joycons are not supported by Input on some versions of Android.
 
 - Android keyboard input is sketchy and is off by default. The most significant issue is that keys regularly stick when modified using the shift key. Android keyboard input is therefore turned off by default. You can turn keyboard input on by [setting `INPUT_ANDROID_KEYBOARD_ALLOWED` to `true`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
 
