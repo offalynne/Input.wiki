@@ -22,11 +22,15 @@ The following additional setup steps may be necessary for proper gamepad operati
 - [Xbox One Controller driver setup](https://support.xbox.com/help/hardware-network/controller/connect-xbox-wireless-controller-to-pc)
 - [DualShock 3 driver setup with PS Now (subscription not required)](https://www.playstation.com/en-us/explore/playstation-now/ps-now-on-pc/)
 
-## MacOS
+### MacOS
 - [Xbox 360 and Xbox One Controller driver setup](https://github.com/360Controller/360Controller/releases)
 - [Wireless DualShock 4 and Xbox One Controller Bluetooth pairing](https://support.apple.com/en-us/HT210414#mac)
 
-## Ubuntu
+### Ubuntu
 - [X11 gamepad-mouse double input terminal fix](https://ubuntuforums.org/showthread.php?t=1489328): `sudo rm /usr/share/X11/xorg.conf.d/50-joystick.conf`
 - [Xbox One Wireless Adapter setup](https://github.com/medusalix/xow)
 - [Nintendo Switch Controller setup](https://github.com/nicman23/dkms-hid-nintendo)
+
+## Device Mapping
+
+If your gamepad is an uncommon model or variant and seems to be presenting an incorrect button layout, it may be absent from the [mapping database](Controller-mapping). Consider providing data for your device to the [SDL Community Gamepad DB](https://github.com/gabomdq/SDL_GameControllerDB) if you are able, or reaching Input's maintainers [on Discord](https://discord.gg/8krYCqr) to discuss further.
