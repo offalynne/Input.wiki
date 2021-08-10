@@ -1,3 +1,5 @@
+_The following recommendations should ease configuring USB and Bluetooth console controllers for operation on desktop and mobile platforms. If you implement Input in your project, consider passing this information on to your players._
+
 ## Testing Apps
 
 To ensure your gamepad is working correctly with your device before attempting to configure it with Input, we recommend confirming proper operation using a platform-appropriate tool.
