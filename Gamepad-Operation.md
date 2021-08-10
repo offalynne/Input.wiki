@@ -8,7 +8,7 @@ To ensure your gamepad is working correctly with your device before attempting t
 - **Android**: [GamePad Test](https://play.google.com/store/apps/details?id=com.zhangyangjing.gamepadtest)
 - **iOS**: [Game Controller Tester](https://itunes.apple.com/us/app/game-controller-tester/id859236726)
 
-## Gamepad Device Operation
+## Gamepad Troubleshooting
 _Per-platform device drivers, software, and connectivity troubleshooting tips_
 
 If you encounter trouble using your gamepad with Input, ensure the gamepad device's firmware is up to date, and that is working correctly on your operating system. Input includes comprehensive built-in support for a wide variety of controllers, and so disabling intermediary software and unofficial controller applications that may interfere with normal operation is recommended, including Xpadder, JoyToKey, AntiMicro, x360ce, ScpToolkit, MotioninJoy, and InputMapper. 
