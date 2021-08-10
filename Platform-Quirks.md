@@ -4,6 +4,8 @@ _Input works to normalize behavior across supported platforms. Each platform bri
 
 ## Desktop
 
+*Input is developed and maintained on desktop platforms and as a result is most oriented and thoroughly tested for desktop featuresets. The following is valid for native builds only. If you are using HTML5 for your game but are running on a mobile device, please see the HTML5 section for information on platform-specific quirks.*
+
 ### Windows
 
 - As per GameMaker's default behaviour, device indexes from 0 to 3 inclusive are XInput gamepads. Devices 4 to 11 inclusive are DInput gamepads. XInput gamepads return less information about themselves than DInput and, as a result, some supplementary data (button labels etc.) may be inaccurate.
