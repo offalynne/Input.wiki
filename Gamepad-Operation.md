@@ -27,7 +27,3 @@ The following additional setup steps may be necessary for proper gamepad operati
 ## Ubuntu
 - [X11 gamepad-mouse double input terminal fix](https://ubuntuforums.org/showthread.php?t=1489328): `sudo rm /usr/share/X11/xorg.conf.d/50-joystick.conf`
 - [Xbox One Wireless Adapter setup](https://github.com/medusalix/xow)
-
-## Android
-- Bluetooth controller setup for latency reduction: [Bluetooth Autoconnect App](https://play.google.com/store/apps/details?id=org.myklos.btautoconnect) using settings `Retry Count 1, Retry After (Sec) 1, Device Timeout (Sec) 5, Continuous Connect 2`.
-
