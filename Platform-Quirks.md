@@ -38,7 +38,9 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 ### Xbox One and Xbox Series X/S
 
-- No known quirks, though good luck navigating the minefield of user account tracking on this platform!
+- Input is not actively tested or maintained on the platform, but should operate acceptably
+
+- No known quirks, though navigating user account tracking may prove challenging
 
 &nbsp;
 
