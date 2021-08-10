@@ -48,7 +48,9 @@ While Steam Input enables wired operation of Nintendo Switch Pro controllers, it
 
 ### Switch
 
-Input supports external keyboard
+Input supports external keyboard on the Switch platform (defaulted off).
+
+Switch supports external mice, though the runtime's native `mouse_..` variables and functions to not work as expected. Input's [direct mouse functions](https://github.com/JujuAdams/Input/wiki/Functions-(Mouse)) should work as expected.
 
 On Switch, controller assignment does not issue connection events. Input monitors gamepad description changes in order to handle gamepad discovery.
 
