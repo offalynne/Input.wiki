@@ -83,6 +83,8 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Android keyboard input is problematic and off by default. The most significant issue is keys regularly and irreparably sticking when modified using Shift keys. You can turn keyboard input on by [setting `INPUT_ANDROID_KEYBOARD_ALLOWED` to `true`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config). If using this feature, it is not recommended to use bindings besides Arrow keys, Enter, Space, and Backspace.
 
+- [Controller mapping](Controller-mapping) faces some limitations imposed by the implementation of SDL2's gamepad mapping. Specifically, the runtime is using an old version of the identifying string used to differentiate controllers, resulting in the feature being marginally limited on the platform.
+
 - Gamepads are sometimes misreported and often over-reported on the platform so [device blocking](Controller-mapping#controller-blacklist) is particularly useful.
 
 - Due to GameMaker's handling of the Android controller stack, some gamepads do not have functional dpad mappings.
