@@ -54,7 +54,7 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 ### Android
 
-- Android keyboard input is sketchy and is off by default. The most significant issue is that keys regularly and irreparably stick when modified using the Shift keys. Android keyboard input is therefore turned off by default. You can turn keyboard input on by [setting `INPUT_ANDROID_KEYBOARD_ALLOWED` to `true`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config). If using this feature, it is not recommended to use key bindings besides Arrow keys, Enter, Space, and Backspace.
+- Android keyboard input is sketchy and is off by default. The most significant issue is that keys regularly and irreparably stick when modified using the Shift keys. Android keyboard input is therefore turned off by default. You can turn keyboard input on by [setting `INPUT_ANDROID_KEYBOARD_ALLOWED` to `true`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config). If using this feature, it is not recommended to use bindings besides Arrow keys, Enter, Space, and Backspace.
 
 - Due to GameMaker's handling of the Android controller stack, some gamepads do not have a functional dpad mappings.
 
