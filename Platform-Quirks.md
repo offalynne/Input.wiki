@@ -49,3 +49,8 @@ Input works to normalize behavior across supported platforms. Each platform brin
 &nbsp;
 
 ## HTML5
+## HTML5
+
+- Web browsers have their own gamepad API, as such Input does not provide [controller mapping](Controller-mapping) on the platform.
+
+- In order for gamepads to present and operate, the user must first press a button with the game in focus.
