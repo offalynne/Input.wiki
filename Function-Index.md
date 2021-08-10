@@ -105,7 +105,7 @@
 - [`input_keyboard_check_released(button)`](Keyboard-(Direct)#
 -->
 
-### [Mouse (Direct)](Functions-(Mouse))
+### [Mouse (Direct)](Mouse-(Direct))
 
 **Please note** that Mouse functions are provided for convenience if you want to implement your own features using Input's mouse implementation. In general, [Player functions](Function-Index#players) are the intended way to use Input and are preferred.
 
