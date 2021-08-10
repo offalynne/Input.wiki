@@ -94,6 +94,7 @@
 - [`input_gamepad_get_description(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_descriptiongamepadindex)
 - [`input_gamepad_get_type(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_typegamepadindex)
 - [`input_gamepad_get_dpad_style(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_dpad_stylegamepadindex)
+
 <!--
 ### [Keyboard (Direct)](Functions-(Keyboard))
 
@@ -102,7 +103,7 @@
 - [`input_keyboard_check(button)`](Keyboard-(Direct)#
 - [`input_keyboard_check_pressed(button)`](Keyboard-(Direct)#
 - [`input_keyboard_check_released(button)`](Keyboard-(Direct)#
---!>
+-->
 
 ### [Mouse (Direct)](Functions-(Mouse))
 
