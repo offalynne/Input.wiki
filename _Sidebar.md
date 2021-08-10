@@ -21,3 +21,10 @@
 [Configuration](Functions-(System)#__input_config)
 
 [Function Index](Function-Index)
+
+-----
+
+*Meta*
+
+[Platform Quirks](Platform-Quirks)
+[Gamepad Operation](Gamepad-Operation)
