@@ -25,7 +25,7 @@ The following additional setup steps may be necessary for proper gamepad operati
 - [Wireless DualShock 4 and Xbox One Controller Bluetooth pairing](https://support.apple.com/en-us/HT210414#mac)
 
 ## Ubuntu
-- [X11 gamepad-mouse double input terminal fix]((https://ubuntuforums.org/showthread.php?t=1489328)): `sudo rm /usr/share/X11/xorg.conf.d/50-joystick.conf`
+- [X11 gamepad-mouse double input terminal fix](https://ubuntuforums.org/showthread.php?t=1489328): `sudo rm /usr/share/X11/xorg.conf.d/50-joystick.conf`
 - [Xbox One Wireless Adapter setup](https://github.com/medusalix/xow)
 
 ## Android
