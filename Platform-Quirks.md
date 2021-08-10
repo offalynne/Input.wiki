@@ -2,6 +2,12 @@ _Input works to normalize behavior across supported platforms. Each platform bri
 
 &nbsp;
 
+## General
+
+GameMaker has a naïve (and in many aspects broken) implementation of [SDL2's game controller mapping](https://wiki.libsdl.org/CategoryGameController) feature. Input offers [a sophisticated reimplementation](Controller-mapping) on platforms with reliable drivers and available [vendor and product](https://docs.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers) information (Desktop platforms and Android), including support for axis inversion and range modifiers, and greatly improves the number of supported devices.
+
+&nbsp;
+
 ## Desktop
 
 Input is developed and maintained on desktop platforms and as a result is most oriented and thoroughly tested for desktop features. *The following is valid for native builds only. If you are using HTML5 for your game but are running on a desktop device, please see the [HTML5 section](#html5) for information on platform-specific quirks.*
