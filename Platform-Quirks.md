@@ -1,23 +1,23 @@
 ## HTML5
 
-##Desktop
+## Desktop
 
-###Windows
+### Windows
 
-###MacOS 
+### MacOS 
 
-###Linux
+### Linux
 
-##Mobile
+## Mobile
 
-##Android
+## Android
 
-###iOS and tvOS
+### iOS and tvOS
 
-##Console
+## Console
 
-###PS4 and PS5
+### Switch
 
-###Switch
+### PS4 and PS5
 
-Xbox One and Xbox Series
+### Xbox One and Xbox Series
