@@ -6,7 +6,7 @@ To ensure your gamepad is working correctly with your device before attempting t
 - **MacOS**: [Controllers Lite](https://itunes.apple.com/us/app/controllers-lite/id673660806)
 - **Linux**: [GTK Joystick Tester](https://jstest-gtk.gitlab.io)
 - **Ubuntu**: [GamePad Test](https://play.google.com/store/apps/details?id=com.zhangyangjing.gamepadtest)
-- **iOS and tvOS**: [Game Controller Tester](https://itunes.apple.com/us/app/game-controller-tester/id859236726)
+- **iOS**: [Game Controller Tester](https://itunes.apple.com/us/app/game-controller-tester/id859236726)
 
 ## Gamepad Troubleshooting
 _Per-platform device drivers, software, and connectivity troubleshooting tips_
