@@ -1,8 +1,10 @@
-Input works to normalize behavior across supported platforms. Each platform brings it's own eccentricities, so this work is ongoing. Herein notable issues and limitations will be documented that may impact users of Input in their implementations, or impact the experience of players of games that have implemented Input. If you encounter platform-particular problems with Input, please consider [authoring a bug report](https://github.com/JujuAdams/Input/issues) or reaching us to discuss further [on Discord](https://discord.gg/8krYCqr).
-
 ## Desktop
 
 ### Windows
+
+- As per GameMaker's default behaviour, device indexes from 0 to 3 inclusive are XInput gamepads. Devices 4 to 11 inclusive are DInput gamepads. XInput gamepads return less information about themselves than DInput and, as a result, some supplementary data (button labels etc.) may be inaccurate.
+
+- Switch Pro Controllers behave unpredictably when connected via USB in conjunction with Steam Input.
 
 ### MacOS 
 
@@ -49,8 +51,3 @@ Input works to normalize behavior across supported platforms. Each platform brin
 &nbsp;
 
 ## HTML5
-## HTML5
-
-- Web browsers have their own gamepad API, as such Input does not provide [controller mapping](Controller-mapping) on the platform.
-
-- In order for gamepads to present and operate, the user must first press a button with the game in focus.
