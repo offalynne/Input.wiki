@@ -18,7 +18,7 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 - Keycode-to-keylabel behavior works differently than other desktop platforms, as such key labels are checked and corrected on binding.
 
-- When left and right keyboard control keys (Ctrl, Alt/Options, Cmd, Shift) are chorded, they stick. Input forces both keys to act released when either does. 
+- When left and right keyboard control keys (Ctrl, Alt/Options, Cmd, Shift) are chorded, they stick. Input forces these keys to release when either of the pair does. 
 
 - When the Command key is held, any subsequent keyboard input is queued for release when the Command key is. Input ignores all keys when the Command key is released.
 
