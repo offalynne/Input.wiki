@@ -94,7 +94,7 @@ The following are valid strings that this function may return:
 
 |Results              |                        |                         |
 |---------------------|------------------------|-------------------------|
-| `"xbox 360          | `"xbox one"`           |                         |
+| `"xbox 360"`        | `"xbox one"`           |                         |
 | `"psx"`             | `"ps4"`                | `"ps5"`                 |
 | `"switch"`          | `"switch joycon left"` | `"switch joycon right"` |
 | `"snes"`            | `"saturn"`             | `"gamecube"`            |
