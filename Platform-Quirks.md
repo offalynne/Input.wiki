@@ -8,13 +8,17 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 - [Controller mapping](Controller-mapping) faces some limitations imposed by the implementation of SDL2's gamepad mapping. Specifically, the runtime is using an old version of the identifying string used to differentiate controllers, resulting in the feature being marginally limited on the platform.
 
+- When windowed, the Alt+Space menu sticks. Input forces Space to release when Alt keys do.
+
 - Input addresses a runtime bug (marked 'wontfix' by YYG) preventing touchpad taps from registering as mouse clicks when they are configured to do so by system software.
 
 - Switch Pro Controllers interact poorly with Input over USB when used with Steam. This should be improved in the future.
 
 ### MacOS 
 
-- When left and right keyboard control keys (Ctrl, Alt/Options, Cmd, Shift) are pressed, they stick. Input forces both keys to act released when either does. 
+- Keycode-to-keylabel behavior works differently than other desktop platforms, as such key labels are checked and corrected on binding.
+
+- When left and right keyboard control keys (Ctrl, Alt/Options, Cmd, Shift) are chorded, they stick. Input forces both keys to act released when either does. 
 
 - When the Command key is held, any subsequent keyboard input is queued for release when the Command key is. Input ignores all keys when the Command key is released.
 
