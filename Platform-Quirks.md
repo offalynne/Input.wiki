@@ -4,7 +4,7 @@ _Input works to normalize behavior across supported platforms. Each platform bri
 
 ## Desktop
 
-Input is developed and maintained on desktop platforms and as a result is most oriented and thoroughly tested for thee desktop featureset. 
+Input is developed and maintained on desktop platforms and as a result is most oriented and thoroughly tested for desktop features. 
 
 *The following is valid for native builds only. If you are using HTML5 for your game but are running on a mobile device, please see the HTML5 section for information on platform-specific quirks.*
 
