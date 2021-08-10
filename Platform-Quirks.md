@@ -50,7 +50,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Switch keyboard input is fully functional but unlikely to be needed. Switch keyboard input is therefore turned off by default. You can turn keyboard input on by [setting `INPUT_SWITCH_KEYBOARD_ALLOWED` to `true`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
 
-- Switch touchscreen input is fully functional. You may not want to allow this for your game, in which case you should **not** define default mouse button input on Switch (via a check against `os_type`) if you want to prevent touchscreen input from being registered by Input.
+- Switch touchscreen input is fully functional. You may not want to allow this for your game, in which case you should omit default mouse input on Switch (via a check against `os_type`) to prevent touchscreen input being registered by Input.
 
 ### PS4 and PS5
 
