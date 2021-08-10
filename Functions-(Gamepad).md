@@ -94,12 +94,12 @@ The following are valid strings that this function may return:
 
 |Results              |                        |                         |
 |---------------------|------------------------|-------------------------|
-| `"xbox 360"`        | `"xbox one"`           |                         |
+| `"unknown"`         | `"steam"`              | `"apple"`               |
+| `"ouya"`            | `"stadia" `            | `"luna"`                |
+| `"snes"`            | `"saturn"`             | `"gamecube"`            |
 | `"psx"`             | `"ps4"`                | `"ps5"`                 |
 | `"switch"`          | `"switch joycon left"` | `"switch joycon right"` |
-| `"snes"`            | `"saturn"`             | `"gamecube"`            |
-| `"ouya"`            | `"stadia" `            | `"luna"`                |
-| `"steam"`           | `"apple"`              | `"unknown"`             |
+| `"xbox 360"`        | `"xbox one"`           |                         |
 
 &nbsp;
 
