@@ -30,6 +30,14 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 - Gamepads are sometimes misreported and often over-reported on the platform so [device blocking](Controller-mapping#controller-blacklist) is particularly useful
 
+### Steam
+
+- Steam Overlay intercepts certain key combinations that should be avoided when building a default keyboard scheme. By default these include `F12` and `Shift+Tab`
+
+- Depending on user configuration, Steam may hide native controller devices from the Game Maker Studio runtime, presenting them as normalized virtual controllers. This is a helpful feature, but gathering more information about devices (may require extension)[https://github.com/YAL-GameMaker/steamworks.gml] beyond the scope of Input.
+
+- Steam Input and especially the Steam Controller make use of Mixed Input, an affordance Input is currently not optimized for. Support for Mixed Input should be improved in the future.
+
 &nbsp;
 
 ## Console
