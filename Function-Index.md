@@ -95,7 +95,6 @@
 - [`input_gamepad_get_type(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_typegamepadindex)
 - [`input_gamepad_get_dpad_style(gamepadIndex)`](Functions-(Gamepad)#input_gamepad_get_dpad_stylegamepadindex)
 
-<!--
 ### [Keyboard (Direct)](Functions-(Keyboard))
 
 **Please note** that Keyboard functions are provided for convenience if you want to implement your own features using Input's keyboard implementation. In general, [Player functions](Function-Index#players) are the intended way to use Input and are preferred.
@@ -103,7 +102,6 @@
 - [`input_keyboard_check(button)`](Functions-(Keyboard)#input_keyboard_checkkey
 - [`input_keyboard_check_pressed(button)`](Functions-(Keyboard)#input_keyboard_check_prssedkey
 - [`input_keyboard_check_released(button)`](Functions-(Keyboard)#input_keyboard_check_releasedkey
--->
 
 ### [Mouse (Direct)](Functions-(Mouse))
 
