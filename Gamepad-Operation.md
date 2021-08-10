@@ -2,7 +2,7 @@
 
 To ensure your gamepad is working correctly with your device before attempting to configure it with Input, we recommend confirming proper operation using a platform-appropriate tool.
 
-- **Windows**: [Game Controllers Control Panel dialogue](https://support.microsoft.com/en-ca/help/831361/how-to-troubleshoot-game-controllers-in-microsoft-games#section-2) (joy.cpl)
+- **Windows**: [Game Controllers Control Panel dialogue](https://support.microsoft.com/en-ca/help/831361/how-to-troubleshoot-game-controllers-in-microsoft-games#section-2) (`joy.cpl` from Start, Run or Command Line)
 - **MacOS**: [Controllers Lite](https://itunes.apple.com/us/app/controllers-lite/id673660806)
 - **Linux**: [GTK Joystick Tester](https://jstest-gtk.gitlab.io)
 - **Android**: [GamePad Test](https://play.google.com/store/apps/details?id=com.zhangyangjing.gamepadtest)
