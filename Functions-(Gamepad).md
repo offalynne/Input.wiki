@@ -92,13 +92,14 @@ XInput controllers will typically return `"xbox 360"` whereas any unrecognised g
 
 The following are valid strings that this function may return:
 
-|Results              |                        |                         |                        |
-|---------------------|------------------------|-------------------------|------------------------|
-| `"unknown"`         | `"steam"`              | `"xbox 360"`            | `"xbox one"`           |
-| `"psx"`             | `"ps4"`                | `"ps5"`                 | `"apple"`              |
-| `"switch"`          | `"switch joycon left"` | `"switch joycon right"` |                        |
-| `"snes"`            | `"saturn"`             |`"gamecube"`             |                        |
-| `"ouya"`            | `"stadia" `            | `"luna"`                |                        |
+|Results              |                        |                         |
+|---------------------|------------------------|-------------------------|
+| `"xbox 360          | `"xbox one"`           |                         |
+| `"psx"`             | `"ps4"`                | `"ps5"`                 |
+| `"switch"`          | `"switch joycon left"` | `"switch joycon right"` |
+| `"snes"`            | `"saturn"`             | `"gamecube"`            |
+| `"ouya"`            | `"stadia" `            | `"luna"`                |
+| `"steam"`           | `"apple"`              | `"unknown"`             |
 
 &nbsp;
 
