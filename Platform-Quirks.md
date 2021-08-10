@@ -56,9 +56,7 @@ _Input works to normalize behavior across supported platforms. Each platform bri
 
 ### Xbox One and Xbox Series X/S
 
-- Input is not actively tested or maintained on the platform, but should operate acceptably
-
-- No known quirks, though navigating user account tracking may prove challenging
+- No known quirks. Good luck handling user accounts!
 
 &nbsp;
 
