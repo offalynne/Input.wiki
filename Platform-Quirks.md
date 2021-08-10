@@ -2,7 +2,7 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 ## HTML5
 
-HTML5 (the web platform, or JavaScript) can be quite problematic in Game Maker Studio. While [recent events](https://press.opera.com/2021/01/20/opera-buys-yoyo-games-gamemaker-opera-gaming/) may indicate future improvements to the platform, the quickly-evolving nature of the spec and YoYo Games' prior longstanding deprioritization of the platform, leads us to recommend developers consider open source JavaScript-native libraries such as [Phaser](https://github.com/photonstorm/phaser) as good alternatives.
+HTML5 (the web platform, or JavaScript) can be quite problematic in Game Maker Studio. While [recent events](https://press.opera.com/2021/01/20/opera-buys-yoyo-games-gamemaker-opera-gaming/) may indicate future improvements to the platform, the quickly-evolving nature of the spec and YoYo Games' prior longstanding deprioritization of the platform lead us to recommend developers consider open source JavaScript-native libraries such as [Phaser](https://github.com/photonstorm/phaser) as good alternatives.
 
 Nonetheless, Input does work on HTML5.
 
