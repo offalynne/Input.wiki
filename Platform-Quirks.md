@@ -1,5 +1,4 @@
 
-# Platforms
 
 ## HTML5
 
@@ -9,7 +8,7 @@
 
 ### MacOS 
 
-### Linux
+### Ubuntu
 
 ## Mobile
 
