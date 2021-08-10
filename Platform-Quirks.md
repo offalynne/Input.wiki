@@ -1,5 +1,3 @@
-Input works to normalize behavior across supported platforms. Each platform brings it's own eccentricities, so this work is ongoing. Herein notable issues and limitations will be documented that may impact users of Input in their implementations, or impact the experience of players of games that have implemented Input. If you encounter platform-particular problems with Input, please consider [authoring a bug report](https://github.com/JujuAdams/Input/issues) or reaching us to discuss further [on Discord](https://discord.gg/8krYCqr)
-
 ## Desktop
 
 ### Windows
@@ -30,7 +28,7 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 ## Mobile Native
 
-*The following is valid for native builds only. If you are using HTML5 for your game, please see the HTML5 section for information on platform-specific quirks.*
+*The following is valid for native builds only. If you are using HTML5 for your game but are running on a mobile device, please see the HTML5 section for information on platform-specific quirks.*
 
 ### iOS and tvOS
 
