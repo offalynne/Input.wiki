@@ -20,7 +20,7 @@ _Input works to normalize behavior across supported platforms. Each platform bri
 
 - When left and right keyboard control keys (Ctrl, Alt/Options, Cmd, Shift) are chorded, they stick. Input forces these keys to release when either of the pair does. 
 
-- When the Command key is held, any subsequent keyboard input is queued for release when the Command key is. Input ignores all keys when the Command key is released.
+- When the Command key (⌘) is held, any subsequent keyboard input is queued for release when the Command key is. Input ignores all keys when the Command key is released.
 
 - GameMaker's [controller mapping](Controller-mapping) implementation has a bug regarding remapping devices in the inbuilt remapping database (marked 'fixed' by YYG, though it persists). Input fixes this with a value offset for gamepad button and axis inputs.
 
