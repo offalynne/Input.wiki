@@ -18,6 +18,6 @@ Some devices are accidentally incorrectly enumerated as gamepads, others are inc
 
 On Linux, some HID devices cause trouble and may misreport as gamepads, indicated in the blacklist as `linux,vid+pid,`. Sources for these include [community-sourced udev rules](https://github.com/denilsonsa/udev-joystick-blacklist/blob/master/generate_rules.py) and [Chromium](https://github.com/chromium/chromium/blob/master/device/gamepad/gamepad_blocklist.cc). On Android, pointing devices, headsets, push-to-talk interfaces, etc. are filtered out by device name. These are identified with [browser logs from the HTML5 gamepad library](https://web.archive.org/web/20210222080234/https://gamepad-tester.com/logs/controllers), and are indicated in the `android,description contains` field.
 
-# Updating Dependencies
+## Updating Dependencies
 
 Portable script [`refresh_datafiles.py`](../blob/master/refresh_datafiles.py) includes reference to all source files for Input's game controller data, and when run will attempt to update from each respective source. Since many of the upstream repositories are active, we recommend running the script locally prior to ship in order to keep your data up to date.
