@@ -32,7 +32,7 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 ### Steam
 
-- Steam Overlay intercepts certain key combinations that should be avoided when building a default keyboard scheme. By default these include `F12` and `Shift+Tab`. For more info see (Common Keyboard Combos)[Common-Keyboard-Combos]
+- Steam Overlay intercepts certain key combinations that should be avoided when building a default keyboard scheme. By default these include `F12` and `Shift+Tab`. For more info see [Common Keyboard Combos](Common-Keyboard-Combos).
 
 - Depending on user configuration, Steam may hide native controller devices from the Game Maker Studio runtime, presenting them as normalized virtual controllers. This is a helpful feature, but gathering more information about devices (may require extension)[https://github.com/YAL-GameMaker/steamworks.gml] beyond the scope of Input.
 
