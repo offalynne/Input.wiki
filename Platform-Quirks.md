@@ -18,7 +18,11 @@
 
 ### PS4 and PS5
 
+- `gp_select` is defined as clicking the touchpad on PlayStation 4 and PlayStation 5 which is GameMaker's default behaviour. This is in contrast to other other platforms where `gp_select` is defined as the SHARE button. [`input_binding_get_name()`](Functions-(Bindings)#input_binding_get_namebinding) will return the correct device-appropriate string.
+
 ### Xbox One and Xbox Series X/S
+
+- No known quirks, though good luck navigating the minefield of user account tracking on this platform!
 
 &nbsp;
 
