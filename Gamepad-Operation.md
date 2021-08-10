@@ -5,8 +5,8 @@ To ensure your gamepad is working correctly with your device before attempting t
 - **Windows**: [Game Controllers Control Panel dialogue](https://support.microsoft.com/en-ca/help/831361/how-to-troubleshoot-game-controllers-in-microsoft-games#section-2) (`joy.cpl` from Start, Run or Command Line)
 - **MacOS**: [Controllers Lite](https://itunes.apple.com/us/app/controllers-lite/id673660806)
 - **Linux**: [GTK Joystick Tester](https://jstest-gtk.gitlab.io)
-- **Android**: [GamePad Test](https://play.google.com/store/apps/details?id=com.zhangyangjing.gamepadtest)
-- **iOS**: [Game Controller Tester](https://itunes.apple.com/us/app/game-controller-tester/id859236726)
+- **Ubuntu**: [GamePad Test](https://play.google.com/store/apps/details?id=com.zhangyangjing.gamepadtest)
+- **iOS and tvOS**: [Game Controller Tester](https://itunes.apple.com/us/app/game-controller-tester/id859236726)
 
 ## Gamepad Troubleshooting
 _Per-platform device drivers, software, and connectivity troubleshooting tips_
