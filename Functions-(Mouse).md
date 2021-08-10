@@ -4,7 +4,7 @@
 
 &nbsp;
 
-### `input_mouse_check_button(button)`
+### `input_mouse_check(button)`
 
 *Returns:* Boolean, if the button is currently activated
 
