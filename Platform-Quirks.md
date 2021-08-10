@@ -1,7 +1,3 @@
-
-
-## HTML5
-
 ## Desktop
 
 ### Windows
@@ -10,11 +6,7 @@
 
 ### Ubuntu
 
-## Mobile
-
-## Android
-
-### iOS and tvOS
+&nbsp;
 
 ## Console
 
@@ -22,4 +14,16 @@
 
 ### PS4 and PS5
 
-### Xbox One and Xbox Series
+### Xbox One and Xbox Series X/S
+
+&nbsp;
+
+## Mobile
+
+### Android
+
+### iOS and tvOS
+
+&nbsp;
+
+## HTML5
