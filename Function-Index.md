@@ -105,13 +105,13 @@
 - [`input_keyboard_check_released(button)`](Keyboard-(Direct)#
 -->
 
-### [Mouse (Direct)](Mouse-(Direct))
+### [Mouse (Direct)](Functions-(Mouse))
 
 **Please note** that Mouse functions are provided for convenience if you want to implement your own features using Input's mouse implementation. In general, [Player functions](Function-Index#players) are the intended way to use Input and are preferred.
 
-- [`input_mouse_check(button)`](Mouse-(Direct)#input_mouse_check_buttonbutton)
-- [`input_mouse_check_pressed(button)`](Mouse-(Direct)#input_mouse_check_pressedbutton)
-- [`input_mouse_check_released(button)`](Mouse-(Direct)#input_mouse_check_releasedbutton)
+- [`input_mouse_check(button)`](Functions-(Mouse)#input_mouse_check_buttonbutton)
+- [`input_mouse_check_pressed(button)`](Functions-(Mouse)#input_mouse_check_pressedbutton)
+- [`input_mouse_check_released(button)`](Functions-(Mouse)#input_mouse_check_releasedbutton)
 
 ### [Other](Functions-(Other))
 
