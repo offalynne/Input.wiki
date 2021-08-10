@@ -58,6 +58,8 @@ Input works to normalize behavior across supported platforms. Each platform brin
 
 - Many gamepads are not fully supported by iOS due to limited support offered by Apple. At the time of writing, XBox One and PlayStation 4 wireless gamepads are supported by iOS, as are MFi controllers. For an up-to-date list, please check [Apple's communications](https://support.apple.com/en-us/HT210414).
 
+- Users may find the Select (aka Share or View) gamepad button to cause unintended screenshot and video recording actions. These can be toggled via *Settings > General > Game Controller*.
+
 ### Android
 
 - Android keyboard input is sketchy and is off by default. The most significant issue is that keys regularly and irreparably stick when modified using the Shift keys. Android keyboard input is therefore turned off by default. You can turn keyboard input on by [setting `INPUT_ANDROID_KEYBOARD_ALLOWED` to `true`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config). If using this feature, it is not recommended to use bindings besides Arrow keys, Enter, Space, and Backspace.
