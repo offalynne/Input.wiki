@@ -87,7 +87,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Due to GameMaker's handling of the Android controller stack, some gamepads do not have functional dpad mappings.
 
-- Switch Joycons are not properly handled by some versions of the Android kernel. As a result, Switch Joycons are not supported by Input on some versions of Android.
+- Switch Joycons are not properly handled by some versions of the Android kernel. As a result, they are not supported in some circumstances.
 
 &nbsp;
 
