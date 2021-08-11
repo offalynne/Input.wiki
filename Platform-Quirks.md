@@ -62,7 +62,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 ### Xbox One and Xbox Series X/S
 
-- No known quirks. Good luck handling user accounts!
+- Gamepad descriptions are returned as empty strings but, otherwise, no known quirks. Good luck handling user accounts!
 
 &nbsp;
 
