@@ -97,6 +97,6 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - In order for gamepads to present and operate, the user must first press a button with the game in focus.
 
-- On Apple platforms, Caps Lock key returns the lock state (`true` while "locked") rather than key state, so is blocked from binding.
+- On Apple platforms, Caps Lock key returns lock state (`true` while "locked") rather than key state, so is blocked from binding.
 
 - The browser fullscreen toggle key (F10 on Apple devices, F11 elsewhere) is blocked from keyboard binding.
