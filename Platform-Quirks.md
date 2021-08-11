@@ -22,8 +22,6 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Input addresses a runtime bug (marked 'wontfix' by YYG) preventing touchpad taps from registering as mouse clicks when they are configured to do so by system software.
 
-- Switch Pro Controllers interact poorly with Input over USB when configured for use with Steam, even if the game itself is being run outside of Steam. This should be improved in the future.
-
 ### MacOS 
 
 - Keycode-to-keylabel behavior works differently than other desktop platforms, as such key labels are checked and corrected on binding.
