@@ -96,3 +96,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 - Web browsers have their own gamepad API, as such Input does not provide [controller mapping](Controller-mapping) on the platform.
 
 - In order for gamepads to present and operate, the user must first press a button with the game in focus.
+
+- On Apple platforms, the Caps Lock keycode indicates the lock state (`false` normally, `true` while holding the capitals layer) and so is blocked from keyboard binding.
+
+- The browser fullscreen toggle key (F10 on Apple devices, F11 elsewhere) is blocked from keyboard binding.
