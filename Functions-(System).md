@@ -36,7 +36,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 |`INPUT_CONTROLLER_TYPE_PATH`              |`controllertypes.csv`    |Path to the controller type database to read gamepad types from                                                                                       |
 |`INPUT_BLACKLIST_PATH`                    |`controllerblacklist.csv`|Path to the controller blacklist database to read from                                                                                                |
 
-`INPUT_DESKTOP_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
+`INPUT_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
 
 - `0`: Don't ignore any keys
 - `1`: Ignore Alt & Windows/Command (Mac) keys, and F11 when running through a browser
