@@ -109,16 +109,18 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 ## UWP
 
-### Windows
+### Windows on UWP
 
-- XInput controllers all fully functional. Devices that fall outside the XInput ecosystem (e.g. PlayStation 4, Switch Pro) will typically work but may have unusual or partially incorrect bindings.
+- Keyboard input works with same caveats as [on Windows](#Windows).
 
-- Gamepad descriptions are returned as `"XInput"` or empty strings.
+- XInput controllers work as expected. Some devices that fall outside the XInput ecosystem (e.g. Switch Pro, PS4, PS5, Luna and Stadia controllers) will work but may have unusual or partially incorrect bindings. Gamepad type information is unavailable for devices except XInput controllers.
 
-- Some gamepads trigger keyboard events. As a result, certain keyboard keys are blocked by default; for more information see [`INPUT_IGNORE_RESERVED_KEYS_LEVEL`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
+- Gamepad descriptions are returned as `"XInput"` or `"Unknown UWP Controller"`.
 
-### Xbox One and Xbox Series X/S
+- Gamepads trigger keyboard events. As a result, certain keyboard keys are blocked by default; for more information see [`INPUT_IGNORE_RESERVED_KEYS_LEVEL`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
+
+### Xbox One and Xbox Series X/S on UWP
 
 - Gamepad descriptions are returned as `"XInput"`.
 
-- Mouse is not supported by GameMaker (and Input) when running a UWP build on Xbox, but keyboard input curiously _is_ supported.
+- Mouse is not supported by GameMaker (and Input) when running a UWP build on Xbox, but keyboard input curiously _is_ supported with same caveats as [on Windows](#Windows)..
