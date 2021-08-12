@@ -38,7 +38,7 @@ This script holds a number of macros that customise the behaviour of Input. `__i
 
 `INPUT_IGNORE_RESERVED_KEYS_LEVEL` can take the following values:
 
-- `0`: Don't ignore any keys
+- `0`: Don't ignore any keys. This is not recommended!
 - `1`: Ignore a minimal selection of problematic keys:
     - Alt & Windows/Command (Mac) keys
     - F11 when running through a browser
