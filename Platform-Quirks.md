@@ -64,7 +64,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 ### Xbox One and Xbox Series X/S
 
-*The following is valid for native (XDK) builds only. If you are using UWP for your game but are running on an Xbox, please see the [UWP](#uwp-on-xbox-one-and-xbox-series-xs) for information on platform-specific quirks.*
+*The following is valid for native (XDK) builds only. If you are using UWP for your game but are running on an Xbox, please see the [UWP section](#uwp-on-xbox-one-and-xbox-series-xs) for information on platform-specific quirks.*
 
 - Gamepad descriptions are returned as empty strings
 
