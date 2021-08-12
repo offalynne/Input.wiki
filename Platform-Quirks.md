@@ -113,6 +113,8 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - XInput controllers all fully functional. Devices that fall outside the XInput ecosystem (e.g. PlayStation 4, Switch Pro) will typically work but may have unusual or partially incorrect bindings.
 
+- Gamepad descriptions are returned as `"XInput"` or empty strings.
+
 - Some gamepads trigger keyboard events. As a result, certain keyboard keys are blocked by default; for more information see [`INPUT_IGNORE_RESERVED_KEYS_LEVEL`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
 
 ### Xbox One and Xbox Series X/S
