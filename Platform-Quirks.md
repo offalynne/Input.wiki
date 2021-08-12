@@ -102,7 +102,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - When running through HTML5, `input_bindings_write()` and `input_bindings_read()` are blocked. This is due to [up-stream bugs](https://github.com/JujuAdams/Input/issues/152) in GameMaker.
 
-- Web browsers have their own gamepad API, as such Input does not provide [controller mapping](Controller-mapping) on the platform.
+- Web browsers have their own gamepad API, as such Input does not use its own [controller mapping](Controller-mapping) on the platform. Input will use the browser's gamepad implementation, including button mapping.
 
 - In order for gamepads to present and operate, the user must first press a button with the game in focus.
 
