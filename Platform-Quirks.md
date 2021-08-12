@@ -115,7 +115,9 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Keyboard input works with same caveats as on the [native Windows platform](#Windows).
 
-- XInput controllers work as expected. Some devices that fall outside the XInput ecosystem (e.g. Switch Pro, PS4, PS5, Luna and Stadia controllers) will work but may have unusual or partially incorrect bindings. Gamepad type information is unavailable for devices except XInput controllers.
+- XInput controllers work as expected. Some devices that fall outside the XInput ecosystem (e.g. Switch Pro, PS4, PS5, Luna and Stadia controllers) will work but may have unusual or partially incorrect bindings.
+
+- Gamepad type information is unavailable for devices except XInput controllers.
 
 - Gamepad descriptions are returned as `"XInput"` or `"Unknown UWP Controller"`.
 
