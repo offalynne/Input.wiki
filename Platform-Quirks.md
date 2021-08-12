@@ -104,3 +104,19 @@ Input is developed and maintained on desktop platforms and as a result is most o
 - On Apple platforms, CapsLock key returns lock state rather than key state (`true` when locked), so is blocked from binding.
 
 - The browser fullscreen toggle key (F10 on Apple devices, F11 elsewhere) is blocked from keyboard binding.
+
+&nbsp;
+
+## UWP
+
+### Windows
+
+- XInput controllers all fully functional. Devices that fall outside the XInput ecosystem (e.g. PlayStation 4, Switch Pro) will typically work but may have unusual or incorrect bindings.
+
+- Some gamepads trigger keyboard events. As a result, certain keyboard keys are blocked by default; for more information see [`INPUT_IGNORE_RESERVED_KEYS_LEVEL`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
+
+### Xbox One and Xbox Series X/S
+
+- Gamepad descriptions are returned as `"XInput"`.
+
+- Keyboard and mouse are not supported by GameMaker (and Input) on this platform.
