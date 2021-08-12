@@ -64,6 +64,8 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 ### Xbox One and Xbox Series X/S
 
+*The following is valid for native (XDK) builds only. If you are using UWP for your game but are running on an Xbox, please see the [UWP](#UWP) for information on platform-specific quirks.*
+
 - Gamepad descriptions are returned as empty strings
 
 - Keyboard and mouse are not supported by GameMaker (and Input) on this platform.
@@ -109,7 +111,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 ## UWP
 
-### Windows on UWP
+### UWP on Windows
 
 - Keyboard input works with same caveats as [on Windows](#Windows).
 
@@ -119,8 +121,8 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Gamepads trigger keyboard events. As a result, certain keyboard keys are blocked by default; for more information see [`INPUT_IGNORE_RESERVED_KEYS_LEVEL`](https://github.com/JujuAdams/Input/wiki/Functions-(System)#__input_config).
 
-### Xbox One and Xbox Series X/S on UWP
+### UWP on Xbox One and Xbox Series X/S
 
 - Gamepad descriptions are returned as `"XInput"`.
 
-- Mouse is not supported by GameMaker (and Input) when running a UWP build on Xbox, but keyboard input curiously _is_ supported with same caveats as [on Windows](#Windows)..
+- Mouse is not supported by GameMaker (and Input) when running a UWP build on Xbox, but keyboard input curiously _is_ supported with same caveats as [on Windows](#Windows).
