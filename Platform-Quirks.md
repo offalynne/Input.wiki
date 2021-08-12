@@ -127,4 +127,4 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Gamepad descriptions are returned as `"XInput"`.
 
-- Mouse is not supported by GameMaker (and Input) when running a UWP build on Xbox, but keyboard input curiously _is_ supported with same caveats as on the [Windows platform](#Windows).
+- Mouse is not supported by GameMaker (and Input) when running a UWP build on Xbox, but keyboard input curiously _is_ supported (with the same caveats as on the [Windows platform](#Windows)).
