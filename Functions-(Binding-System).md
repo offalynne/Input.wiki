@@ -29,6 +29,8 @@ Outputs a string that contains a JSON definition for the given bindings. This ca
 
 This function also serialises axis thresholds (as set by [`axis_threshold_set()`](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)).
 
+**Please note** that due to [up-stream bugs](https://github.com/JujuAdams/Input/issues/152) in GameMaker's JavaScript runtime, this function is not supported in HTML5;
+
 &nbsp;
 
 &nbsp;
@@ -46,6 +48,8 @@ This function also serialises axis thresholds (as set by [`axis_threshold_set()`
 Reads a JSON string that contains binding definitions. Such a string should be created using [`input_bindings_write()`](Functions-(Binding-Management)#input_bindings_readstring-playerindex).
 
 This function also deserialises axis thresholds (as set by [`axis_threshold_set()`](Functions-(Other)#input_axis_threshold_setaxis-min-max-playerindex)).
+
+**Please note** that due to [up-stream bugs](https://github.com/JujuAdams/Input/issues/152) in GameMaker's JavaScript runtime, this function is not supported in HTML5;
 
 &nbsp;
 
