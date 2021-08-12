@@ -121,4 +121,4 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - Gamepad descriptions are returned as `"XInput"`.
 
-- Keyboard and mouse are not supported by GameMaker (and Input) on this platform.
+- Mouse is not supported by GameMaker (and Input) on this platform, but keyboard input curiously _is_ supported.
