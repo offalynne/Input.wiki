@@ -22,7 +22,7 @@ Input is developed and maintained on desktop platforms and as a result is most o
 
 - [Controller mapping](Controller-mapping) faces some limitations imposed by the implementation of SDL2's gamepad mapping. Specifically, the runtime is using an old version of the identifying string used to differentiate controllers, resulting in the feature being marginally limited on the platform.
 
-- On OS versions below Windows 10, some Bluetooth controllers fail to operate correctly. This is a system-level problem beyond ou rcapability to address.
+- On OS versions below Windows 10, some Bluetooth controllers fail to operate correctly. This is a system-level problem beyond our capability to address.
 
 - When windowed, the Alt+Space menu sticks. Input forces Space to release when Alt keys do.
 
